@@ -12,5 +12,12 @@
   "learn": 580.5,
   "test": 780.5,
   "version": "dc6b4723"
+ },
+ {
+  "lot": 3,
+  "words": 100,
+  "learn": 597.3,
+  "test": 797.3,
+  "version": "75224380"
  }
 ]

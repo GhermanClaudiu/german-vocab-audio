@@ -1,0 +1,902 @@
+[
+ {
+  "article": "die",
+  "singular": "Limonade",
+  "plural": "Limonaden",
+  "ro": "limonadă",
+  "learn": 0.0,
+  "test": 0.0,
+  "answer": 3.88
+ },
+ {
+  "article": "der",
+  "singular": "Gruß",
+  "plural": "Grüße",
+  "ro": "salut",
+  "learn": 6.27,
+  "test": 8.27,
+  "answer": 11.88
+ },
+ {
+  "article": "der",
+  "singular": "Cousin",
+  "plural": "Cousins",
+  "ro": "văr",
+  "learn": 11.78,
+  "test": 15.78,
+  "answer": 19.42
+ },
+ {
+  "article": "die",
+  "singular": "Fahrkarte",
+  "plural": "Fahrkarten",
+  "ro": "bilet de călătorie",
+  "learn": 17.52,
+  "test": 23.52,
+  "answer": 27.88
+ },
+ {
+  "article": "der",
+  "singular": "Fall",
+  "plural": "Fälle",
+  "ro": "caz",
+  "learn": 24.34,
+  "test": 32.34,
+  "answer": 35.94
+ },
+ {
+  "article": "die",
+  "singular": "Erdbeere",
+  "plural": "Erdbeeren",
+  "ro": "căpșună",
+  "learn": 29.74,
+  "test": 39.74,
+  "answer": 43.55
+ },
+ {
+  "article": "der",
+  "singular": "Einkaufswagen",
+  "plural": "Einkaufswagen",
+  "ro": "cărucior de cumpărături",
+  "learn": 36.03,
+  "test": 48.03,
+  "answer": 52.53
+ },
+ {
+  "article": "der",
+  "singular": "Spiegel",
+  "plural": "Spiegel",
+  "ro": "oglindă",
+  "learn": 43.49,
+  "test": 57.49,
+  "answer": 61.36
+ },
+ {
+  "article": "die",
+  "singular": "Karotte",
+  "plural": "Karotten",
+  "ro": "morcov",
+  "learn": 49.4,
+  "test": 65.4,
+  "answer": 69.23
+ },
+ {
+  "article": "der",
+  "singular": "Orangensaft",
+  "plural": "Orangensäfte",
+  "ro": "suc de portocale",
+  "learn": 55.29,
+  "test": 73.29,
+  "answer": 77.45
+ },
+ {
+  "article": "der",
+  "singular": "Anfang",
+  "plural": "Anfänge",
+  "ro": "început",
+  "learn": 62.23,
+  "test": 82.23,
+  "answer": 86.0
+ },
+ {
+  "article": "die",
+  "singular": "Zeitung",
+  "plural": "Zeitungen",
+  "ro": "ziar",
+  "learn": 68.07,
+  "test": 90.07,
+  "answer": 93.73
+ },
+ {
+  "article": "die",
+  "singular": "Wolke",
+  "plural": "Wolken",
+  "ro": "nor",
+  "learn": 73.85,
+  "test": 97.85,
+  "answer": 101.52
+ },
+ {
+  "article": "der",
+  "singular": "Kopf",
+  "plural": "Köpfe",
+  "ro": "cap",
+  "learn": 79.59,
+  "test": 105.59,
+  "answer": 109.11
+ },
+ {
+  "article": "die",
+  "singular": "Haltestelle",
+  "plural": "Haltestellen",
+  "ro": "stație",
+  "learn": 84.93,
+  "test": 112.93,
+  "answer": 116.76
+ },
+ {
+  "article": "der",
+  "singular": "Stiefel",
+  "plural": "Stiefel",
+  "ro": "cizmă",
+  "learn": 91.27,
+  "test": 121.27,
+  "answer": 124.96
+ },
+ {
+  "article": "das",
+  "singular": "Kaufhaus",
+  "plural": "Kaufhäuser",
+  "ro": "magazin universal",
+  "learn": 97.08,
+  "test": 129.08,
+  "answer": 133.58
+ },
+ {
+  "article": "die",
+  "singular": "Aufgabe",
+  "plural": "Aufgaben",
+  "ro": "sarcină",
+  "learn": 103.93,
+  "test": 137.93,
+  "answer": 141.77
+ },
+ {
+  "article": "der",
+  "singular": "Arzt",
+  "plural": "Ärzte",
+  "ro": "medic",
+  "learn": 110.1,
+  "test": 146.1,
+  "answer": 149.78
+ },
+ {
+  "article": "die",
+  "singular": "Kirche",
+  "plural": "Kirchen",
+  "ro": "biserică",
+  "learn": 115.75,
+  "test": 153.75,
+  "answer": 157.69
+ },
+ {
+  "article": "die",
+  "singular": "Einladung",
+  "plural": "Einladungen",
+  "ro": "invitație",
+  "learn": 121.68,
+  "test": 161.68,
+  "answer": 165.63
+ },
+ {
+  "article": "der",
+  "singular": "Schal",
+  "plural": "Schals",
+  "ro": "fular",
+  "learn": 128.19,
+  "test": 170.19,
+  "answer": 173.9
+ },
+ {
+  "article": "die",
+  "singular": "Apotheke",
+  "plural": "Apotheken",
+  "ro": "farmacie",
+  "learn": 133.95,
+  "test": 177.95,
+  "answer": 181.87
+ },
+ {
+  "article": "der",
+  "singular": "Fahrer",
+  "plural": "Fahrer",
+  "ro": "șofer",
+  "learn": 140.28,
+  "test": 186.28,
+  "answer": 190.08
+ },
+ {
+  "article": "der",
+  "singular": "Topf",
+  "plural": "Töpfe",
+  "ro": "oală",
+  "learn": 146.08,
+  "test": 194.08,
+  "answer": 197.72
+ },
+ {
+  "article": "die",
+  "singular": "Kasse",
+  "plural": "Kassen",
+  "ro": "casă de marcat",
+  "learn": 151.6,
+  "test": 201.6,
+  "answer": 205.75
+ },
+ {
+  "article": "die",
+  "singular": "Ecke",
+  "plural": "Ecken",
+  "ro": "colț",
+  "learn": 157.54,
+  "test": 209.54,
+  "answer": 213.23
+ },
+ {
+  "article": "der",
+  "singular": "Balkon",
+  "plural": "Balkone",
+  "ro": "balcon",
+  "learn": 163.11,
+  "test": 217.11,
+  "answer": 220.89
+ },
+ {
+  "article": "das",
+  "singular": "Ohr",
+  "plural": "Ohren",
+  "ro": "ureche",
+  "learn": 168.95,
+  "test": 224.95,
+  "answer": 228.62
+ },
+ {
+  "article": "die",
+  "singular": "Treppe",
+  "plural": "Treppen",
+  "ro": "scară",
+  "learn": 174.59,
+  "test": 232.59,
+  "answer": 236.36
+ },
+ {
+  "article": "der",
+  "singular": "Flughafen",
+  "plural": "Flughäfen",
+  "ro": "aeroport",
+  "learn": 180.28,
+  "test": 240.28,
+  "answer": 244.2
+ },
+ {
+  "article": "der",
+  "singular": "Platz",
+  "plural": "Plätze",
+  "ro": "loc",
+  "learn": 186.7,
+  "test": 248.7,
+  "answer": 252.46
+ },
+ {
+  "article": "die",
+  "singular": "Pflaume",
+  "plural": "Pflaumen",
+  "ro": "prună",
+  "learn": 192.3,
+  "test": 256.3,
+  "answer": 259.94
+ },
+ {
+  "article": "der",
+  "singular": "Finger",
+  "plural": "Finger",
+  "ro": "deget",
+  "learn": 198.07,
+  "test": 264.07,
+  "answer": 267.75
+ },
+ {
+  "article": "die",
+  "singular": "Bekannte",
+  "plural": "Bekannten",
+  "ro": "cunoscută",
+  "learn": 203.63,
+  "test": 271.63,
+  "answer": 275.44
+ },
+ {
+  "article": "der",
+  "singular": "Ort",
+  "plural": "Orte",
+  "ro": "localitate",
+  "learn": 209.51,
+  "test": 279.51,
+  "answer": 283.54
+ },
+ {
+  "article": "die",
+  "singular": "Pause",
+  "plural": "Pausen",
+  "ro": "pauză",
+  "learn": 215.4,
+  "test": 287.4,
+  "answer": 291.05
+ },
+ {
+  "article": "die",
+  "singular": "Ananas",
+  "plural": "Ananas",
+  "ro": "ananas",
+  "learn": 221.01,
+  "test": 295.01,
+  "answer": 298.88
+ },
+ {
+  "article": "das",
+  "singular": "Dorf",
+  "plural": "Dörfer",
+  "ro": "sat",
+  "learn": 227.26,
+  "test": 303.26,
+  "answer": 307.05
+ },
+ {
+  "article": "die",
+  "singular": "Nudel",
+  "plural": "Nudeln",
+  "ro": "tăiței",
+  "learn": 233.0,
+  "test": 311.0,
+  "answer": 314.76
+ },
+ {
+  "article": "die",
+  "singular": "Information",
+  "plural": "Informationen",
+  "ro": "informație",
+  "learn": 238.73,
+  "test": 318.73,
+  "answer": 322.77
+ },
+ {
+  "article": "der",
+  "singular": "Apfelkuchen",
+  "plural": "Apfelkuchen",
+  "ro": "plăcintă cu mere",
+  "learn": 245.7,
+  "test": 327.7,
+  "answer": 331.9
+ },
+ {
+  "article": "die",
+  "singular": "Ankunft",
+  "plural": "Ankünfte",
+  "ro": "sosire",
+  "learn": 252.69,
+  "test": 336.69,
+  "answer": 340.54
+ },
+ {
+  "article": "die",
+  "singular": "Pfanne",
+  "plural": "Pfannen",
+  "ro": "tigaie",
+  "learn": 258.83,
+  "test": 344.83,
+  "answer": 348.57
+ },
+ {
+  "article": "das",
+  "singular": "Einkaufszentrum",
+  "plural": "Einkaufszentren",
+  "ro": "mall",
+  "learn": 264.45,
+  "test": 352.45,
+  "answer": 356.06
+ },
+ {
+  "article": "der",
+  "singular": "Neffe",
+  "plural": "Neffen",
+  "ro": "nepot",
+  "learn": 271.22,
+  "test": 361.22,
+  "answer": 364.98
+ },
+ {
+  "article": "die",
+  "singular": "Bluse",
+  "plural": "Blusen",
+  "ro": "bluză",
+  "learn": 276.76,
+  "test": 368.76,
+  "answer": 372.51
+ },
+ {
+  "article": "das",
+  "singular": "Familienmitglied",
+  "plural": "Familienmitglieder",
+  "ro": "membru al familiei",
+  "learn": 282.5,
+  "test": 376.5,
+  "answer": 380.86
+ },
+ {
+  "article": "die",
+  "singular": "Abfahrt",
+  "plural": "Abfahrten",
+  "ro": "plecare",
+  "learn": 290.1,
+  "test": 386.1,
+  "answer": 389.83
+ },
+ {
+  "article": "die",
+  "singular": "Insel",
+  "plural": "Inseln",
+  "ro": "insulă",
+  "learn": 296.08,
+  "test": 394.08,
+  "answer": 397.83
+ },
+ {
+  "article": "der",
+  "singular": "Spielplatz",
+  "plural": "Spielplätze",
+  "ro": "loc de joacă",
+  "learn": 301.95,
+  "test": 401.95,
+  "answer": 405.99
+ },
+ {
+  "article": "der",
+  "singular": "Kurs",
+  "plural": "Kurse",
+  "ro": "curs",
+  "learn": 308.36,
+  "test": 410.36,
+  "answer": 414.04
+ },
+ {
+  "article": "die",
+  "singular": "Seite",
+  "plural": "Seiten",
+  "ro": "pagină",
+  "learn": 313.92,
+  "test": 417.92,
+  "answer": 421.59
+ },
+ {
+  "article": "der",
+  "singular": "Text",
+  "plural": "Texte",
+  "ro": "text",
+  "learn": 319.79,
+  "test": 425.79,
+  "answer": 429.44
+ },
+ {
+  "article": "der",
+  "singular": "König",
+  "plural": "Könige",
+  "ro": "rege",
+  "learn": 325.41,
+  "test": 433.41,
+  "answer": 437.09
+ },
+ {
+  "article": "die",
+  "singular": "Zitrone",
+  "plural": "Zitronen",
+  "ro": "lămâie",
+  "learn": 331.0,
+  "test": 441.0,
+  "answer": 444.76
+ },
+ {
+  "article": "das",
+  "singular": "Beispiel",
+  "plural": "Beispiele",
+  "ro": "exemplu",
+  "learn": 337.08,
+  "test": 449.08,
+  "answer": 452.92
+ },
+ {
+  "article": "die",
+  "singular": "Größe",
+  "plural": "Größen",
+  "ro": "mărime",
+  "learn": 343.33,
+  "test": 457.33,
+  "answer": 461.09
+ },
+ {
+  "article": "der",
+  "singular": "Mund",
+  "plural": "Münder",
+  "ro": "gură",
+  "learn": 349.11,
+  "test": 465.11,
+  "answer": 468.77
+ },
+ {
+  "article": "die",
+  "singular": "Nichte",
+  "plural": "Nichten",
+  "ro": "nepoată",
+  "learn": 354.54,
+  "test": 472.54,
+  "answer": 476.37
+ },
+ {
+  "article": "die",
+  "singular": "Reise",
+  "plural": "Reisen",
+  "ro": "călătorie",
+  "learn": 360.41,
+  "test": 480.41,
+  "answer": 484.31
+ },
+ {
+  "article": "der",
+  "singular": "Bauer",
+  "plural": "Bauern",
+  "ro": "fermier",
+  "learn": 366.35,
+  "test": 488.35,
+  "answer": 492.23
+ },
+ {
+  "article": "der",
+  "singular": "Plan",
+  "plural": "Pläne",
+  "ro": "plan",
+  "learn": 371.98,
+  "test": 495.98,
+  "answer": 499.62
+ },
+ {
+  "article": "das",
+  "singular": "Problem",
+  "plural": "Probleme",
+  "ro": "problemă",
+  "learn": 377.51,
+  "test": 503.51,
+  "answer": 507.3
+ },
+ {
+  "article": "der",
+  "singular": "Frosch",
+  "plural": "Frösche",
+  "ro": "broască",
+  "learn": 383.54,
+  "test": 511.54,
+  "answer": 515.33
+ },
+ {
+  "article": "die",
+  "singular": "Kirsche",
+  "plural": "Kirschen",
+  "ro": "cireașă",
+  "learn": 389.26,
+  "test": 519.26,
+  "answer": 523.06
+ },
+ {
+  "article": "die",
+  "singular": "Nase",
+  "plural": "Nasen",
+  "ro": "nas",
+  "learn": 395.03,
+  "test": 527.03,
+  "answer": 530.73
+ },
+ {
+  "article": "das",
+  "singular": "Ende",
+  "plural": "Enden",
+  "ro": "sfârșit",
+  "learn": 400.71,
+  "test": 534.71,
+  "answer": 538.59
+ },
+ {
+  "article": "der",
+  "singular": "Pfirsich",
+  "plural": "Pfirsiche",
+  "ro": "piersică",
+  "learn": 406.73,
+  "test": 542.73,
+  "answer": 546.52
+ },
+ {
+  "article": "der",
+  "singular": "Schreibtisch",
+  "plural": "Schreibtische",
+  "ro": "masă de scris",
+  "learn": 412.67,
+  "test": 550.67,
+  "answer": 554.84
+ },
+ {
+  "article": "die",
+  "singular": "Zwiebel",
+  "plural": "Zwiebeln",
+  "ro": "ceapă",
+  "learn": 419.16,
+  "test": 559.16,
+  "answer": 562.79
+ },
+ {
+  "article": "der",
+  "singular": "Handschuh",
+  "plural": "Handschuhe",
+  "ro": "mănușă",
+  "learn": 424.86,
+  "test": 566.86,
+  "answer": 570.66
+ },
+ {
+  "article": "der",
+  "singular": "Keks",
+  "plural": "Kekse",
+  "ro": "biscuit",
+  "learn": 430.86,
+  "test": 574.86,
+  "answer": 578.74
+ },
+ {
+  "article": "die",
+  "singular": "Strecke",
+  "plural": "Strecken",
+  "ro": "traseu",
+  "learn": 436.57,
+  "test": 582.57,
+  "answer": 586.36
+ },
+ {
+  "article": "der",
+  "singular": "Fuß",
+  "plural": "Füße",
+  "ro": "laba piciorului",
+  "learn": 442.26,
+  "test": 590.26,
+  "answer": 594.54
+ },
+ {
+  "article": "die",
+  "singular": "Birne",
+  "plural": "Birnen",
+  "ro": "pară",
+  "learn": 448.38,
+  "test": 598.38,
+  "answer": 601.96
+ },
+ {
+  "article": "die",
+  "singular": "Waschmaschine",
+  "plural": "Waschmaschinen",
+  "ro": "mașină de spălat",
+  "learn": 453.83,
+  "test": 605.83,
+  "answer": 610.07
+ },
+ {
+  "article": "der",
+  "singular": "Hase",
+  "plural": "Hasen",
+  "ro": "iepure",
+  "learn": 460.54,
+  "test": 614.54,
+  "answer": 618.28
+ },
+ {
+  "article": "der",
+  "singular": "Traum",
+  "plural": "Träume",
+  "ro": "vis",
+  "learn": 466.17,
+  "test": 622.17,
+  "answer": 625.87
+ },
+ {
+  "article": "die",
+  "singular": "Socke",
+  "plural": "Socken",
+  "ro": "șosetă",
+  "learn": 471.85,
+  "test": 629.85,
+  "answer": 633.68
+ },
+ {
+  "article": "das",
+  "singular": "Bein",
+  "plural": "Beine",
+  "ro": "picior",
+  "learn": 477.51,
+  "test": 637.51,
+  "answer": 641.23
+ },
+ {
+  "article": "die",
+  "singular": "Dose",
+  "plural": "Dosen",
+  "ro": "cutie de conserve",
+  "learn": 483.11,
+  "test": 645.11,
+  "answer": 649.44
+ },
+ {
+  "article": "der",
+  "singular": "Kugelschreiber",
+  "plural": "Kugelschreiber",
+  "ro": "pix cu bilă",
+  "learn": 489.41,
+  "test": 653.41,
+  "answer": 657.44
+ },
+ {
+  "article": "der",
+  "singular": "Polizist",
+  "plural": "Polizisten",
+  "ro": "polițist",
+  "learn": 496.44,
+  "test": 662.44,
+  "answer": 666.27
+ },
+ {
+  "article": "die",
+  "singular": "Melone",
+  "plural": "Melonen",
+  "ro": "pepene",
+  "learn": 502.61,
+  "test": 670.61,
+  "answer": 674.24
+ },
+ {
+  "article": "die",
+  "singular": "Pflanze",
+  "plural": "Pflanzen",
+  "ro": "plantă",
+  "learn": 508.57,
+  "test": 678.57,
+  "answer": 682.23
+ },
+ {
+  "article": "der",
+  "singular": "Hof",
+  "plural": "Höfe",
+  "ro": "curte",
+  "learn": 514.35,
+  "test": 686.35,
+  "answer": 689.97
+ },
+ {
+  "article": "die",
+  "singular": "Seife",
+  "plural": "Seifen",
+  "ro": "săpun",
+  "learn": 519.76,
+  "test": 693.76,
+  "answer": 697.52
+ },
+ {
+  "article": "der",
+  "singular": "Pullover",
+  "plural": "Pullover",
+  "ro": "pulover",
+  "learn": 525.64,
+  "test": 701.64,
+  "answer": 705.39
+ },
+ {
+  "article": "der",
+  "singular": "Bekannte",
+  "plural": "Bekannten",
+  "ro": "cunoscut",
+  "learn": 531.64,
+  "test": 709.64,
+  "answer": 713.43
+ },
+ {
+  "article": "das",
+  "singular": "Häuschen",
+  "plural": "Häuschen",
+  "ro": "căsuță",
+  "learn": 537.57,
+  "test": 717.57,
+  "answer": 721.32
+ },
+ {
+  "article": "der",
+  "singular": "Apfelsaft",
+  "plural": "Apfelsäfte",
+  "ro": "suc de mere",
+  "learn": 543.59,
+  "test": 725.59,
+  "answer": 729.55
+ },
+ {
+  "article": "die",
+  "singular": "Traube",
+  "plural": "Trauben",
+  "ro": "strugure",
+  "learn": 550.09,
+  "test": 734.09,
+  "answer": 737.91
+ },
+ {
+  "article": "der",
+  "singular": "Arm",
+  "plural": "Arme",
+  "ro": "braț",
+  "learn": 555.99,
+  "test": 741.99,
+  "answer": 745.77
+ },
+ {
+  "article": "der",
+  "singular": "Laden",
+  "plural": "Läden",
+  "ro": "prăvălie",
+  "learn": 561.75,
+  "test": 749.75,
+  "answer": 753.67
+ },
+ {
+  "article": "das",
+  "singular": "Vitamin",
+  "plural": "Vitamine",
+  "ro": "vitamină",
+  "learn": 567.51,
+  "test": 757.51,
+  "answer": 761.37
+ },
+ {
+  "article": "das",
+  "singular": "Auge",
+  "plural": "Augen",
+  "ro": "ochi",
+  "learn": 573.66,
+  "test": 765.66,
+  "answer": 769.28
+ },
+ {
+  "article": "der",
+  "singular": "Anruf",
+  "plural": "Anrufe",
+  "ro": "apel telefonic",
+  "learn": 579.3,
+  "test": 773.3,
+  "answer": 777.5
+ },
+ {
+  "article": "die",
+  "singular": "Cousine",
+  "plural": "Cousinen",
+  "ro": "verișoară",
+  "learn": 585.73,
+  "test": 781.73,
+  "answer": 785.61
+ },
+ {
+  "article": "der",
+  "singular": "Rücken",
+  "plural": "Rücken",
+  "ro": "spate",
+  "learn": 591.59,
+  "test": 789.59,
+  "answer": 793.35
+ }
+]
