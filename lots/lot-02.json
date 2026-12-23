@@ -1,0 +1,902 @@
+[
+ {
+  "article": "die",
+  "singular": "Adresse",
+  "plural": "Adressen",
+  "ro": "adresă",
+  "learn": 0.0,
+  "test": 0.0,
+  "answer": 3.78
+ },
+ {
+  "article": "das",
+  "singular": "Museum",
+  "plural": "Museen",
+  "ro": "muzeu",
+  "learn": 5.98,
+  "test": 7.98,
+  "answer": 11.75
+ },
+ {
+  "article": "das",
+  "singular": "Sofa",
+  "plural": "Sofas",
+  "ro": "canapea",
+  "learn": 11.97,
+  "test": 15.97,
+  "answer": 19.69
+ },
+ {
+  "article": "die",
+  "singular": "Tomate",
+  "plural": "Tomaten",
+  "ro": "roșie",
+  "learn": 17.89,
+  "test": 23.89,
+  "answer": 27.63
+ },
+ {
+  "article": "das",
+  "singular": "Handy",
+  "plural": "Handys",
+  "ro": "telefon mobil",
+  "learn": 23.84,
+  "test": 31.84,
+  "answer": 35.92
+ },
+ {
+  "article": "das",
+  "singular": "Heft",
+  "plural": "Hefte",
+  "ro": "caiet",
+  "learn": 30.03,
+  "test": 40.03,
+  "answer": 43.73
+ },
+ {
+  "article": "der",
+  "singular": "Mensch",
+  "plural": "Menschen",
+  "ro": "om",
+  "learn": 35.68,
+  "test": 47.68,
+  "answer": 51.21
+ },
+ {
+  "article": "das",
+  "singular": "Geschenk",
+  "plural": "Geschenke",
+  "ro": "cadou",
+  "learn": 41.16,
+  "test": 55.16,
+  "answer": 58.83
+ },
+ {
+  "article": "die",
+  "singular": "Jacke",
+  "plural": "Jacken",
+  "ro": "geacă",
+  "learn": 46.91,
+  "test": 62.91,
+  "answer": 66.62
+ },
+ {
+  "article": "der",
+  "singular": "Wind",
+  "plural": "Winde",
+  "ro": "vânt",
+  "learn": 52.45,
+  "test": 70.45,
+  "answer": 74.22
+ },
+ {
+  "article": "die",
+  "singular": "Party",
+  "plural": "Partys",
+  "ro": "petrecere",
+  "learn": 58.04,
+  "test": 78.04,
+  "answer": 81.89
+ },
+ {
+  "article": "der",
+  "singular": "Meter",
+  "plural": "Meter",
+  "ro": "metru",
+  "learn": 64.01,
+  "test": 86.01,
+  "answer": 89.69
+ },
+ {
+  "article": "der",
+  "singular": "Einkauf",
+  "plural": "Einkäufe",
+  "ro": "cumpărătură",
+  "learn": 69.81,
+  "test": 93.81,
+  "answer": 97.76
+ },
+ {
+  "article": "das",
+  "singular": "Ei",
+  "plural": "Eier",
+  "ro": "ou",
+  "learn": 76.16,
+  "test": 102.16,
+  "answer": 105.69
+ },
+ {
+  "article": "das",
+  "singular": "Papier",
+  "plural": "Papiere",
+  "ro": "hârtie",
+  "learn": 81.49,
+  "test": 109.49,
+  "answer": 113.23
+ },
+ {
+  "article": "der",
+  "singular": "Kindergarten",
+  "plural": "Kindergärten",
+  "ro": "grădiniță",
+  "learn": 87.37,
+  "test": 117.37,
+  "answer": 121.3
+ },
+ {
+  "article": "das",
+  "singular": "Hotel",
+  "plural": "Hotels",
+  "ro": "hotel",
+  "learn": 94.0,
+  "test": 126.0,
+  "answer": 129.75
+ },
+ {
+  "article": "der",
+  "singular": "See",
+  "plural": "Seen",
+  "ro": "lac",
+  "learn": 100.03,
+  "test": 134.03,
+  "answer": 137.67
+ },
+ {
+  "article": "der",
+  "singular": "Koch",
+  "plural": "Köche",
+  "ro": "bucătar",
+  "learn": 105.56,
+  "test": 141.56,
+  "answer": 145.39
+ },
+ {
+  "article": "die",
+  "singular": "Arbeit",
+  "plural": "Arbeiten",
+  "ro": "muncă",
+  "learn": 111.07,
+  "test": 149.07,
+  "answer": 152.77
+ },
+ {
+  "article": "der",
+  "singular": "Nachbar",
+  "plural": "Nachbarn",
+  "ro": "vecin",
+  "learn": 117.05,
+  "test": 157.05,
+  "answer": 160.79
+ },
+ {
+  "article": "das",
+  "singular": "Wohnzimmer",
+  "plural": "Wohnzimmer",
+  "ro": "sufragerie",
+  "learn": 122.81,
+  "test": 164.81,
+  "answer": 168.87
+ },
+ {
+  "article": "die",
+  "singular": "Sprache",
+  "plural": "Sprachen",
+  "ro": "limbă",
+  "learn": 129.22,
+  "test": 173.22,
+  "answer": 176.93
+ },
+ {
+  "article": "der",
+  "singular": "Markt",
+  "plural": "Märkte",
+  "ro": "piață",
+  "learn": 135.05,
+  "test": 181.05,
+  "answer": 184.71
+ },
+ {
+  "article": "die",
+  "singular": "Bahn",
+  "plural": "Bahnen",
+  "ro": "cale ferată",
+  "learn": 140.73,
+  "test": 188.73,
+  "answer": 192.71
+ },
+ {
+  "article": "die",
+  "singular": "Flasche",
+  "plural": "Flaschen",
+  "ro": "sticlă",
+  "learn": 146.49,
+  "test": 196.49,
+  "answer": 200.28
+ },
+ {
+  "article": "der",
+  "singular": "Schüler",
+  "plural": "Schüler",
+  "ro": "elev",
+  "learn": 152.12,
+  "test": 204.12,
+  "answer": 207.8
+ },
+ {
+  "article": "der",
+  "singular": "Berg",
+  "plural": "Berge",
+  "ro": "munte",
+  "learn": 157.76,
+  "test": 211.76,
+  "answer": 215.5
+ },
+ {
+  "article": "die",
+  "singular": "Wohnung",
+  "plural": "Wohnungen",
+  "ro": "apartament",
+  "learn": 163.35,
+  "test": 219.35,
+  "answer": 223.37
+ },
+ {
+  "article": "das",
+  "singular": "Café",
+  "plural": "Cafés",
+  "ro": "cafenea",
+  "learn": 169.35,
+  "test": 227.35,
+  "answer": 231.05
+ },
+ {
+  "article": "der",
+  "singular": "Film",
+  "plural": "Filme",
+  "ro": "film",
+  "learn": 175.09,
+  "test": 235.09,
+  "answer": 238.77
+ },
+ {
+  "article": "das",
+  "singular": "Kleid",
+  "plural": "Kleider",
+  "ro": "rochie",
+  "learn": 180.65,
+  "test": 242.65,
+  "answer": 246.4
+ },
+ {
+  "article": "der",
+  "singular": "Schrank",
+  "plural": "Schränke",
+  "ro": "dulap",
+  "learn": 186.37,
+  "test": 250.37,
+  "answer": 254.17
+ },
+ {
+  "article": "das",
+  "singular": "Feuer",
+  "plural": "Feuer",
+  "ro": "foc",
+  "learn": 192.08,
+  "test": 258.08,
+  "answer": 261.82
+ },
+ {
+  "article": "das",
+  "singular": "Stück",
+  "plural": "Stücke",
+  "ro": "bucată",
+  "learn": 197.79,
+  "test": 265.79,
+  "answer": 269.56
+ },
+ {
+  "article": "die",
+  "singular": "Dusche",
+  "plural": "Duschen",
+  "ro": "duș",
+  "learn": 203.43,
+  "test": 273.43,
+  "answer": 277.13
+ },
+ {
+  "article": "das",
+  "singular": "Bier",
+  "plural": "Biere",
+  "ro": "bere",
+  "learn": 208.97,
+  "test": 280.97,
+  "answer": 284.64
+ },
+ {
+  "article": "die",
+  "singular": "Schokolade",
+  "plural": "Schokoladen",
+  "ro": "ciocolată",
+  "learn": 214.46,
+  "test": 288.46,
+  "answer": 292.34
+ },
+ {
+  "article": "das",
+  "singular": "Schiff",
+  "plural": "Schiffe",
+  "ro": "vapor",
+  "learn": 220.69,
+  "test": 296.69,
+  "answer": 300.49
+ },
+ {
+  "article": "das",
+  "singular": "Foto",
+  "plural": "Fotos",
+  "ro": "fotografie",
+  "learn": 226.26,
+  "test": 304.26,
+  "answer": 308.25
+ },
+ {
+  "article": "der",
+  "singular": "Stern",
+  "plural": "Sterne",
+  "ro": "stea",
+  "learn": 232.33,
+  "test": 312.33,
+  "answer": 315.95
+ },
+ {
+  "article": "das",
+  "singular": "Wort",
+  "plural": "Wörter",
+  "ro": "cuvânt",
+  "learn": 237.91,
+  "test": 319.91,
+  "answer": 323.64
+ },
+ {
+  "article": "der",
+  "singular": "Brief",
+  "plural": "Briefe",
+  "ro": "scrisoare",
+  "learn": 243.63,
+  "test": 327.63,
+  "answer": 331.53
+ },
+ {
+  "article": "der",
+  "singular": "Kühlschrank",
+  "plural": "Kühlschränke",
+  "ro": "frigider",
+  "learn": 249.45,
+  "test": 335.45,
+  "answer": 339.3
+ },
+ {
+  "article": "das",
+  "singular": "Kilo",
+  "plural": "Kilos",
+  "ro": "kilogram",
+  "learn": 255.61,
+  "test": 343.61,
+  "answer": 347.48
+ },
+ {
+  "article": "das",
+  "singular": "Restaurant",
+  "plural": "Restaurants",
+  "ro": "restaurant",
+  "learn": 261.62,
+  "test": 351.62,
+  "answer": 355.57
+ },
+ {
+  "article": "der",
+  "singular": "Teller",
+  "plural": "Teller",
+  "ro": "farfurie",
+  "learn": 268.02,
+  "test": 360.02,
+  "answer": 363.92
+ },
+ {
+  "article": "die",
+  "singular": "Mütze",
+  "plural": "Mützen",
+  "ro": "căciulă",
+  "learn": 273.82,
+  "test": 367.82,
+  "answer": 371.58
+ },
+ {
+  "article": "das",
+  "singular": "Ziel",
+  "plural": "Ziele",
+  "ro": "destinație",
+  "learn": 279.45,
+  "test": 375.45,
+  "answer": 379.44
+ },
+ {
+  "article": "die",
+  "singular": "Kartoffel",
+  "plural": "Kartoffeln",
+  "ro": "cartof",
+  "learn": 285.41,
+  "test": 383.41,
+  "answer": 387.17
+ },
+ {
+  "article": "der",
+  "singular": "Saft",
+  "plural": "Säfte",
+  "ro": "suc",
+  "learn": 291.38,
+  "test": 391.38,
+  "answer": 395.01
+ },
+ {
+  "article": "die",
+  "singular": "Suppe",
+  "plural": "Suppen",
+  "ro": "supă",
+  "learn": 296.89,
+  "test": 398.89,
+  "answer": 402.61
+ },
+ {
+  "article": "die",
+  "singular": "Antwort",
+  "plural": "Antworten",
+  "ro": "răspuns",
+  "learn": 302.46,
+  "test": 406.46,
+  "answer": 410.35
+ },
+ {
+  "article": "der",
+  "singular": "Kellner",
+  "plural": "Kellner",
+  "ro": "chelner",
+  "learn": 308.7,
+  "test": 414.7,
+  "answer": 418.38
+ },
+ {
+  "article": "der",
+  "singular": "Schlüssel",
+  "plural": "Schlüssel",
+  "ro": "cheie",
+  "learn": 314.54,
+  "test": 422.54,
+  "answer": 426.13
+ },
+ {
+  "article": "die",
+  "singular": "Torte",
+  "plural": "Torten",
+  "ro": "tort",
+  "learn": 320.12,
+  "test": 430.12,
+  "answer": 433.8
+ },
+ {
+  "article": "die",
+  "singular": "E-Mail",
+  "plural": "E-Mails",
+  "ro": "e-mail",
+  "learn": 325.76,
+  "test": 437.76,
+  "answer": 441.49
+ },
+ {
+  "article": "der",
+  "singular": "Preis",
+  "plural": "Preise",
+  "ro": "preț",
+  "learn": 331.62,
+  "test": 445.62,
+  "answer": 449.28
+ },
+ {
+  "article": "die",
+  "singular": "Gabel",
+  "plural": "Gabeln",
+  "ro": "furculiță",
+  "learn": 337.36,
+  "test": 453.36,
+  "answer": 457.27
+ },
+ {
+  "article": "das",
+  "singular": "Schwein",
+  "plural": "Schweine",
+  "ro": "porc",
+  "learn": 343.16,
+  "test": 461.16,
+  "answer": 464.8
+ },
+ {
+  "article": "der",
+  "singular": "Rock",
+  "plural": "Röcke",
+  "ro": "fustă",
+  "learn": 348.81,
+  "test": 468.81,
+  "answer": 472.51
+ },
+ {
+  "article": "der",
+  "singular": "Bahnhof",
+  "plural": "Bahnhöfe",
+  "ro": "gară",
+  "learn": 354.2,
+  "test": 476.2,
+  "answer": 479.84
+ },
+ {
+  "article": "das",
+  "singular": "Meer",
+  "plural": "Meere",
+  "ro": "mare",
+  "learn": 360.07,
+  "test": 484.07,
+  "answer": 487.74
+ },
+ {
+  "article": "der",
+  "singular": "Koffer",
+  "plural": "Koffer",
+  "ro": "valiză",
+  "learn": 365.71,
+  "test": 491.71,
+  "answer": 495.55
+ },
+ {
+  "article": "das",
+  "singular": "Fahrrad",
+  "plural": "Fahrräder",
+  "ro": "bicicletă",
+  "learn": 371.53,
+  "test": 499.53,
+  "answer": 503.46
+ },
+ {
+  "article": "der",
+  "singular": "Fluss",
+  "plural": "Flüsse",
+  "ro": "râu",
+  "learn": 377.66,
+  "test": 507.66,
+  "answer": 511.29
+ },
+ {
+  "article": "die",
+  "singular": "Bitte",
+  "plural": "Bitten",
+  "ro": "rugăminte",
+  "learn": 383.15,
+  "test": 515.15,
+  "answer": 519.07
+ },
+ {
+  "article": "das",
+  "singular": "Badezimmer",
+  "plural": "Badezimmer",
+  "ro": "baie",
+  "learn": 389.0,
+  "test": 523.0,
+  "answer": 526.62
+ },
+ {
+  "article": "die",
+  "singular": "Maus",
+  "plural": "Mäuse",
+  "ro": "șoarece",
+  "learn": 395.15,
+  "test": 531.15,
+  "answer": 534.97
+ },
+ {
+  "article": "das",
+  "singular": "Hemd",
+  "plural": "Hemden",
+  "ro": "cămașă",
+  "learn": 400.74,
+  "test": 538.74,
+  "answer": 542.49
+ },
+ {
+  "article": "der",
+  "singular": "Bäcker",
+  "plural": "Bäcker",
+  "ro": "brutar",
+  "learn": 406.34,
+  "test": 546.34,
+  "answer": 550.24
+ },
+ {
+  "article": "der",
+  "singular": "Bleistift",
+  "plural": "Bleistifte",
+  "ro": "creion",
+  "learn": 412.15,
+  "test": 554.15,
+  "answer": 557.92
+ },
+ {
+  "article": "die",
+  "singular": "Hose",
+  "plural": "Hosen",
+  "ro": "pantaloni",
+  "learn": 418.4,
+  "test": 562.4,
+  "answer": 566.22
+ },
+ {
+  "article": "das",
+  "singular": "Getränk",
+  "plural": "Getränke",
+  "ro": "băutură",
+  "learn": 424.19,
+  "test": 570.19,
+  "answer": 574.03
+ },
+ {
+  "article": "das",
+  "singular": "Messer",
+  "plural": "Messer",
+  "ro": "cuțit",
+  "learn": 430.23,
+  "test": 578.23,
+  "answer": 581.97
+ },
+ {
+  "article": "der",
+  "singular": "Wald",
+  "plural": "Wälder",
+  "ro": "pădure",
+  "learn": 435.91,
+  "test": 585.91,
+  "answer": 589.63
+ },
+ {
+  "article": "der",
+  "singular": "Wein",
+  "plural": "Weine",
+  "ro": "vin",
+  "learn": 441.47,
+  "test": 593.47,
+  "answer": 597.08
+ },
+ {
+  "article": "die",
+  "singular": "Gurke",
+  "plural": "Gurken",
+  "ro": "castravete",
+  "learn": 446.98,
+  "test": 600.98,
+  "answer": 604.91
+ },
+ {
+  "article": "das",
+  "singular": "Geschäft",
+  "plural": "Geschäfte",
+  "ro": "magazin",
+  "learn": 452.84,
+  "test": 608.84,
+  "answer": 612.68
+ },
+ {
+  "article": "die",
+  "singular": "Wurst",
+  "plural": "Würste",
+  "ro": "cârnat",
+  "learn": 458.75,
+  "test": 616.75,
+  "answer": 620.6
+ },
+ {
+  "article": "die",
+  "singular": "Karte",
+  "plural": "Karten",
+  "ro": "hartă",
+  "learn": 464.5,
+  "test": 624.5,
+  "answer": 628.21
+ },
+ {
+  "article": "der",
+  "singular": "Frühling",
+  "plural": "Frühlinge",
+  "ro": "primăvară",
+  "learn": 470.09,
+  "test": 632.09,
+  "answer": 635.93
+ },
+ {
+  "article": "die",
+  "singular": "Kuh",
+  "plural": "Kühe",
+  "ro": "vacă",
+  "learn": 476.06,
+  "test": 640.06,
+  "answer": 643.75
+ },
+ {
+  "article": "die",
+  "singular": "Tasche",
+  "plural": "Taschen",
+  "ro": "geantă",
+  "learn": 481.46,
+  "test": 647.46,
+  "answer": 651.22
+ },
+ {
+  "article": "der",
+  "singular": "Salat",
+  "plural": "Salate",
+  "ro": "salată",
+  "learn": 487.06,
+  "test": 655.06,
+  "answer": 658.82
+ },
+ {
+  "article": "der",
+  "singular": "Supermarkt",
+  "plural": "Supermärkte",
+  "ro": "supermarket",
+  "learn": 492.97,
+  "test": 662.97,
+  "answer": 666.98
+ },
+ {
+  "article": "das",
+  "singular": "Pferd",
+  "plural": "Pferde",
+  "ro": "cal",
+  "learn": 499.53,
+  "test": 671.53,
+  "answer": 675.14
+ },
+ {
+  "article": "das",
+  "singular": "Wochenende",
+  "plural": "Wochenenden",
+  "ro": "weekend",
+  "learn": 505.13,
+  "test": 679.13,
+  "answer": 682.84
+ },
+ {
+  "article": "der",
+  "singular": "Schuh",
+  "plural": "Schuhe",
+  "ro": "pantof",
+  "learn": 511.25,
+  "test": 687.25,
+  "answer": 690.99
+ },
+ {
+  "article": "der",
+  "singular": "Computer",
+  "plural": "Computer",
+  "ro": "calculator",
+  "learn": 516.86,
+  "test": 694.86,
+  "answer": 698.82
+ },
+ {
+  "article": "das",
+  "singular": "Büro",
+  "plural": "Büros",
+  "ro": "birou",
+  "learn": 523.11,
+  "test": 703.11,
+  "answer": 706.89
+ },
+ {
+  "article": "das",
+  "singular": "Huhn",
+  "plural": "Hühner",
+  "ro": "găină",
+  "learn": 528.87,
+  "test": 710.87,
+  "answer": 714.66
+ },
+ {
+  "article": "die",
+  "singular": "Nachbarin",
+  "plural": "Nachbarinnen",
+  "ro": "vecină",
+  "learn": 534.4,
+  "test": 718.4,
+  "answer": 722.16
+ },
+ {
+  "article": "der",
+  "singular": "Fisch",
+  "plural": "Fische",
+  "ro": "pește",
+  "learn": 540.43,
+  "test": 726.43,
+  "answer": 730.06
+ },
+ {
+  "article": "das",
+  "singular": "Theater",
+  "plural": "Theater",
+  "ro": "teatru",
+  "learn": 545.78,
+  "test": 733.78,
+  "answer": 737.44
+ },
+ {
+  "article": "der",
+  "singular": "Zug",
+  "plural": "Züge",
+  "ro": "tren",
+  "learn": 551.83,
+  "test": 741.83,
+  "answer": 745.46
+ },
+ {
+  "article": "die",
+  "singular": "Wand",
+  "plural": "Wände",
+  "ro": "perete",
+  "learn": 557.22,
+  "test": 749.22,
+  "answer": 752.91
+ },
+ {
+  "article": "die",
+  "singular": "Klasse",
+  "plural": "Klassen",
+  "ro": "clasă",
+  "learn": 562.73,
+  "test": 756.73,
+  "answer": 760.4
+ },
+ {
+  "article": "der",
+  "singular": "Mantel",
+  "plural": "Mäntel",
+  "ro": "palton",
+  "learn": 568.28,
+  "test": 764.28,
+  "answer": 768.03
+ },
+ {
+  "article": "das",
+  "singular": "Schlafzimmer",
+  "plural": "Schlafzimmer",
+  "ro": "dormitor",
+  "learn": 573.97,
+  "test": 771.97,
+  "answer": 775.85
+ }
+]

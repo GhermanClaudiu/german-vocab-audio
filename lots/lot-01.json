@@ -1,0 +1,902 @@
+[
+ {
+  "article": "die",
+  "singular": "Sekunde",
+  "plural": "Sekunden",
+  "ro": "secundă",
+  "learn": 0.0,
+  "test": 0.0,
+  "answer": 3.85
+ },
+ {
+  "article": "das",
+  "singular": "Tier",
+  "plural": "Tiere",
+  "ro": "animal",
+  "learn": 6.2,
+  "test": 8.2,
+  "answer": 11.97
+ },
+ {
+  "article": "der",
+  "singular": "Weg",
+  "plural": "Wege",
+  "ro": "drum",
+  "learn": 11.91,
+  "test": 15.91,
+  "answer": 19.57
+ },
+ {
+  "article": "der",
+  "singular": "Sohn",
+  "plural": "Söhne",
+  "ro": "fiu",
+  "learn": 17.42,
+  "test": 23.42,
+  "answer": 27.02
+ },
+ {
+  "article": "die",
+  "singular": "Straße",
+  "plural": "Straßen",
+  "ro": "stradă",
+  "learn": 22.78,
+  "test": 30.78,
+  "answer": 34.49
+ },
+ {
+  "article": "die",
+  "singular": "Lampe",
+  "plural": "Lampen",
+  "ro": "lampă",
+  "learn": 28.62,
+  "test": 38.62,
+  "answer": 42.31
+ },
+ {
+  "article": "der",
+  "singular": "Winter",
+  "plural": "Winter",
+  "ro": "iarnă",
+  "learn": 34.2,
+  "test": 46.2,
+  "answer": 49.94
+ },
+ {
+  "article": "der",
+  "singular": "Hund",
+  "plural": "Hunde",
+  "ro": "câine",
+  "learn": 40.07,
+  "test": 54.07,
+  "answer": 57.68
+ },
+ {
+  "article": "das",
+  "singular": "Kind",
+  "plural": "Kinder",
+  "ro": "copil",
+  "learn": 45.43,
+  "test": 61.43,
+  "answer": 65.1
+ },
+ {
+  "article": "der",
+  "singular": "Bus",
+  "plural": "Busse",
+  "ro": "autobuz",
+  "learn": 51.03,
+  "test": 69.03,
+  "answer": 72.94
+ },
+ {
+  "article": "der",
+  "singular": "Park",
+  "plural": "Parks",
+  "ro": "parc",
+  "learn": 56.64,
+  "test": 76.64,
+  "answer": 80.32
+ },
+ {
+  "article": "die",
+  "singular": "Orange",
+  "plural": "Orangen",
+  "ro": "portocală",
+  "learn": 62.27,
+  "test": 84.27,
+  "answer": 88.17
+ },
+ {
+  "article": "die",
+  "singular": "Schule",
+  "plural": "Schulen",
+  "ro": "școală",
+  "learn": 68.37,
+  "test": 92.37,
+  "answer": 96.13
+ },
+ {
+  "article": "das",
+  "singular": "Auto",
+  "plural": "Autos",
+  "ro": "mașină",
+  "learn": 74.03,
+  "test": 100.03,
+  "answer": 103.79
+ },
+ {
+  "article": "die",
+  "singular": "Uhr",
+  "plural": "Uhren",
+  "ro": "ceas",
+  "learn": 79.96,
+  "test": 107.96,
+  "answer": 111.62
+ },
+ {
+  "article": "der",
+  "singular": "Mittwoch",
+  "plural": "Mittwoche",
+  "ro": "miercuri",
+  "learn": 85.5,
+  "test": 115.5,
+  "answer": 119.27
+ },
+ {
+  "article": "der",
+  "singular": "Vater",
+  "plural": "Väter",
+  "ro": "tată",
+  "learn": 91.46,
+  "test": 123.46,
+  "answer": 127.04
+ },
+ {
+  "article": "das",
+  "singular": "T-Shirt",
+  "plural": "T-Shirts",
+  "ro": "tricou",
+  "learn": 96.97,
+  "test": 130.97,
+  "answer": 134.7
+ },
+ {
+  "article": "die",
+  "singular": "Zeit",
+  "plural": "Zeiten",
+  "ro": "timp",
+  "learn": 103.21,
+  "test": 139.21,
+  "answer": 142.79
+ },
+ {
+  "article": "der",
+  "singular": "Apfel",
+  "plural": "Äpfel",
+  "ro": "măr",
+  "learn": 108.9,
+  "test": 146.9,
+  "answer": 150.5
+ },
+ {
+  "article": "die",
+  "singular": "Mutter",
+  "plural": "Mütter",
+  "ro": "mamă",
+  "learn": 114.42,
+  "test": 154.42,
+  "answer": 158.1
+ },
+ {
+  "article": "die",
+  "singular": "Frau",
+  "plural": "Frauen",
+  "ro": "femeie",
+  "learn": 119.85,
+  "test": 161.85,
+  "answer": 165.6
+ },
+ {
+  "article": "der",
+  "singular": "Lehrer",
+  "plural": "Lehrer",
+  "ro": "profesor",
+  "learn": 125.57,
+  "test": 169.57,
+  "answer": 173.38
+ },
+ {
+  "article": "der",
+  "singular": "Name",
+  "plural": "Namen",
+  "ro": "nume",
+  "learn": 131.26,
+  "test": 177.26,
+  "answer": 180.89
+ },
+ {
+  "article": "das",
+  "singular": "Bett",
+  "plural": "Betten",
+  "ro": "pat",
+  "learn": 136.86,
+  "test": 184.86,
+  "answer": 188.43
+ },
+ {
+  "article": "die",
+  "singular": "Blume",
+  "plural": "Blumen",
+  "ro": "floare",
+  "learn": 142.22,
+  "test": 192.22,
+  "answer": 195.96
+ },
+ {
+  "article": "der",
+  "singular": "Freitag",
+  "plural": "Freitage",
+  "ro": "vineri",
+  "learn": 147.84,
+  "test": 199.84,
+  "answer": 203.5
+ },
+ {
+  "article": "das",
+  "singular": "Haar",
+  "plural": "Haare",
+  "ro": "păr",
+  "learn": 153.79,
+  "test": 207.79,
+  "answer": 211.27
+ },
+ {
+  "article": "das",
+  "singular": "Taxi",
+  "plural": "Taxis",
+  "ro": "taxi",
+  "learn": 159.27,
+  "test": 215.27,
+  "answer": 218.93
+ },
+ {
+  "article": "der",
+  "singular": "Kalender",
+  "plural": "Kalender",
+  "ro": "calendar",
+  "learn": 165.02,
+  "test": 223.02,
+  "answer": 226.87
+ },
+ {
+  "article": "der",
+  "singular": "Freund",
+  "plural": "Freunde",
+  "ro": "prieten",
+  "learn": 171.17,
+  "test": 231.17,
+  "answer": 234.9
+ },
+ {
+  "article": "die",
+  "singular": "Familie",
+  "plural": "Familien",
+  "ro": "familie",
+  "learn": 176.94,
+  "test": 238.94,
+  "answer": 242.77
+ },
+ {
+  "article": "die",
+  "singular": "Hausaufgabe",
+  "plural": "Hausaufgaben",
+  "ro": "temă pentru acasă",
+  "learn": 182.99,
+  "test": 246.99,
+  "answer": 251.27
+ },
+ {
+  "article": "der",
+  "singular": "Dienstag",
+  "plural": "Dienstage",
+  "ro": "marți",
+  "learn": 189.82,
+  "test": 255.82,
+  "answer": 259.49
+ },
+ {
+  "article": "der",
+  "singular": "Stuhl",
+  "plural": "Stühle",
+  "ro": "scaun",
+  "learn": 195.93,
+  "test": 263.93,
+  "answer": 267.7
+ },
+ {
+  "article": "die",
+  "singular": "Stunde",
+  "plural": "Stunden",
+  "ro": "oră",
+  "learn": 201.55,
+  "test": 271.55,
+  "answer": 275.11
+ },
+ {
+  "article": "die",
+  "singular": "Toilette",
+  "plural": "Toiletten",
+  "ro": "toaletă",
+  "learn": 207.1,
+  "test": 279.1,
+  "answer": 282.86
+ },
+ {
+  "article": "der",
+  "singular": "Garten",
+  "plural": "Gärten",
+  "ro": "grădină",
+  "learn": 212.99,
+  "test": 286.99,
+  "answer": 290.79
+ },
+ {
+  "article": "der",
+  "singular": "Kuchen",
+  "plural": "Kuchen",
+  "ro": "prăjitură",
+  "learn": 218.91,
+  "test": 294.91,
+  "answer": 298.82
+ },
+ {
+  "article": "die",
+  "singular": "Frage",
+  "plural": "Fragen",
+  "ro": "întrebare",
+  "learn": 224.91,
+  "test": 302.91,
+  "answer": 306.75
+ },
+ {
+  "article": "die",
+  "singular": "Tochter",
+  "plural": "Töchter",
+  "ro": "fiică",
+  "learn": 231.05,
+  "test": 311.05,
+  "answer": 314.73
+ },
+ {
+  "article": "der",
+  "singular": "Samstag",
+  "plural": "Samstage",
+  "ro": "sâmbătă",
+  "learn": 236.69,
+  "test": 318.69,
+  "answer": 322.49
+ },
+ {
+  "article": "die",
+  "singular": "Hand",
+  "plural": "Hände",
+  "ro": "mână",
+  "learn": 242.85,
+  "test": 326.85,
+  "answer": 330.49
+ },
+ {
+  "article": "der",
+  "singular": "Baum",
+  "plural": "Bäume",
+  "ro": "copac",
+  "learn": 248.21,
+  "test": 334.21,
+  "answer": 337.93
+ },
+ {
+  "article": "der",
+  "singular": "Geburtstag",
+  "plural": "Geburtstage",
+  "ro": "zi de naștere",
+  "learn": 253.86,
+  "test": 341.86,
+  "answer": 345.93
+ },
+ {
+  "article": "die",
+  "singular": "Küche",
+  "plural": "Küchen",
+  "ro": "bucătărie",
+  "learn": 260.4,
+  "test": 350.4,
+  "answer": 354.3
+ },
+ {
+  "article": "die",
+  "singular": "Katze",
+  "plural": "Katzen",
+  "ro": "pisică",
+  "learn": 266.24,
+  "test": 358.24,
+  "answer": 361.95
+ },
+ {
+  "article": "das",
+  "singular": "Jahr",
+  "plural": "Jahre",
+  "ro": "an",
+  "learn": 271.83,
+  "test": 365.83,
+  "answer": 369.37
+ },
+ {
+  "article": "das",
+  "singular": "Brot",
+  "plural": "Brote",
+  "ro": "pâine",
+  "learn": 277.32,
+  "test": 373.32,
+  "answer": 376.89
+ },
+ {
+  "article": "die",
+  "singular": "Minute",
+  "plural": "Minuten",
+  "ro": "minut",
+  "learn": 282.86,
+  "test": 380.86,
+  "answer": 384.58
+ },
+ {
+  "article": "die",
+  "singular": "Lehrerin",
+  "plural": "Lehrerinnen",
+  "ro": "profesoară",
+  "learn": 288.78,
+  "test": 388.78,
+  "answer": 392.72
+ },
+ {
+  "article": "das",
+  "singular": "Baby",
+  "plural": "Babys",
+  "ro": "bebeluș",
+  "learn": 294.88,
+  "test": 396.88,
+  "answer": 400.87
+ },
+ {
+  "article": "der",
+  "singular": "Nachmittag",
+  "plural": "Nachmittage",
+  "ro": "după-amiază",
+  "learn": 300.91,
+  "test": 404.91,
+  "answer": 408.92
+ },
+ {
+  "article": "die",
+  "singular": "Woche",
+  "plural": "Wochen",
+  "ro": "săptămână",
+  "learn": 307.5,
+  "test": 413.5,
+  "answer": 417.39
+ },
+ {
+  "article": "die",
+  "singular": "Jahreszeit",
+  "plural": "Jahreszeiten",
+  "ro": "anotimp",
+  "learn": 313.19,
+  "test": 421.19,
+  "answer": 425.04
+ },
+ {
+  "article": "der",
+  "singular": "Ball",
+  "plural": "Bälle",
+  "ro": "minge",
+  "learn": 319.82,
+  "test": 429.82,
+  "answer": 433.58
+ },
+ {
+  "article": "die",
+  "singular": "Banane",
+  "plural": "Bananen",
+  "ro": "banană",
+  "learn": 325.24,
+  "test": 437.24,
+  "answer": 441.03
+ },
+ {
+  "article": "der",
+  "singular": "Monat",
+  "plural": "Monate",
+  "ro": "lună",
+  "learn": 331.07,
+  "test": 445.07,
+  "answer": 448.72
+ },
+ {
+  "article": "der",
+  "singular": "Großvater",
+  "plural": "Großväter",
+  "ro": "bunic",
+  "learn": 336.85,
+  "test": 452.85,
+  "answer": 456.57
+ },
+ {
+  "article": "die",
+  "singular": "Uhrzeit",
+  "plural": "Uhrzeiten",
+  "ro": "oră exactă",
+  "learn": 343.05,
+  "test": 461.05,
+  "answer": 465.28
+ },
+ {
+  "article": "das",
+  "singular": "Zimmer",
+  "plural": "Zimmer",
+  "ro": "cameră",
+  "learn": 349.64,
+  "test": 469.64,
+  "answer": 473.29
+ },
+ {
+  "article": "der",
+  "singular": "Stift",
+  "plural": "Stifte",
+  "ro": "pix",
+  "learn": 355.19,
+  "test": 477.19,
+  "answer": 480.86
+ },
+ {
+  "article": "der",
+  "singular": "Tisch",
+  "plural": "Tische",
+  "ro": "masă",
+  "learn": 360.74,
+  "test": 484.74,
+  "answer": 488.43
+ },
+ {
+  "article": "das",
+  "singular": "Bild",
+  "plural": "Bilder",
+  "ro": "imagine",
+  "learn": 366.17,
+  "test": 492.17,
+  "answer": 496.07
+ },
+ {
+  "article": "die",
+  "singular": "Großmutter",
+  "plural": "Großmütter",
+  "ro": "bunică",
+  "learn": 371.9,
+  "test": 499.9,
+  "answer": 503.66
+ },
+ {
+  "article": "der",
+  "singular": "Sommer",
+  "plural": "Sommer",
+  "ro": "vară",
+  "learn": 377.99,
+  "test": 507.99,
+  "answer": 511.67
+ },
+ {
+  "article": "das",
+  "singular": "Mädchen",
+  "plural": "Mädchen",
+  "ro": "fată",
+  "learn": 383.57,
+  "test": 515.57,
+  "answer": 519.16
+ },
+ {
+  "article": "der",
+  "singular": "Junge",
+  "plural": "Jungen",
+  "ro": "băiat",
+  "learn": 389.32,
+  "test": 523.32,
+  "answer": 526.99
+ },
+ {
+  "article": "die",
+  "singular": "Tante",
+  "plural": "Tanten",
+  "ro": "mătușă",
+  "learn": 394.72,
+  "test": 530.72,
+  "answer": 534.51
+ },
+ {
+  "article": "die",
+  "singular": "Nummer",
+  "plural": "Nummern",
+  "ro": "număr",
+  "learn": 400.37,
+  "test": 538.37,
+  "answer": 542.05
+ },
+ {
+  "article": "das",
+  "singular": "Telefon",
+  "plural": "Telefone",
+  "ro": "telefon",
+  "learn": 405.76,
+  "test": 545.76,
+  "answer": 549.53
+ },
+ {
+  "article": "das",
+  "singular": "Glas",
+  "plural": "Gläser",
+  "ro": "pahar",
+  "learn": 411.82,
+  "test": 553.82,
+  "answer": 557.58
+ },
+ {
+  "article": "die",
+  "singular": "Schwester",
+  "plural": "Schwestern",
+  "ro": "soră",
+  "learn": 417.57,
+  "test": 561.57,
+  "answer": 565.19
+ },
+ {
+  "article": "die",
+  "singular": "Tasse",
+  "plural": "Tassen",
+  "ro": "ceașcă",
+  "learn": 423.24,
+  "test": 569.24,
+  "answer": 572.99
+ },
+ {
+  "article": "das",
+  "singular": "Spiel",
+  "plural": "Spiele",
+  "ro": "joc",
+  "learn": 428.84,
+  "test": 576.84,
+  "answer": 580.48
+ },
+ {
+  "article": "der",
+  "singular": "Morgen",
+  "plural": "Morgen",
+  "ro": "dimineață",
+  "learn": 434.4,
+  "test": 584.4,
+  "answer": 588.33
+ },
+ {
+  "article": "der",
+  "singular": "Vogel",
+  "plural": "Vögel",
+  "ro": "pasăre",
+  "learn": 440.48,
+  "test": 592.48,
+  "answer": 596.15
+ },
+ {
+  "article": "die",
+  "singular": "Viertelstunde",
+  "plural": "Viertelstunden",
+  "ro": "sfert de oră",
+  "learn": 446.18,
+  "test": 600.18,
+  "answer": 604.27
+ },
+ {
+  "article": "die",
+  "singular": "Nacht",
+  "plural": "Nächte",
+  "ro": "noapte",
+  "learn": 453.04,
+  "test": 609.04,
+  "answer": 612.81
+ },
+ {
+  "article": "das",
+  "singular": "Fenster",
+  "plural": "Fenster",
+  "ro": "fereastră",
+  "learn": 458.83,
+  "test": 616.83,
+  "answer": 620.74
+ },
+ {
+  "article": "der",
+  "singular": "Wecker",
+  "plural": "Wecker",
+  "ro": "ceas deșteptător",
+  "learn": 464.96,
+  "test": 624.96,
+  "answer": 629.39
+ },
+ {
+  "article": "der",
+  "singular": "Tag",
+  "plural": "Tage",
+  "ro": "zi",
+  "learn": 471.32,
+  "test": 633.32,
+  "answer": 636.85
+ },
+ {
+  "article": "das",
+  "singular": "Kino",
+  "plural": "Kinos",
+  "ro": "cinema",
+  "learn": 476.88,
+  "test": 640.88,
+  "answer": 644.63
+ },
+ {
+  "article": "der",
+  "singular": "Donnerstag",
+  "plural": "Donnerstage",
+  "ro": "joi",
+  "learn": 482.62,
+  "test": 648.62,
+  "answer": 652.21
+ },
+ {
+  "article": "der",
+  "singular": "Mittag",
+  "plural": "Mittage",
+  "ro": "amiază",
+  "learn": 488.55,
+  "test": 656.55,
+  "answer": 660.31
+ },
+ {
+  "article": "die",
+  "singular": "Tür",
+  "plural": "Türen",
+  "ro": "ușă",
+  "learn": 494.35,
+  "test": 664.35,
+  "answer": 667.94
+ },
+ {
+  "article": "das",
+  "singular": "Haus",
+  "plural": "Häuser",
+  "ro": "casă",
+  "learn": 499.8,
+  "test": 671.8,
+  "answer": 675.45
+ },
+ {
+  "article": "der",
+  "singular": "Löffel",
+  "plural": "Löffel",
+  "ro": "lingură",
+  "learn": 505.35,
+  "test": 679.35,
+  "answer": 683.12
+ },
+ {
+  "article": "die",
+  "singular": "Freundin",
+  "plural": "Freundinnen",
+  "ro": "prietenă",
+  "learn": 510.99,
+  "test": 686.99,
+  "answer": 690.79
+ },
+ {
+  "article": "der",
+  "singular": "Montag",
+  "plural": "Montage",
+  "ro": "luni",
+  "learn": 516.92,
+  "test": 694.92,
+  "answer": 698.52
+ },
+ {
+  "article": "der",
+  "singular": "Abend",
+  "plural": "Abende",
+  "ro": "seară",
+  "learn": 522.79,
+  "test": 702.79,
+  "answer": 706.43
+ },
+ {
+  "article": "die",
+  "singular": "Farbe",
+  "plural": "Farben",
+  "ro": "culoare",
+  "learn": 528.41,
+  "test": 710.41,
+  "answer": 714.11
+ },
+ {
+  "article": "der",
+  "singular": "Sonntag",
+  "plural": "Sonntage",
+  "ro": "duminică",
+  "learn": 534.13,
+  "test": 718.13,
+  "answer": 721.95
+ },
+ {
+  "article": "der",
+  "singular": "Mann",
+  "plural": "Männer",
+  "ro": "bărbat",
+  "learn": 540.24,
+  "test": 726.24,
+  "answer": 729.96
+ },
+ {
+  "article": "das",
+  "singular": "Frühstück",
+  "plural": "Frühstücke",
+  "ro": "mic dejun",
+  "learn": 545.6,
+  "test": 733.6,
+  "answer": 737.56
+ },
+ {
+  "article": "der",
+  "singular": "Onkel",
+  "plural": "Onkel",
+  "ro": "unchi",
+  "learn": 551.72,
+  "test": 741.72,
+  "answer": 745.37
+ },
+ {
+  "article": "die",
+  "singular": "Stadt",
+  "plural": "Städte",
+  "ro": "oraș",
+  "learn": 557.34,
+  "test": 749.34,
+  "answer": 753.06
+ },
+ {
+  "article": "das",
+  "singular": "Buch",
+  "plural": "Bücher",
+  "ro": "carte",
+  "learn": 562.88,
+  "test": 756.88,
+  "answer": 760.5
+ },
+ {
+  "article": "das",
+  "singular": "Land",
+  "plural": "Länder",
+  "ro": "țară",
+  "learn": 568.33,
+  "test": 764.33,
+  "answer": 768.0
+ },
+ {
+  "article": "der",
+  "singular": "Bruder",
+  "plural": "Brüder",
+  "ro": "frate",
+  "learn": 573.83,
+  "test": 771.83,
+  "answer": 775.47
+ }
+]

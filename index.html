@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vocabular german audio</title>
+<meta name="description" content="Substantive germane cu articol, plural și traducere, de ascultat pe telefon.">
+<meta name="theme-color" content="#14213d">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Vocabular german</h1>
+    <nav id="lots" aria-label="Loturi"></nav>
+    <div class="tracks" role="group" aria-label="Mod de ascultare">
+      <button type="button" data-track="learn">Învățare <small></small></button>
+      <button type="button" data-track="test">Test <small></small></button>
+    </div>
+  </header>
+
+  <section class="card" aria-live="off">
+    <p id="count"></p>
+    <p id="singular" lang="de"></p>
+    <p id="plural" lang="de"></p>
+    <p id="ro"></p>
+  </section>
+
+  <section class="player" aria-label="Player">
+    <input id="seek" type="range" min="0" max="100" value="0" step="1" aria-label="Poziție">
+    <div class="times"><span id="now">0:00</span><span id="total">0:00</span></div>
+    <div class="controls">
+      <button type="button" id="rate" class="pill" aria-label="Viteză"></button>
+      <button type="button" id="prev" class="round" aria-label="Cuvântul anterior"><svg viewBox="0 0 24 24"><path d="M6 5h2.5v14H6zM20 5v14L9.5 12z"/></svg></button>
+      <button type="button" id="play" class="round big" aria-label="Pornește"><svg viewBox="0 0 24 24"><path class="i-play" d="M8 5v14l11-7z"/><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button>
+      <button type="button" id="next" class="round" aria-label="Cuvântul următor"><svg viewBox="0 0 24 24"><path d="M15.5 5H18v14h-2.5zM4 5l10.5 7L4 19z"/></svg></button>
+      <button type="button" id="repeat" class="pill" aria-pressed="false" aria-label="Repetă lotul"><svg viewBox="0 0 24 24"><path d="M7 7h9V4l5 4-5 4V9H7v4H5V9a2 2 0 0 1 2-2zm10 10H8v3l-5-4 5-4v3h9v-4h2v4a2 2 0 0 1-2 2z"/></svg></button>
+    </div>
+    <div id="jumps" role="group" aria-label="Sari la"></div>
+    <p id="error" role="alert" hidden></p>
+  </section>
+
+  <ol id="words"></ol>
+  <footer>Vocile sunt generate cu AI (ElevenLabs).</footer>
+</main>
+<audio id="audio" preload="metadata"></audio>
+<script src="app.js"></script>
+</body>
+</html>
