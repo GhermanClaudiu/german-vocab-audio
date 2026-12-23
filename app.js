@@ -8,9 +8,11 @@ const store = {
 const RATES = [1, 0.8];
 const name = lot => 'lot-' + String(lot).padStart(2, '0');
 const clock = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+const file = (l, t) => `audio/${name(l.lot)}-${t}.mp3?v=${l.version}`;
+const list = l => `lots/${name(l.lot)}.json?v=${l.version}`;
 const german = w => `${w.article} ${w.singular}, die ${w.plural}`;
 
-let lots = [], words = [], lot = null, track = 'learn', shown = '', wanted = 0, savedAt = 0, loadId = 0;
+let lots = [], words = [], lot = null, track = 'learn', shown = '', wanted = 0, savedAt = 0, loadId = 0, blobUrl = '';
 
 const positionKey = () => `position:${lot.lot}:${track}`;
 const time = () => audio.readyState ? audio.currentTime : wanted;
@@ -89,16 +91,21 @@ function drawWords() {
 }
 
 async function open(newLot, newTrack) {
-  const id = ++loadId, list = await load(`lots/${name(newLot.lot)}.json`);
+  const id = ++loadId;
+  const [newWords, saved] = await Promise.all([load(list(newLot)), savedAudio(newLot, newTrack)]);
   if (id !== loadId) return;   // another lot was tapped meanwhile
   if (lot) store.set(positionKey(), time());
   audio.pause();
-  lot = newLot; track = newTrack; words = list; shown = '';
+  lot = newLot; track = newTrack; words = newWords; shown = '';
   wanted = store.get(positionKey(), 0);
   if (wanted > lot[track] - 1) wanted = 0;   // finished last time
   store.set('last', { lot: lot.lot, track });
-  audio.src = `audio/${name(lot.lot)}-${track}.mp3`;
+  // A blob, not a service worker answering range requests: nothing can be suspended while the screen is locked.
+  const oldUrl = blobUrl;
+  blobUrl = saved ? URL.createObjectURL(saved) : '';
+  audio.src = blobUrl || file(lot, track);
   audio.load();
+  if (oldUrl) URL.revokeObjectURL(oldUrl);
   applyRate();
   $('seek').max = Math.floor(lot[track]);
   $('total').textContent = clock(lot[track]);
@@ -108,7 +115,7 @@ async function open(newLot, newTrack) {
     b.setAttribute('aria-pressed', b.dataset.track === track);
     b.querySelector('small').textContent = `${Math.round(lot[b.dataset.track] / 60)} min`;
   });
-  drawWords(); show(); fail('');
+  drawWords(); show(); fail(''); drawOffline();
 }
 const openSafely = (l, t) => open(l, t).catch(() => fail('Lotul nu s-a încărcat. Verifică internetul și încearcă din nou.'));
 
@@ -117,6 +124,80 @@ async function load(path) {
   if (!response.ok) throw new Error(`${path}: ${response.status}`);
   return response.json();
 }
+
+/* ---- Offline: the MP3s of a lot are kept whole in the cache "gva-audio", its word list in "gva-page" ---- */
+const canSave = 'caches' in window && 'serviceWorker' in navigator;
+let saving = null;   // the lot being downloaded
+
+async function savedAudio(l, t) {
+  if (!canSave) return null;
+  try { return await (await caches.match(file(l, t), { cacheName: 'gva-audio' }))?.blob() ?? null; } catch { return null; }
+}
+async function isSaved(l) { return !!(await savedAudio(l, 'learn') && await savedAudio(l, 'test')); }
+
+async function drawOffline() {
+  const l = lot, b = $('offline');
+  if (!canSave) return;
+  const saved = await isSaved(l);
+  if (l !== lot || saving === l) return;
+  b.hidden = false;
+  b.disabled = !!saving;
+  b.textContent = saved ? 'Descărcat pentru offline · Șterge' : 'Descarcă lotul pentru offline (11 MB)';
+  b.onclick = () => saved ? removeLot(l) : saveLot(l);
+}
+
+async function saveLot(l) {
+  saving = l;
+  $('offline').disabled = true;
+  try {
+    navigator.storage?.persist?.().catch(() => {});
+    const cache = await caches.open('gva-audio');
+    for (const [k, t] of ['learn', 'test'].entries()) {
+      const response = await fetch(file(l, t), { cache: 'no-store' });
+      if (response.status !== 200) throw new Error(`status ${response.status}`);
+      const total = Number(response.headers.get('content-length')) || 1, reader = response.body.getReader(), chunks = [];
+      let size = 0;
+      for (let r; !(r = await reader.read()).done;) {
+        chunks.push(r.value); size += r.value.length;
+        if (l === lot) $('offline').textContent = `Se descarcă… ${Math.min(100, Math.round((k + Math.min(1, size / total)) * 50))}%`;
+      }
+      await cache.put(file(l, t), new Response(new Blob(chunks, { type: 'audio/mpeg' })));
+    }
+    await (await caches.open('gva-page')).add(list(l));
+    await dropOldVersions();
+    saving = null;
+    if (l === lot && audio.paused) await open(l, track);   // from now on play the saved copy
+  } catch {
+    fail('Descărcarea nu a reușit. Verifică internetul și spațiul liber, apoi încearcă din nou.');
+  }
+  saving = null;
+  drawOffline();
+}
+
+async function removeLot(l) {
+  const cache = await caches.open('gva-audio');
+  await Promise.all(['learn', 'test'].map(t => cache.delete(file(l, t))));
+  drawOffline();
+}
+
+/** Files of a lot that was rebuilt since the download. */
+async function dropOldVersions() {
+  const keep = new Set(lots.flatMap(l => [file(l, 'learn'), file(l, 'test'), list(l)]).map(u => new URL(u, location.href).href));
+  for (const cacheName of ['gva-audio', 'gva-page']) {
+    const cache = await caches.open(cacheName);
+    for (const request of await cache.keys()) if (request.url.includes('?v=') && !keep.has(request.url)) await cache.delete(request);
+  }
+}
+if (canSave) navigator.serviceWorker.register('sw.js').catch(() => {});
+
+/* ---- Icon on the desktop / home screen ---- */
+const installed = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+let installPrompt = null;
+addEventListener('beforeinstallprompt', event => { event.preventDefault(); installPrompt = event; $('install').hidden = false; });
+addEventListener('appinstalled', () => { $('install').hidden = true; });
+$('install').onclick = () => { installPrompt?.prompt(); installPrompt = null; $('install').hidden = true; };
+// iPhone and iPad have no install button for pages, only the Share menu.
+$('install-ios').hidden = installed || !('standalone' in navigator) || navigator.maxTouchPoints < 2;
 
 function applyRate() {
   const rate = store.get('rate', 1);
@@ -155,8 +236,8 @@ if ('mediaSession' in navigator) {
 }
 
 applyRate(); applyRepeat();
-load('lots/index.json').then(list => {
-  lots = list;
+load('lots/index.json').then(all => {
+  lots = all;
   $('lots').replaceChildren(...lots.map(l => button(`Lot ${l.lot}`, () => { if (l !== lot) openSafely(l, track); })));
   const last = store.get('last', {});
   return openSafely(lots.find(l => l.lot === last.lot) ?? lots[0], last.track === 'test' ? 'test' : 'learn');

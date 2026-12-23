@@ -33,10 +33,13 @@ svg { width:26px; height:26px; fill:currentColor; display:block; margin:auto; }
 .pill { width:58px; padding:0; }
 #jumps { display:grid; grid-template-columns:repeat(4, 1fr); gap:8px; }
 #jumps button { padding:0; font-size:15px; }
+#offline { width:100%; margin-top:8px; font-size:15px; }
 #error { color:var(--die); margin-top:10px; }
 #words { list-style:none; padding:0; margin-top:18px; border-top:1px solid var(--line); }
 #words button { width:100%; min-height:48px; border:0; border-bottom:1px solid var(--line); border-radius:0; padding:8px 4px;
   display:flex; justify-content:space-between; gap:12px; text-align:left; }
 #words button span:last-child { color:var(--soft); text-align:right; }
 #words .current { background:var(--card); font-weight:600; }
+.install { margin-top:18px; text-align:center; font-size:15px; }
+.install button { width:100%; }
 footer { color:var(--soft); font-size:14px; margin-top:18px; text-align:center; }

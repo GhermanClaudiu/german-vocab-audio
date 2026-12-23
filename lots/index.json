@@ -3,12 +3,14 @@
   "lot": 1,
   "words": 100,
   "learn": 579.4,
-  "test": 779.4
+  "test": 779.4,
+  "version": "68248bd9"
  },
  {
   "lot": 2,
   "words": 100,
   "learn": 580.5,
-  "test": 780.5
+  "test": 780.5,
+  "version": "dc6b4723"
  }
 ]

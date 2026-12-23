@@ -8,6 +8,7 @@
 <meta name="theme-color" content="#14213d">
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="apple-touch-icon" href="icon.png">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -39,10 +40,15 @@
       <button type="button" id="repeat" class="pill" aria-pressed="false" aria-label="Repetă lotul"><svg viewBox="0 0 24 24"><path d="M7 7h9V4l5 4-5 4V9H7v4H5V9a2 2 0 0 1 2-2zm10 10H8v3l-5-4 5-4v3h9v-4h2v4a2 2 0 0 1-2 2z"/></svg></button>
     </div>
     <div id="jumps" role="group" aria-label="Sari la"></div>
+    <button type="button" id="offline" hidden></button>
     <p id="error" role="alert" hidden></p>
   </section>
 
   <ol id="words"></ol>
+  <section class="install">
+    <button type="button" id="install" hidden>Instalează aplicația</button>
+    <p id="install-ios" hidden>Pictogramă pe iPhone: în Safari, Partajează, apoi „Adaugă pe ecranul principal”.</p>
+  </section>
   <footer>Vocile sunt generate cu AI (ElevenLabs).</footer>
 </main>
 <audio id="audio" preload="metadata"></audio>
