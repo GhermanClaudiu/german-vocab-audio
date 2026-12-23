@@ -1,0 +1,902 @@
+[
+ {
+  "article": "der",
+  "singular": "Wettkampf",
+  "plural": "Wettkämpfe",
+  "ro": "competiție",
+  "learn": 0.0,
+  "test": 0.0,
+  "answer": 3.98
+ },
+ {
+  "article": "der",
+  "singular": "Bürgersteig",
+  "plural": "Bürgersteige",
+  "ro": "trotuar",
+  "learn": 6.35,
+  "test": 8.35,
+  "answer": 12.18
+ },
+ {
+  "article": "die",
+  "singular": "Quittung",
+  "plural": "Quittungen",
+  "ro": "chitanță",
+  "learn": 12.76,
+  "test": 16.76,
+  "answer": 20.6
+ },
+ {
+  "article": "der",
+  "singular": "Umstieg",
+  "plural": "Umstiege",
+  "ro": "schimbare de tren",
+  "learn": 18.64,
+  "test": 24.64,
+  "answer": 29.03
+ },
+ {
+  "article": "das",
+  "singular": "Tablet",
+  "plural": "Tablets",
+  "ro": "tabletă",
+  "learn": 25.46,
+  "test": 33.46,
+  "answer": 37.24
+ },
+ {
+  "article": "der",
+  "singular": "Schwiegersohn",
+  "plural": "Schwiegersöhne",
+  "ro": "ginere",
+  "learn": 31.39,
+  "test": 41.39,
+  "answer": 45.13
+ },
+ {
+  "article": "der",
+  "singular": "Raum",
+  "plural": "Räume",
+  "ro": "spațiu",
+  "learn": 37.5,
+  "test": 49.5,
+  "answer": 53.32
+ },
+ {
+  "article": "die",
+  "singular": "Sportlerin",
+  "plural": "Sportlerinnen",
+  "ro": "sportivă",
+  "learn": 43.11,
+  "test": 57.11,
+  "answer": 61.05
+ },
+ {
+  "article": "der",
+  "singular": "Stau",
+  "plural": "Staus",
+  "ro": "ambuteiaj",
+  "learn": 49.52,
+  "test": 65.52,
+  "answer": 69.6
+ },
+ {
+  "article": "die",
+  "singular": "Miete",
+  "plural": "Mieten",
+  "ro": "chirie",
+  "learn": 55.62,
+  "test": 73.62,
+  "answer": 77.33
+ },
+ {
+  "article": "der",
+  "singular": "Sieger",
+  "plural": "Sieger",
+  "ro": "câștigător",
+  "learn": 61.25,
+  "test": 81.25,
+  "answer": 85.19
+ },
+ {
+  "article": "der",
+  "singular": "Schwiegervater",
+  "plural": "Schwiegerväter",
+  "ro": "socru",
+  "learn": 67.17,
+  "test": 89.17,
+  "answer": 92.91
+ },
+ {
+  "article": "die",
+  "singular": "Heilung",
+  "plural": "Heilungen",
+  "ro": "vindecare",
+  "learn": 73.59,
+  "test": 97.59,
+  "answer": 101.59
+ },
+ {
+  "article": "die",
+  "singular": "Kurve",
+  "plural": "Kurven",
+  "ro": "curbă",
+  "learn": 79.79,
+  "test": 105.79,
+  "answer": 109.46
+ },
+ {
+  "article": "der",
+  "singular": "Sportler",
+  "plural": "Sportler",
+  "ro": "sportiv",
+  "learn": 85.5,
+  "test": 113.5,
+  "answer": 117.35
+ },
+ {
+  "article": "der",
+  "singular": "Begleiter",
+  "plural": "Begleiter",
+  "ro": "însoțitor",
+  "learn": 91.7,
+  "test": 121.7,
+  "answer": 125.69
+ },
+ {
+  "article": "die",
+  "singular": "Gardine",
+  "plural": "Gardinen",
+  "ro": "perdea transparentă",
+  "learn": 97.97,
+  "test": 129.97,
+  "answer": 134.36
+ },
+ {
+  "article": "der",
+  "singular": "Zebrastreifen",
+  "plural": "Zebrastreifen",
+  "ro": "trecere de pietoni",
+  "learn": 104.49,
+  "test": 138.49,
+  "answer": 142.72
+ },
+ {
+  "article": "das",
+  "singular": "Angebot",
+  "plural": "Angebote",
+  "ro": "ofertă",
+  "learn": 111.98,
+  "test": 147.98,
+  "answer": 151.77
+ },
+ {
+  "article": "der",
+  "singular": "Verein",
+  "plural": "Vereine",
+  "ro": "asociație",
+  "learn": 118.2,
+  "test": 156.2,
+  "answer": 160.26
+ },
+ {
+  "article": "der",
+  "singular": "Fahrplan",
+  "plural": "Fahrpläne",
+  "ro": "orar de transport",
+  "learn": 124.38,
+  "test": 164.38,
+  "answer": 168.74
+ },
+ {
+  "article": "die",
+  "singular": "Heizung",
+  "plural": "Heizungen",
+  "ro": "încălzire",
+  "learn": 131.12,
+  "test": 173.12,
+  "answer": 177.08
+ },
+ {
+  "article": "der",
+  "singular": "Vergleich",
+  "plural": "Vergleiche",
+  "ro": "comparație",
+  "learn": 137.16,
+  "test": 181.16,
+  "answer": 185.16
+ },
+ {
+  "article": "die",
+  "singular": "Nachricht",
+  "plural": "Nachrichten",
+  "ro": "mesaj",
+  "learn": 143.45,
+  "test": 189.45,
+  "answer": 193.25
+ },
+ {
+  "article": "der",
+  "singular": "Ingenieur",
+  "plural": "Ingenieure",
+  "ro": "inginer",
+  "learn": 149.68,
+  "test": 197.68,
+  "answer": 201.56
+ },
+ {
+  "article": "der",
+  "singular": "Quadratmeter",
+  "plural": "Quadratmeter",
+  "ro": "metru pătrat",
+  "learn": 155.88,
+  "test": 205.88,
+  "answer": 210.0
+ },
+ {
+  "article": "die",
+  "singular": "Krankheit",
+  "plural": "Krankheiten",
+  "ro": "boală",
+  "learn": 162.99,
+  "test": 214.99,
+  "answer": 218.74
+ },
+ {
+  "article": "der",
+  "singular": "Frost",
+  "plural": "Fröste",
+  "ro": "ger",
+  "learn": 169.02,
+  "test": 223.02,
+  "answer": 226.66
+ },
+ {
+  "article": "die",
+  "singular": "Verspätung",
+  "plural": "Verspätungen",
+  "ro": "întârziere",
+  "learn": 174.72,
+  "test": 230.72,
+  "answer": 234.73
+ },
+ {
+  "article": "die",
+  "singular": "Geschichte",
+  "plural": "Geschichten",
+  "ro": "poveste",
+  "learn": 181.33,
+  "test": 239.33,
+  "answer": 243.12
+ },
+ {
+  "article": "der",
+  "singular": "Schmerz",
+  "plural": "Schmerzen",
+  "ro": "durere",
+  "learn": 187.3,
+  "test": 247.3,
+  "answer": 251.15
+ },
+ {
+  "article": "die",
+  "singular": "Firma",
+  "plural": "Firmen",
+  "ro": "firmă",
+  "learn": 193.4,
+  "test": 255.4,
+  "answer": 259.11
+ },
+ {
+  "article": "der",
+  "singular": "Schrei",
+  "plural": "Schreie",
+  "ro": "strigăt",
+  "learn": 199.06,
+  "test": 263.06,
+  "answer": 267.02
+ },
+ {
+  "article": "der",
+  "singular": "Bahnsteig",
+  "plural": "Bahnsteige",
+  "ro": "peron",
+  "learn": 205.03,
+  "test": 271.03,
+  "answer": 274.71
+ },
+ {
+  "article": "die",
+  "singular": "Freundschaft",
+  "plural": "Freundschaften",
+  "ro": "prietenie",
+  "learn": 211.02,
+  "test": 279.02,
+  "answer": 282.98
+ },
+ {
+  "article": "die",
+  "singular": "Rezeption",
+  "plural": "Rezeptionen",
+  "ro": "recepție",
+  "learn": 217.47,
+  "test": 287.47,
+  "answer": 291.39
+ },
+ {
+  "article": "das",
+  "singular": "Hobby",
+  "plural": "Hobbys",
+  "ro": "hobby",
+  "learn": 223.88,
+  "test": 295.88,
+  "answer": 299.47
+ },
+ {
+  "article": "der",
+  "singular": "Sprung",
+  "plural": "Sprünge",
+  "ro": "săritură",
+  "learn": 229.53,
+  "test": 303.53,
+  "answer": 307.45
+ },
+ {
+  "article": "die",
+  "singular": "Garderobe",
+  "plural": "Garderoben",
+  "ro": "garderobă",
+  "learn": 235.39,
+  "test": 311.39,
+  "answer": 315.3
+ },
+ {
+  "article": "das",
+  "singular": "Formular",
+  "plural": "Formulare",
+  "ro": "formular",
+  "learn": 241.54,
+  "test": 319.54,
+  "answer": 323.47
+ },
+ {
+  "article": "die",
+  "singular": "Meinung",
+  "plural": "Meinungen",
+  "ro": "părere",
+  "learn": 247.93,
+  "test": 327.93,
+  "answer": 331.58
+ },
+ {
+  "article": "der",
+  "singular": "Urlaub",
+  "plural": "Urlaube",
+  "ro": "concediu",
+  "learn": 253.62,
+  "test": 335.62,
+  "answer": 339.51
+ },
+ {
+  "article": "der",
+  "singular": "Rabatt",
+  "plural": "Rabatte",
+  "ro": "reducere",
+  "learn": 259.66,
+  "test": 343.66,
+  "answer": 347.56
+ },
+ {
+  "article": "die",
+  "singular": "Schrift",
+  "plural": "Schriften",
+  "ro": "scriere",
+  "learn": 265.48,
+  "test": 351.48,
+  "answer": 355.31
+ },
+ {
+  "article": "das",
+  "singular": "Krankenhaus",
+  "plural": "Krankenhäuser",
+  "ro": "spital",
+  "learn": 271.25,
+  "test": 359.25,
+  "answer": 363.03
+ },
+ {
+  "article": "die",
+  "singular": "Schwiegertochter",
+  "plural": "Schwiegertöchter",
+  "ro": "noră",
+  "learn": 277.55,
+  "test": 367.55,
+  "answer": 371.25
+ },
+ {
+  "article": "der",
+  "singular": "Käufer",
+  "plural": "Käufer",
+  "ro": "cumpărător",
+  "learn": 283.86,
+  "test": 375.86,
+  "answer": 379.76
+ },
+ {
+  "article": "der",
+  "singular": "Rentner",
+  "plural": "Rentner",
+  "ro": "pensionar",
+  "learn": 289.88,
+  "test": 383.88,
+  "answer": 387.8
+ },
+ {
+  "article": "das",
+  "singular": "Verkehrszeichen",
+  "plural": "Verkehrszeichen",
+  "ro": "semn de circulație",
+  "learn": 295.93,
+  "test": 391.93,
+  "answer": 396.35
+ },
+ {
+  "article": "der",
+  "singular": "Waschlappen",
+  "plural": "Waschlappen",
+  "ro": "mănușă de baie",
+  "learn": 303.55,
+  "test": 401.55,
+  "answer": 405.72
+ },
+ {
+  "article": "das",
+  "singular": "Sonderangebot",
+  "plural": "Sonderangebote",
+  "ro": "ofertă specială",
+  "learn": 310.09,
+  "test": 410.09,
+  "answer": 414.49
+ },
+ {
+  "article": "der",
+  "singular": "Chef",
+  "plural": "Chefs",
+  "ro": "șef",
+  "learn": 317.49,
+  "test": 419.49,
+  "answer": 423.13
+ },
+ {
+  "article": "der",
+  "singular": "Grund",
+  "plural": "Gründe",
+  "ro": "motiv",
+  "learn": 322.91,
+  "test": 426.91,
+  "answer": 430.68
+ },
+ {
+  "article": "das",
+  "singular": "Smartphone",
+  "plural": "Smartphones",
+  "ro": "smartphone",
+  "learn": 328.48,
+  "test": 434.48,
+  "answer": 438.4
+ },
+ {
+  "article": "der",
+  "singular": "Krankenwagen",
+  "plural": "Krankenwagen",
+  "ro": "ambulanță",
+  "learn": 335.05,
+  "test": 443.05,
+  "answer": 446.97
+ },
+ {
+  "article": "die",
+  "singular": "Fähre",
+  "plural": "Fähren",
+  "ro": "feribot",
+  "learn": 341.87,
+  "test": 451.87,
+  "answer": 455.7
+ },
+ {
+  "article": "der",
+  "singular": "Fehler",
+  "plural": "Fehler",
+  "ro": "greșeală",
+  "learn": 347.71,
+  "test": 459.71,
+  "answer": 463.62
+ },
+ {
+  "article": "die",
+  "singular": "Zeitschrift",
+  "plural": "Zeitschriften",
+  "ro": "revistă",
+  "learn": 353.68,
+  "test": 467.68,
+  "answer": 471.53
+ },
+ {
+  "article": "der",
+  "singular": "Anschluss",
+  "plural": "Anschlüsse",
+  "ro": "legătură",
+  "learn": 360.07,
+  "test": 476.07,
+  "answer": 480.0
+ },
+ {
+  "article": "der",
+  "singular": "Unterschied",
+  "plural": "Unterschiede",
+  "ro": "diferență",
+  "learn": 366.28,
+  "test": 484.28,
+  "answer": 488.24
+ },
+ {
+  "article": "die",
+  "singular": "Klassenarbeit",
+  "plural": "Klassenarbeiten",
+  "ro": "lucrare de control",
+  "learn": 372.64,
+  "test": 492.64,
+  "answer": 496.97
+ },
+ {
+  "article": "der",
+  "singular": "Reiseführer",
+  "plural": "Reiseführer",
+  "ro": "ghid de călătorie",
+  "learn": 379.73,
+  "test": 501.73,
+  "answer": 506.11
+ },
+ {
+  "article": "das",
+  "singular": "Verkehrsmittel",
+  "plural": "Verkehrsmittel",
+  "ro": "mijloc de transport",
+  "learn": 386.86,
+  "test": 510.86,
+  "answer": 515.27
+ },
+ {
+  "article": "der",
+  "singular": "Beruf",
+  "plural": "Berufe",
+  "ro": "meserie",
+  "learn": 394.06,
+  "test": 520.06,
+  "answer": 523.93
+ },
+ {
+  "article": "die",
+  "singular": "Hochzeit",
+  "plural": "Hochzeiten",
+  "ro": "nuntă",
+  "learn": 399.99,
+  "test": 527.99,
+  "answer": 531.68
+ },
+ {
+  "article": "der",
+  "singular": "Flug",
+  "plural": "Flüge",
+  "ro": "zbor",
+  "learn": 405.99,
+  "test": 535.99,
+  "answer": 539.65
+ },
+ {
+  "article": "der",
+  "singular": "Unfall",
+  "plural": "Unfälle",
+  "ro": "accident",
+  "learn": 411.53,
+  "test": 543.53,
+  "answer": 547.54
+ },
+ {
+  "article": "das",
+  "singular": "Training",
+  "plural": "Trainings",
+  "ro": "antrenament",
+  "learn": 417.66,
+  "test": 551.66,
+  "answer": 555.67
+ },
+ {
+  "article": "die",
+  "singular": "Wahl",
+  "plural": "Wahlen",
+  "ro": "alegere",
+  "learn": 423.95,
+  "test": 559.95,
+  "answer": 563.75
+ },
+ {
+  "article": "das",
+  "singular": "Mitglied",
+  "plural": "Mitglieder",
+  "ro": "membru",
+  "learn": 429.74,
+  "test": 567.74,
+  "answer": 571.48
+ },
+ {
+  "article": "die",
+  "singular": "Bewegung",
+  "plural": "Bewegungen",
+  "ro": "mișcare",
+  "learn": 435.8,
+  "test": 575.8,
+  "answer": 579.64
+ },
+ {
+  "article": "der",
+  "singular": "Termin",
+  "plural": "Termine",
+  "ro": "programare",
+  "learn": 441.98,
+  "test": 583.98,
+  "answer": 587.93
+ },
+ {
+  "article": "der",
+  "singular": "Reisende",
+  "plural": "Reisenden",
+  "ro": "călător",
+  "learn": 447.97,
+  "test": 591.97,
+  "answer": 595.72
+ },
+ {
+  "article": "das",
+  "singular": "Programm",
+  "plural": "Programme",
+  "ro": "program",
+  "learn": 453.98,
+  "test": 599.98,
+  "answer": 603.74
+ },
+ {
+  "article": "der",
+  "singular": "Ausflug",
+  "plural": "Ausflüge",
+  "ro": "excursie",
+  "learn": 459.9,
+  "test": 607.9,
+  "answer": 611.84
+ },
+ {
+  "article": "die",
+  "singular": "Krankenschwester",
+  "plural": "Krankenschwestern",
+  "ro": "asistentă medicală",
+  "learn": 466.13,
+  "test": 616.13,
+  "answer": 620.57
+ },
+ {
+  "article": "der",
+  "singular": "Sieg",
+  "plural": "Siege",
+  "ro": "victorie",
+  "learn": 473.3,
+  "test": 625.3,
+  "answer": 629.24
+ },
+ {
+  "article": "der",
+  "singular": "Führerschein",
+  "plural": "Führerscheine",
+  "ro": "permis de conducere",
+  "learn": 479.2,
+  "test": 633.2,
+  "answer": 637.59
+ },
+ {
+  "article": "die",
+  "singular": "Jugendherberge",
+  "plural": "Jugendherbergen",
+  "ro": "hostel pentru tineri",
+  "learn": 486.13,
+  "test": 642.13,
+  "answer": 646.56
+ },
+ {
+  "article": "die",
+  "singular": "Schwiegermutter",
+  "plural": "Schwiegermütter",
+  "ro": "soacră",
+  "learn": 493.56,
+  "test": 651.56,
+  "answer": 655.31
+ },
+ {
+  "article": "der",
+  "singular": "Umzug",
+  "plural": "Umzüge",
+  "ro": "mutare",
+  "learn": 499.75,
+  "test": 659.75,
+  "answer": 663.57
+ },
+ {
+  "article": "der",
+  "singular": "Vorteil",
+  "plural": "Vorteile",
+  "ro": "avantaj",
+  "learn": 505.83,
+  "test": 667.83,
+  "answer": 671.79
+ },
+ {
+  "article": "die",
+  "singular": "App",
+  "plural": "Apps",
+  "ro": "aplicație",
+  "learn": 512.13,
+  "test": 676.13,
+  "answer": 680.07
+ },
+ {
+  "article": "die",
+  "singular": "Entfernung",
+  "plural": "Entfernungen",
+  "ro": "distanță",
+  "learn": 517.87,
+  "test": 683.87,
+  "answer": 687.82
+ },
+ {
+  "article": "der",
+  "singular": "Kollege",
+  "plural": "Kollegen",
+  "ro": "coleg",
+  "learn": 524.34,
+  "test": 692.34,
+  "answer": 696.14
+ },
+ {
+  "article": "der",
+  "singular": "Campingplatz",
+  "plural": "Campingplätze",
+  "ro": "camping",
+  "learn": 530.29,
+  "test": 700.29,
+  "answer": 703.98
+ },
+ {
+  "article": "das",
+  "singular": "Gymnasium",
+  "plural": "Gymnasien",
+  "ro": "liceu",
+  "learn": 536.53,
+  "test": 708.53,
+  "answer": 712.24
+ },
+ {
+  "article": "der",
+  "singular": "Nachteil",
+  "plural": "Nachteile",
+  "ro": "dezavantaj",
+  "learn": 542.67,
+  "test": 716.67,
+  "answer": 720.86
+ },
+ {
+  "article": "der",
+  "singular": "Absender",
+  "plural": "Absender",
+  "ro": "expeditor",
+  "learn": 549.25,
+  "test": 725.25,
+  "answer": 729.28
+ },
+ {
+  "article": "die",
+  "singular": "Prüfung",
+  "plural": "Prüfungen",
+  "ro": "examen",
+  "learn": 555.59,
+  "test": 733.59,
+  "answer": 737.4
+ },
+ {
+  "article": "das",
+  "singular": "Wartezimmer",
+  "plural": "Wartezimmer",
+  "ro": "sală de așteptare",
+  "learn": 561.51,
+  "test": 741.51,
+  "answer": 745.81
+ },
+ {
+  "article": "die",
+  "singular": "Mannschaft",
+  "plural": "Mannschaften",
+  "ro": "echipă",
+  "learn": 568.5,
+  "test": 750.5,
+  "answer": 754.24
+ },
+ {
+  "article": "der",
+  "singular": "Wunsch",
+  "plural": "Wünsche",
+  "ro": "dorință",
+  "learn": 574.5,
+  "test": 758.5,
+  "answer": 762.45
+ },
+ {
+  "article": "das",
+  "singular": "Visum",
+  "plural": "Visa",
+  "ro": "viză",
+  "learn": 580.43,
+  "test": 766.43,
+  "answer": 770.15
+ },
+ {
+  "article": "das",
+  "singular": "Souvenir",
+  "plural": "Souvenirs",
+  "ro": "suvenir",
+  "learn": 586.19,
+  "test": 774.19,
+  "answer": 778.01
+ },
+ {
+  "article": "die",
+  "singular": "Wunde",
+  "plural": "Wunden",
+  "ro": "rană",
+  "learn": 592.29,
+  "test": 782.29,
+  "answer": 785.97
+ },
+ {
+  "article": "die",
+  "singular": "Geschwindigkeit",
+  "plural": "Geschwindigkeiten",
+  "ro": "viteză",
+  "learn": 597.85,
+  "test": 789.85,
+  "answer": 793.68
+ },
+ {
+  "article": "der",
+  "singular": "Arbeitsplatz",
+  "plural": "Arbeitsplätze",
+  "ro": "loc de muncă",
+  "learn": 604.4,
+  "test": 798.4,
+  "answer": 802.47
+ },
+ {
+  "article": "die",
+  "singular": "Anmeldung",
+  "plural": "Anmeldungen",
+  "ro": "înscriere",
+  "learn": 611.23,
+  "test": 807.23,
+  "answer": 811.21
+ },
+ {
+  "article": "der",
+  "singular": "Umkleideraum",
+  "plural": "Umkleideräume",
+  "ro": "cabină de probă",
+  "learn": 617.62,
+  "test": 815.62,
+  "answer": 819.8
+ }
+]

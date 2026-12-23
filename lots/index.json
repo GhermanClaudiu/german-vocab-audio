@@ -26,5 +26,12 @@
   "learn": 603.2,
   "test": 803.2,
   "version": "439d8860"
+ },
+ {
+  "lot": 5,
+  "words": 100,
+  "learn": 624.6,
+  "test": 824.6,
+  "version": "4cca0b26"
  }
 ]
