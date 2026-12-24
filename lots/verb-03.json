@@ -1,0 +1,902 @@
+[
+ {
+  "infinitive": "umziehen",
+  "prateritum": "zog um",
+  "perfekt": "ist umgezogen",
+  "ro": "a se muta",
+  "learn": 0.0,
+  "test": 0.0,
+  "answer": 3.98
+ },
+ {
+  "infinitive": "verlängern",
+  "prateritum": "verlängerte",
+  "perfekt": "hat verlängert",
+  "ro": "a prelungi",
+  "learn": 7.27,
+  "test": 9.27,
+  "answer": 13.24
+ },
+ {
+  "infinitive": "besichtigen",
+  "prateritum": "besichtigte",
+  "perfekt": "hat besichtigt",
+  "ro": "a vizita un obiectiv turistic",
+  "learn": 14.53,
+  "test": 18.53,
+  "answer": 23.48
+ },
+ {
+  "infinitive": "tanken",
+  "prateritum": "tankte",
+  "perfekt": "hat getankt",
+  "ro": "a face plinul",
+  "learn": 23.02,
+  "test": 29.02,
+  "answer": 33.26
+ },
+ {
+  "infinitive": "parken",
+  "prateritum": "parkte",
+  "perfekt": "hat geparkt",
+  "ro": "a parca",
+  "learn": 30.1,
+  "test": 38.1,
+  "answer": 41.98
+ },
+ {
+  "infinitive": "operieren",
+  "prateritum": "operierte",
+  "perfekt": "hat operiert",
+  "ro": "a opera",
+  "learn": 36.86,
+  "test": 46.86,
+  "answer": 50.74
+ },
+ {
+  "infinitive": "warnen",
+  "prateritum": "warnte",
+  "perfekt": "hat gewarnt",
+  "ro": "a avertiza",
+  "learn": 44.06,
+  "test": 56.06,
+  "answer": 60.12
+ },
+ {
+  "infinitive": "beraten",
+  "prateritum": "beriet",
+  "perfekt": "hat beraten",
+  "ro": "a sfătui",
+  "learn": 51.2,
+  "test": 65.2,
+  "answer": 69.11
+ },
+ {
+  "infinitive": "untersuchen",
+  "prateritum": "untersuchte",
+  "perfekt": "hat untersucht",
+  "ro": "a examina",
+  "learn": 58.26,
+  "test": 74.26,
+  "answer": 78.24
+ },
+ {
+  "infinitive": "buchen",
+  "prateritum": "buchte",
+  "perfekt": "hat gebucht",
+  "ro": "a rezerva o călătorie",
+  "learn": 65.85,
+  "test": 83.85,
+  "answer": 88.33
+ },
+ {
+  "infinitive": "ausfallen",
+  "prateritum": "fiel aus",
+  "perfekt": "ist ausgefallen",
+  "ro": "a fi anulat",
+  "learn": 73.47,
+  "test": 93.47,
+  "answer": 97.75
+ },
+ {
+  "infinitive": "wiederholen",
+  "prateritum": "wiederholte",
+  "perfekt": "hat wiederholt",
+  "ro": "a repeta",
+  "learn": 81.22,
+  "test": 103.22,
+  "answer": 107.09
+ },
+ {
+  "infinitive": "erleben",
+  "prateritum": "erlebte",
+  "perfekt": "hat erlebt",
+  "ro": "a trăi o experiență",
+  "learn": 88.67,
+  "test": 112.67,
+  "answer": 117.45
+ },
+ {
+  "infinitive": "unterschreiben",
+  "prateritum": "unterschrieb",
+  "perfekt": "hat unterschrieben",
+  "ro": "a semna",
+  "learn": 96.45,
+  "test": 122.45,
+  "answer": 126.23
+ },
+ {
+  "infinitive": "verschreiben",
+  "prateritum": "verschrieb",
+  "perfekt": "hat verschrieben",
+  "ro": "a prescrie",
+  "learn": 103.82,
+  "test": 131.82,
+  "answer": 135.82
+ },
+ {
+  "infinitive": "umsteigen",
+  "prateritum": "stieg um",
+  "perfekt": "ist umgestiegen",
+  "ro": "a schimba trenul",
+  "learn": 111.2,
+  "test": 141.2,
+  "answer": 145.45
+ },
+ {
+  "infinitive": "stricken",
+  "prateritum": "strickte",
+  "perfekt": "hat gestrickt",
+  "ro": "a tricota",
+  "learn": 118.83,
+  "test": 150.83,
+  "answer": 154.72
+ },
+ {
+  "infinitive": "verreisen",
+  "prateritum": "verreiste",
+  "perfekt": "ist verreist",
+  "ro": "a pleca în călătorie",
+  "learn": 125.64,
+  "test": 159.64,
+  "answer": 164.11
+ },
+ {
+  "infinitive": "absagen",
+  "prateritum": "sagte ab",
+  "perfekt": "hat abgesagt",
+  "ro": "a anula",
+  "learn": 133.55,
+  "test": 169.55,
+  "answer": 173.51
+ },
+ {
+  "infinitive": "vorhaben",
+  "prateritum": "hatte vor",
+  "perfekt": "hat vorgehabt",
+  "ro": "a intenționa",
+  "learn": 140.91,
+  "test": 178.91,
+  "answer": 183.07
+ },
+ {
+  "infinitive": "sich bewerben",
+  "prateritum": "bewarb sich",
+  "perfekt": "hat sich beworben",
+  "ro": "a candida",
+  "learn": 148.38,
+  "test": 188.38,
+  "answer": 192.31
+ },
+ {
+  "infinitive": "sich kümmern",
+  "prateritum": "kümmerte sich",
+  "perfekt": "hat sich gekümmert",
+  "ro": "a se ocupa",
+  "learn": 155.91,
+  "test": 197.91,
+  "answer": 201.91
+ },
+ {
+  "infinitive": "messen",
+  "prateritum": "maß",
+  "perfekt": "hat gemessen",
+  "ro": "a măsura",
+  "learn": 163.62,
+  "test": 207.62,
+  "answer": 211.54
+ },
+ {
+  "infinitive": "sich verabreden",
+  "prateritum": "verabredete sich",
+  "perfekt": "hat sich verabredet",
+  "ro": "a-și da întâlnire",
+  "learn": 170.3,
+  "test": 216.3,
+  "answer": 220.58
+ },
+ {
+  "infinitive": "handeln",
+  "prateritum": "handelte",
+  "perfekt": "hat gehandelt",
+  "ro": "a acționa",
+  "learn": 178.86,
+  "test": 226.86,
+  "answer": 230.86
+ },
+ {
+  "infinitive": "bevorzugen",
+  "prateritum": "bevorzugte",
+  "perfekt": "hat bevorzugt",
+  "ro": "a prefera",
+  "learn": 186.01,
+  "test": 236.01,
+  "answer": 239.91
+ },
+ {
+  "infinitive": "liefern",
+  "prateritum": "lieferte",
+  "perfekt": "hat geliefert",
+  "ro": "a livra",
+  "learn": 193.71,
+  "test": 245.71,
+  "answer": 249.53
+ },
+ {
+  "infinitive": "prüfen",
+  "prateritum": "prüfte",
+  "perfekt": "hat geprüft",
+  "ro": "a verifica",
+  "learn": 200.74,
+  "test": 254.74,
+  "answer": 258.71
+ },
+ {
+  "infinitive": "sammeln",
+  "prateritum": "sammelte",
+  "perfekt": "hat gesammelt",
+  "ro": "a colecționa",
+  "learn": 207.77,
+  "test": 263.77,
+  "answer": 267.84
+ },
+ {
+  "infinitive": "zurückgeben",
+  "prateritum": "gab zurück",
+  "perfekt": "hat zurückgegeben",
+  "ro": "a da înapoi",
+  "learn": 215.06,
+  "test": 273.06,
+  "answer": 277.31
+ },
+ {
+  "infinitive": "sparen",
+  "prateritum": "sparte",
+  "perfekt": "hat gespart",
+  "ro": "a economisi",
+  "learn": 223.12,
+  "test": 283.12,
+  "answer": 287.21
+ },
+ {
+  "infinitive": "teilnehmen",
+  "prateritum": "nahm teil",
+  "perfekt": "hat teilgenommen",
+  "ro": "a participa",
+  "learn": 230.44,
+  "test": 292.44,
+  "answer": 296.46
+ },
+ {
+  "infinitive": "ausgeben",
+  "prateritum": "gab aus",
+  "perfekt": "hat ausgegeben",
+  "ro": "a cheltui",
+  "learn": 238.01,
+  "test": 302.01,
+  "answer": 305.91
+ },
+ {
+  "infinitive": "entwickeln",
+  "prateritum": "entwickelte",
+  "perfekt": "hat entwickelt",
+  "ro": "a dezvolta",
+  "learn": 245.36,
+  "test": 311.36,
+  "answer": 315.36
+ },
+ {
+  "infinitive": "schätzen",
+  "prateritum": "schätzte",
+  "perfekt": "hat geschätzt",
+  "ro": "a aprecia",
+  "learn": 252.63,
+  "test": 320.63,
+  "answer": 324.71
+ },
+ {
+  "infinitive": "kündigen",
+  "prateritum": "kündigte",
+  "perfekt": "hat gekündigt",
+  "ro": "a demisiona",
+  "learn": 260.0,
+  "test": 330.0,
+  "answer": 334.0
+ },
+ {
+  "infinitive": "diskutieren",
+  "prateritum": "diskutierte",
+  "perfekt": "hat diskutiert",
+  "ro": "a discuta",
+  "learn": 267.31,
+  "test": 339.31,
+  "answer": 343.19
+ },
+ {
+  "infinitive": "kontrollieren",
+  "prateritum": "kontrollierte",
+  "perfekt": "hat kontrolliert",
+  "ro": "a controla",
+  "learn": 274.91,
+  "test": 348.91,
+  "answer": 352.89
+ },
+ {
+  "infinitive": "genießen",
+  "prateritum": "genoss",
+  "perfekt": "hat genossen",
+  "ro": "a savura",
+  "learn": 282.42,
+  "test": 358.42,
+  "answer": 362.43
+ },
+ {
+  "infinitive": "umtauschen",
+  "prateritum": "tauschte um",
+  "perfekt": "hat umgetauscht",
+  "ro": "a schimba un produs",
+  "learn": 289.54,
+  "test": 367.54,
+  "answer": 371.98
+ },
+ {
+  "infinitive": "informieren",
+  "prateritum": "informierte",
+  "perfekt": "hat informiert",
+  "ro": "a informa",
+  "learn": 297.44,
+  "test": 377.44,
+  "answer": 381.41
+ },
+ {
+  "infinitive": "erneuern",
+  "prateritum": "erneuerte",
+  "perfekt": "hat erneuert",
+  "ro": "a reînnoi",
+  "learn": 304.98,
+  "test": 386.98,
+  "answer": 391.06
+ },
+ {
+  "infinitive": "abmelden",
+  "prateritum": "meldete ab",
+  "perfekt": "hat abgemeldet",
+  "ro": "a radia din evidență",
+  "learn": 312.38,
+  "test": 396.38,
+  "answer": 401.01
+ },
+ {
+  "infinitive": "sich ärgern",
+  "prateritum": "ärgerte sich",
+  "perfekt": "hat sich geärgert",
+  "ro": "a se enerva",
+  "learn": 320.53,
+  "test": 406.53,
+  "answer": 410.65
+ },
+ {
+  "infinitive": "einchecken",
+  "prateritum": "checkte ein",
+  "perfekt": "hat eingecheckt",
+  "ro": "a face check-in",
+  "learn": 328.37,
+  "test": 416.37,
+  "answer": 420.68
+ },
+ {
+  "infinitive": "landen",
+  "prateritum": "landete",
+  "perfekt": "ist gelandet",
+  "ro": "a ateriza",
+  "learn": 335.97,
+  "test": 425.97,
+  "answer": 430.01
+ },
+ {
+  "infinitive": "fiebern",
+  "prateritum": "fieberte",
+  "perfekt": "hat gefiebert",
+  "ro": "a avea febră",
+  "learn": 343.07,
+  "test": 435.07,
+  "answer": 439.21
+ },
+ {
+  "infinitive": "sich freuen",
+  "prateritum": "freute sich",
+  "perfekt": "hat sich gefreut",
+  "ro": "a se bucura",
+  "learn": 350.47,
+  "test": 444.47,
+  "answer": 448.48
+ },
+ {
+  "infinitive": "verdienen",
+  "prateritum": "verdiente",
+  "perfekt": "hat verdient",
+  "ro": "a câștiga bani",
+  "learn": 358.19,
+  "test": 454.19,
+  "answer": 458.35
+ },
+ {
+  "infinitive": "auswählen",
+  "prateritum": "wählte aus",
+  "perfekt": "hat ausgewählt",
+  "ro": "a selecta",
+  "learn": 365.46,
+  "test": 463.46,
+  "answer": 467.38
+ },
+ {
+  "infinitive": "kämpfen",
+  "prateritum": "kämpfte",
+  "perfekt": "hat gekämpft",
+  "ro": "a lupta",
+  "learn": 372.97,
+  "test": 472.97,
+  "answer": 476.81
+ },
+ {
+  "infinitive": "campen",
+  "prateritum": "campte",
+  "perfekt": "hat gecampt",
+  "ro": "a face camping",
+  "learn": 379.88,
+  "test": 481.88,
+  "answer": 486.24
+ },
+ {
+  "infinitive": "reichen",
+  "prateritum": "reichte",
+  "perfekt": "hat gereicht",
+  "ro": "a fi suficient",
+  "learn": 387.12,
+  "test": 491.12,
+  "answer": 495.4
+ },
+ {
+  "infinitive": "klagen",
+  "prateritum": "klagte",
+  "perfekt": "hat geklagt",
+  "ro": "a se lamenta",
+  "learn": 394.31,
+  "test": 500.31,
+  "answer": 504.47
+ },
+ {
+  "infinitive": "zurückkehren",
+  "prateritum": "kehrte zurück",
+  "perfekt": "ist zurückgekehrt",
+  "ro": "a se întoarce",
+  "learn": 401.62,
+  "test": 509.62,
+  "answer": 513.77
+ },
+ {
+  "infinitive": "vorziehen",
+  "prateritum": "zog vor",
+  "perfekt": "hat vorgezogen",
+  "ro": "a prefera, separabil",
+  "learn": 409.65,
+  "test": 519.65,
+  "answer": 524.52
+ },
+ {
+  "infinitive": "stürzen",
+  "prateritum": "stürzte",
+  "perfekt": "ist gestürzt",
+  "ro": "a se prăbuși",
+  "learn": 418.12,
+  "test": 530.12,
+  "answer": 534.2
+ },
+ {
+  "infinitive": "interessieren",
+  "prateritum": "interessierte",
+  "perfekt": "hat interessiert",
+  "ro": "a interesa",
+  "learn": 425.41,
+  "test": 539.41,
+  "answer": 543.39
+ },
+ {
+  "infinitive": "einstellen",
+  "prateritum": "stellte ein",
+  "perfekt": "hat eingestellt",
+  "ro": "a angaja",
+  "learn": 433.03,
+  "test": 549.03,
+  "answer": 553.04
+ },
+ {
+  "infinitive": "ändern",
+  "prateritum": "änderte",
+  "perfekt": "hat geändert",
+  "ro": "a modifica",
+  "learn": 440.5,
+  "test": 558.5,
+  "answer": 562.52
+ },
+ {
+  "infinitive": "bedauern",
+  "prateritum": "bedauerte",
+  "perfekt": "hat bedauert",
+  "ro": "a regreta",
+  "learn": 447.52,
+  "test": 567.52,
+  "answer": 571.5
+ },
+ {
+  "infinitive": "sich entspannen",
+  "prateritum": "entspannte sich",
+  "perfekt": "hat sich entspannt",
+  "ro": "a se relaxa",
+  "learn": 454.99,
+  "test": 576.99,
+  "answer": 581.07
+ },
+ {
+  "infinitive": "überprüfen",
+  "prateritum": "überprüfte",
+  "perfekt": "hat überprüft",
+  "ro": "a verifica atent",
+  "learn": 462.95,
+  "test": 586.95,
+  "answer": 591.5
+ },
+ {
+  "infinitive": "erlauben",
+  "prateritum": "erlaubte",
+  "perfekt": "hat erlaubt",
+  "ro": "a permite",
+  "learn": 471.1,
+  "test": 597.1,
+  "answer": 600.99
+ },
+ {
+  "infinitive": "heilen",
+  "prateritum": "heilte",
+  "perfekt": "hat geheilt",
+  "ro": "a vindeca",
+  "learn": 478.17,
+  "test": 606.17,
+  "answer": 610.16
+ },
+ {
+  "infinitive": "bedeuten",
+  "prateritum": "bedeutete",
+  "perfekt": "hat bedeutet",
+  "ro": "a însemna",
+  "learn": 485.18,
+  "test": 615.18,
+  "answer": 619.11
+ },
+ {
+  "infinitive": "abgeben",
+  "prateritum": "gab ab",
+  "perfekt": "hat abgegeben",
+  "ro": "a preda o lucrare",
+  "learn": 492.54,
+  "test": 624.54,
+  "answer": 628.85
+ },
+ {
+  "infinitive": "bemerken",
+  "prateritum": "bemerkte",
+  "perfekt": "hat bemerkt",
+  "ro": "a observa",
+  "learn": 500.11,
+  "test": 634.11,
+  "answer": 638.05
+ },
+ {
+  "infinitive": "schaffen",
+  "prateritum": "schaffte",
+  "perfekt": "hat geschafft",
+  "ro": "a reuși",
+  "learn": 507.26,
+  "test": 643.26,
+  "answer": 647.09
+ },
+ {
+  "infinitive": "sorgen",
+  "prateritum": "sorgte",
+  "perfekt": "hat gesorgt",
+  "ro": "a avea grijă",
+  "learn": 513.99,
+  "test": 651.99,
+  "answer": 656.21
+ },
+ {
+  "infinitive": "berichten",
+  "prateritum": "berichtete",
+  "perfekt": "hat berichtet",
+  "ro": "a relata",
+  "learn": 521.26,
+  "test": 661.26,
+  "answer": 665.11
+ },
+ {
+  "infinitive": "starten",
+  "prateritum": "startete",
+  "perfekt": "ist gestartet",
+  "ro": "a decola",
+  "learn": 528.4,
+  "test": 670.4,
+  "answer": 674.26
+ },
+ {
+  "infinitive": "leiten",
+  "prateritum": "leitete",
+  "perfekt": "hat geleitet",
+  "ro": "a conduce",
+  "learn": 535.5,
+  "test": 679.5,
+  "answer": 683.45
+ },
+ {
+  "infinitive": "basteln",
+  "prateritum": "bastelte",
+  "perfekt": "hat gebastelt",
+  "ro": "a face bricolaj",
+  "learn": 542.62,
+  "test": 688.62,
+  "answer": 693.0
+ },
+ {
+  "infinitive": "unterrichten",
+  "prateritum": "unterrichtete",
+  "perfekt": "hat unterrichtet",
+  "ro": "a preda la școală",
+  "learn": 550.29,
+  "test": 698.29,
+  "answer": 702.51
+ },
+ {
+  "infinitive": "organisieren",
+  "prateritum": "organisierte",
+  "perfekt": "hat organisiert",
+  "ro": "a organiza",
+  "learn": 558.22,
+  "test": 708.22,
+  "answer": 712.25
+ },
+ {
+  "infinitive": "beantragen",
+  "prateritum": "beantragte",
+  "perfekt": "hat beantragt",
+  "ro": "a solicita",
+  "learn": 565.95,
+  "test": 717.95,
+  "answer": 721.95
+ },
+ {
+  "infinitive": "packen",
+  "prateritum": "packte",
+  "perfekt": "hat gepackt",
+  "ro": "a face bagajul",
+  "learn": 573.43,
+  "test": 727.43,
+  "answer": 731.67
+ },
+ {
+  "infinitive": "sich beschweren",
+  "prateritum": "beschwerte sich",
+  "perfekt": "hat sich beschwert",
+  "ro": "a reclama",
+  "learn": 580.52,
+  "test": 736.52,
+  "answer": 740.38
+ },
+ {
+  "infinitive": "überqueren",
+  "prateritum": "überquerte",
+  "perfekt": "hat überquert",
+  "ro": "a traversa",
+  "learn": 588.18,
+  "test": 746.18,
+  "answer": 750.15
+ },
+ {
+  "infinitive": "zweifeln",
+  "prateritum": "zweifelte",
+  "perfekt": "hat gezweifelt",
+  "ro": "a se îndoi",
+  "learn": 595.7,
+  "test": 755.7,
+  "answer": 759.74
+ },
+ {
+  "infinitive": "anbieten",
+  "prateritum": "bot an",
+  "perfekt": "hat angeboten",
+  "ro": "a oferi",
+  "learn": 603.27,
+  "test": 765.27,
+  "answer": 769.1
+ },
+ {
+  "infinitive": "vorbereiten",
+  "prateritum": "bereitete vor",
+  "perfekt": "hat vorbereitet",
+  "ro": "a pregăti",
+  "learn": 610.34,
+  "test": 774.34,
+  "answer": 778.22
+ },
+ {
+  "infinitive": "ausfüllen",
+  "prateritum": "füllte aus",
+  "perfekt": "hat ausgefüllt",
+  "ro": "a completa un formular",
+  "learn": 618.03,
+  "test": 784.03,
+  "answer": 788.55
+ },
+ {
+  "infinitive": "übernachten",
+  "prateritum": "übernachtete",
+  "perfekt": "hat übernachtet",
+  "ro": "a înnopta",
+  "learn": 626.02,
+  "test": 794.02,
+  "answer": 798.0
+ },
+ {
+  "infinitive": "bluten",
+  "prateritum": "blutete",
+  "perfekt": "hat geblutet",
+  "ro": "a sângera",
+  "learn": 633.8,
+  "test": 803.8,
+  "answer": 807.75
+ },
+ {
+  "infinitive": "austauschen",
+  "prateritum": "tauschte aus",
+  "perfekt": "hat ausgetauscht",
+  "ro": "a înlocui",
+  "learn": 641.02,
+  "test": 813.02,
+  "answer": 817.02
+ },
+ {
+  "infinitive": "versprechen",
+  "prateritum": "versprach",
+  "perfekt": "hat versprochen",
+  "ro": "a promite",
+  "learn": 648.62,
+  "test": 822.62,
+  "answer": 826.53
+ },
+ {
+  "infinitive": "anmelden",
+  "prateritum": "meldete an",
+  "perfekt": "hat angemeldet",
+  "ro": "a înscrie",
+  "learn": 655.85,
+  "test": 831.85,
+  "answer": 835.88
+ },
+ {
+  "infinitive": "stören",
+  "prateritum": "störte",
+  "perfekt": "hat gestört",
+  "ro": "a deranja",
+  "learn": 663.42,
+  "test": 841.42,
+  "answer": 845.46
+ },
+ {
+  "infinitive": "legen",
+  "prateritum": "legte",
+  "perfekt": "hat gelegt",
+  "ro": "a pune orizontal",
+  "learn": 670.7,
+  "test": 850.7,
+  "answer": 855.14
+ },
+ {
+  "infinitive": "heiraten",
+  "prateritum": "heiratete",
+  "perfekt": "hat geheiratet",
+  "ro": "a se căsători",
+  "learn": 677.9,
+  "test": 859.9,
+  "answer": 863.97
+ },
+ {
+  "infinitive": "sich erholen",
+  "prateritum": "erholte sich",
+  "perfekt": "hat sich erholt",
+  "ro": "a se recupera",
+  "learn": 685.81,
+  "test": 869.81,
+  "answer": 873.86
+ },
+ {
+  "infinitive": "abbiegen",
+  "prateritum": "bog ab",
+  "perfekt": "ist abgebogen",
+  "ro": "a vira",
+  "learn": 693.62,
+  "test": 879.62,
+  "answer": 883.38
+ },
+ {
+  "infinitive": "üben",
+  "prateritum": "übte",
+  "perfekt": "hat geübt",
+  "ro": "a exersa",
+  "learn": 700.69,
+  "test": 888.69,
+  "answer": 892.71
+ },
+ {
+  "infinitive": "ignorieren",
+  "prateritum": "ignorierte",
+  "perfekt": "hat ignoriert",
+  "ro": "a ignora",
+  "learn": 707.41,
+  "test": 897.41,
+  "answer": 901.3
+ },
+ {
+  "infinitive": "impfen",
+  "prateritum": "impfte",
+  "perfekt": "hat geimpft",
+  "ro": "a vaccina",
+  "learn": 714.75,
+  "test": 906.75,
+  "answer": 910.67
+ },
+ {
+  "infinitive": "angeln",
+  "prateritum": "angelte",
+  "perfekt": "hat geangelt",
+  "ro": "a pescui",
+  "learn": 721.52,
+  "test": 915.52,
+  "answer": 919.42
+ },
+ {
+  "infinitive": "anhalten",
+  "prateritum": "hielt an",
+  "perfekt": "hat angehalten",
+  "ro": "a opri",
+  "learn": 728.4,
+  "test": 924.4,
+  "answer": 928.18
+ },
+ {
+  "infinitive": "auschecken",
+  "prateritum": "checkte aus",
+  "perfekt": "hat ausgecheckt",
+  "ro": "a face check-out",
+  "learn": 735.46,
+  "test": 933.46,
+  "answer": 937.82
+ }
+]
