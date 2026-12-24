@@ -18,7 +18,8 @@ self.addEventListener('fetch', event => {
 async function answer(request, url) {
   const cache = await caches.open(CACHE);
   const saved = await cache.match(request, { ignoreSearch: request.mode === 'navigate' });
-  const online = fetch(request).then(async response => {
+  // no-cache: ask the server every time; GitHub Pages lets the browser keep files for 10 minutes otherwise.
+  const online = fetch(request.url, { cache: 'no-cache' }).then(async response => {
     // Word lists of single lots are kept only by the download button.
     if (response.ok && !url.search) await cache.put(request, response.clone());
     return response;
