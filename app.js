@@ -77,6 +77,34 @@ function button(text, onClick) {
   return b;
 }
 
+/* ---- Last practised: a small second line in the lot button; kept only on this device ---- */
+const PRACTISED_AFTER = 30000;   // ms of listening without a break; a short try does not count
+let playingSince = 0;
+function daysAgo(when) {
+  const midnight = d => new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  return Math.round((midnight(new Date()) - midnight(new Date(when))) / 86400000);
+}
+function practisedText(when) {
+  const days = daysAgo(when);
+  if (days <= 0) return 'azi';
+  if (days === 1) return 'ieri';
+  if (days < 7) return `acum ${days} zile`;
+  const year = new Date(when).getFullYear() === new Date().getFullYear() ? {} : { year: '2-digit' };
+  return new Date(when).toLocaleDateString('ro-RO', { day: 'numeric', month: 'short', ...year });
+}
+function drawPractised() {
+  [...$('lots').children].forEach((b, k) => {
+    const when = store.get(`practised:${lots[k].lot}`, 0), text = when ? practisedText(when) : '';
+    b.querySelector('small').textContent = text;
+    b.setAttribute('aria-label', `Lot ${lots[k].lot}${text ? `, practicat ultima dată: ${text}` : ''}`);
+  });
+}
+function notePractice() {
+  if (!lot || audio.paused || Date.now() - playingSince < PRACTISED_AFTER) return;
+  store.set(`practised:${lot.lot}`, Date.now());
+  drawPractised();
+}
+
 function drawWords() {
   $('words').replaceChildren(...words.map((w, i) => {
     const li = document.createElement('li'), b = button('', () => { goTo(i); play(); });
@@ -213,13 +241,15 @@ function applyRepeat() {
 audio.addEventListener('loadedmetadata', () => { if (wanted) audio.currentTime = wanted; show(); });
 audio.addEventListener('timeupdate', () => {
   show();
-  if (Math.abs(audio.currentTime - savedAt) > 3) { savedAt = audio.currentTime; store.set(positionKey(), savedAt); }
+  if (Math.abs(audio.currentTime - savedAt) > 3) { savedAt = audio.currentTime; store.set(positionKey(), savedAt); notePractice(); }
 });
 for (const event of ['play', 'pause', 'ended']) audio.addEventListener(event, () => {
   document.body.classList.toggle('playing', !audio.paused);
   $('play').setAttribute('aria-label', audio.paused ? 'Pornește' : 'Pauză');
   if (audio.paused && lot) store.set(positionKey(), audio.ended ? 0 : time());
 });
+audio.addEventListener('play', () => { playingSince = Date.now(); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) drawPractised(); });   // «azi» may have become «ieri»
 audio.addEventListener('error', () => fail('Fișierul audio nu s-a încărcat. Verifică internetul.'));
 addEventListener('pagehide', () => { if (lot) store.set(positionKey(), audio.ended ? 0 : time()); });
 
@@ -238,7 +268,12 @@ if ('mediaSession' in navigator) {
 applyRate(); applyRepeat();
 load('lots/index.json').then(all => {
   lots = all;
-  $('lots').replaceChildren(...lots.map(l => button(`Lot ${l.lot}`, () => { if (l !== lot) openSafely(l, track); })));
+  $('lots').replaceChildren(...lots.map(l => {
+    const b = button(`Lot ${l.lot}`, () => { if (l !== lot) openSafely(l, track); });
+    b.append(document.createElement('small'));
+    return b;
+  }));
+  drawPractised();
   const last = store.get('last', {});
   return openSafely(lots.find(l => l.lot === last.lot) ?? lots[0], last.track === 'test' ? 'test' : 'learn');
 }).catch(() => fail('Lista de loturi nu s-a încărcat. Reîncarcă pagina.'));

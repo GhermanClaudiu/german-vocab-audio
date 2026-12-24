@@ -11,7 +11,9 @@ button { font:inherit; color:inherit; background:none; border:1px solid var(--li
 button:focus-visible, input:focus-visible { outline:3px solid var(--der); outline-offset:2px; }
 button.on { background:var(--accent); color:var(--on); border-color:var(--accent); }
 #lots { display:flex; gap:8px; overflow-x:auto; padding-bottom:10px; }
-#lots button { flex:none; }
+#lots button { flex:none; line-height:1.15; }
+#lots small { display:block; font-size:11px; opacity:.65; }
+#lots small:empty { display:none; }
 .tracks { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
 .tracks small { opacity:.75; margin-left:4px; }
 .card { background:var(--card); border:1px solid var(--line); border-radius:20px; margin:16px 0; padding:18px 16px;
