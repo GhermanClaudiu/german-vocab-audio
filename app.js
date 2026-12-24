@@ -6,15 +6,19 @@ const store = {
   set(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* private mode: nothing is kept */ } },
 };
 const RATES = [1, 0.8];
-const name = lot => 'lot-' + String(lot).padStart(2, '0');
+const kindOf = l => l.kind ?? 'nouns';
+const keyOf = l => (kindOf(l) === 'verbs' ? 'v' : '') + l.lot;   // in localStorage; nouns keep the plain number
+const name = l => (kindOf(l) === 'verbs' ? 'verb-' : 'lot-') + String(l.lot).padStart(2, '0');
 const clock = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
-const file = (l, t) => `audio/${name(l.lot)}-${t}.mp3?v=${l.version}`;
-const list = l => `lots/${name(l.lot)}.json?v=${l.version}`;
-const german = w => `${w.article} ${w.singular}, die ${w.plural}`;
+const file = (l, t) => `audio/${name(l)}-${t}.mp3?v=${l.version}`;
+const list = l => `lots/${name(l)}.json?v=${l.version}`;
+const headline = w => w.infinitive ?? `${w.article} ${w.singular}`;
+const forms = w => w.infinitive ? `${w.prateritum}, ${w.perfekt}` : `die ${w.plural}`;
+const german = w => `${headline(w)}, ${forms(w)}`;
 
-let lots = [], words = [], lot = null, track = 'learn', shown = '', wanted = 0, savedAt = 0, loadId = 0, blobUrl = '';
+let lots = [], visible = [], words = [], lot = null, track = 'learn', shown = '', wanted = 0, savedAt = 0, loadId = 0, blobUrl = '';
 
-const positionKey = () => `position:${lot.lot}:${track}`;
+const positionKey = () => `position:${keyOf(lot)}:${track}`;
 const time = () => audio.readyState ? audio.currentTime : wanted;
 /** Last word that has started; the small margin covers a jump that lands just before its start. */
 function wordAt(t) {
@@ -29,13 +33,13 @@ function show() {
   $('now').textContent = clock(t);
   $('seek').value = t;
   $('seek').setAttribute('aria-valuetext', `${clock(t)}, cuvântul ${i + 1}`);
-  const state = `${lot.lot}:${track}:${i}:${answered}`;
+  const state = `${keyOf(lot)}:${track}:${i}:${answered}`;
   if (state === shown) return;
   shown = state;
   $('count').textContent = `${i + 1} din ${words.length}`;
-  $('singular').textContent = `${w.article} ${w.singular}`;
-  $('singular').className = w.article + (answered ? '' : ' hidden-answer');
-  $('plural').textContent = `die ${w.plural}`;
+  $('singular').textContent = headline(w);
+  $('singular').className = (w.article ?? '') + (answered ? '' : ' hidden-answer');
+  $('plural').textContent = forms(w);
   $('plural').className = answered ? '' : 'hidden-answer';
   $('ro').textContent = w.ro;
   document.querySelector('#words .current')?.classList.remove('current');
@@ -44,7 +48,7 @@ function show() {
   if ('mediaSession' in navigator) {
     navigator.mediaSession.metadata = new MediaMetadata({
       title: answered ? `${german(w)} – ${w.ro}` : w.ro,
-      artist: `Lot ${lot.lot} · ${track === 'learn' ? 'Învățare' : 'Test'}`,
+      artist: `${kindOf(lot) === 'verbs' ? 'Verbe, lot' : 'Lot'} ${lot.lot} · ${track === 'learn' ? 'Învățare' : 'Test'}`,
       album: 'Vocabular german',
       artwork: [{ src: new URL('icon.png', location.href).href, sizes: '180x180', type: 'image/png' }],
     });
@@ -94,14 +98,14 @@ function practisedText(when) {
 }
 function drawPractised() {
   [...$('lots').children].forEach((b, k) => {
-    const when = store.get(`practised:${lots[k].lot}`, 0), text = when ? practisedText(when) : '';
+    const when = store.get(`practised:${keyOf(visible[k])}`, 0), text = when ? practisedText(when) : '';
     b.querySelector('small').textContent = text;
-    b.setAttribute('aria-label', `Lot ${lots[k].lot}${text ? `, practicat ultima dată: ${text}` : ''}`);
+    b.setAttribute('aria-label', `Lot ${visible[k].lot}${text ? `, practicat ultima dată: ${text}` : ''}`);
   });
 }
 function notePractice() {
   if (!lot || audio.paused || Date.now() - playingSince < PRACTISED_AFTER) return;
-  store.set(`practised:${lot.lot}`, Date.now());
+  store.set(`practised:${keyOf(lot)}`, Date.now());
   drawPractised();
 }
 
@@ -110,7 +114,7 @@ function drawWords() {
     const li = document.createElement('li'), b = button('', () => { goTo(i); play(); });
     const de = document.createElement('span'), ro = document.createElement('span');
     de.textContent = track === 'learn' ? german(w) : w.ro;   // Test: the list must not give the answer away
-    if (track === 'learn') { de.className = w.article; de.lang = 'de'; ro.textContent = w.ro; }
+    if (track === 'learn') { de.className = w.article ?? ''; de.lang = 'de'; ro.textContent = w.ro; }
     b.append(de, ro); li.append(b);
     return li;
   }));
@@ -127,7 +131,8 @@ async function open(newLot, newTrack) {
   lot = newLot; track = newTrack; words = newWords; shown = '';
   wanted = store.get(positionKey(), 0);
   if (wanted > lot[track] - 1) wanted = 0;   // finished last time
-  store.set('last', { lot: lot.lot, track });
+  store.set('last', { lot: keyOf(lot), track });
+  store.set(`last:${kindOf(lot)}`, keyOf(lot));
   // A blob, not a service worker answering range requests: nothing can be suspended while the screen is locked.
   const oldUrl = blobUrl;
   blobUrl = saved ? URL.createObjectURL(saved) : '';
@@ -137,7 +142,7 @@ async function open(newLot, newTrack) {
   applyRate();
   $('seek').max = Math.floor(lot[track]);
   $('total').textContent = clock(lot[track]);
-  [...$('lots').children].forEach((b, k) => b.classList.toggle('on', lots[k] === lot));
+  [...$('lots').children].forEach((b, k) => b.classList.toggle('on', visible[k] === lot));
   document.querySelectorAll('[data-track]').forEach(b => {
     b.classList.toggle('on', b.dataset.track === track);
     b.setAttribute('aria-pressed', b.dataset.track === track);
@@ -265,15 +270,35 @@ if ('mediaSession' in navigator) {
     try { navigator.mediaSession.setActionHandler(action, handler); } catch { /* not supported */ }
 }
 
+/** The lot buttons of one kind; drawn before the lot is loaded, so that a saved lot can be chosen without internet. */
+function drawLots(kind) {
+  visible = lots.filter(l => kindOf(l) === kind);
+  $('lots').replaceChildren(...visible.map(l => {
+    const b = button(`Lot ${l.lot}`, () => { if (l !== lot) openSafely(l, track); });
+    b.append(document.createElement('small'));
+    b.classList.toggle('on', l === lot);
+    return b;
+  }));
+  document.querySelectorAll('[data-kind]').forEach(b => {
+    b.classList.toggle('on', b.dataset.kind === kind);
+    b.setAttribute('aria-pressed', b.dataset.kind === kind);
+  });
+  drawPractised();
+}
+const byKey = key => lots.find(l => keyOf(l) === String(key));
+document.querySelectorAll('[data-kind]').forEach(b => b.onclick = () => {
+  const kind = b.dataset.kind;
+  if (visible.length && kindOf(visible[0]) === kind) return;
+  drawLots(kind);
+  if (!lot || kindOf(lot) !== kind) openSafely(byKey(store.get(`last:${kind}`)) ?? visible[0], track);
+});
+
 applyRate(); applyRepeat();
 load('lots/index.json').then(all => {
   lots = all;
-  $('lots').replaceChildren(...lots.map(l => {
-    const b = button(`Lot ${l.lot}`, () => { if (l !== lot) openSafely(l, track); });
-    b.append(document.createElement('small'));
-    return b;
-  }));
-  drawPractised();
+  $('kinds').hidden = new Set(lots.map(kindOf)).size < 2;
   const last = store.get('last', {});
-  return openSafely(lots.find(l => l.lot === last.lot) ?? lots[0], last.track === 'test' ? 'test' : 'learn');
+  const first = byKey(last.lot) ?? lots[0];
+  drawLots(kindOf(first));
+  return openSafely(first, last.track === 'test' ? 'test' : 'learn');
 }).catch(() => fail('Lista de loturi nu s-a încărcat. Reîncarcă pagina.'));

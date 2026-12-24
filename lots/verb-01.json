@@ -1,0 +1,902 @@
+[
+ {
+  "infinitive": "spielen",
+  "prateritum": "spielte",
+  "perfekt": "hat gespielt",
+  "ro": "a se juca",
+  "learn": 0.0,
+  "test": 0.0,
+  "answer": 3.92
+ },
+ {
+  "infinitive": "wecken",
+  "prateritum": "weckte",
+  "perfekt": "hat geweckt",
+  "ro": "a trezi",
+  "learn": 6.8,
+  "test": 8.8,
+  "answer": 12.6
+ },
+ {
+  "infinitive": "geben",
+  "prateritum": "gab",
+  "perfekt": "hat gegeben",
+  "ro": "a da",
+  "learn": 13.54,
+  "test": 17.54,
+  "answer": 21.16
+ },
+ {
+  "infinitive": "sprechen",
+  "prateritum": "sprach",
+  "perfekt": "hat gesprochen",
+  "ro": "a vorbi",
+  "learn": 19.72,
+  "test": 25.72,
+  "answer": 29.5
+ },
+ {
+  "infinitive": "lernen",
+  "prateritum": "lernte",
+  "perfekt": "hat gelernt",
+  "ro": "a învăța",
+  "learn": 26.78,
+  "test": 34.78,
+  "answer": 38.69
+ },
+ {
+  "infinitive": "duschen",
+  "prateritum": "duschte",
+  "perfekt": "hat geduscht",
+  "ro": "a face duș",
+  "learn": 33.57,
+  "test": 43.57,
+  "answer": 47.66
+ },
+ {
+  "infinitive": "anziehen",
+  "prateritum": "zog an",
+  "perfekt": "hat angezogen",
+  "ro": "a îmbrăca",
+  "learn": 40.58,
+  "test": 52.58,
+  "answer": 56.49
+ },
+ {
+  "infinitive": "bleiben",
+  "prateritum": "blieb",
+  "perfekt": "ist geblieben",
+  "ro": "a rămâne",
+  "learn": 47.83,
+  "test": 61.83,
+  "answer": 65.69
+ },
+ {
+  "infinitive": "fühlen",
+  "prateritum": "fühlte",
+  "perfekt": "hat gefühlt",
+  "ro": "a simți",
+  "learn": 54.41,
+  "test": 70.41,
+  "answer": 74.3
+ },
+ {
+  "infinitive": "singen",
+  "prateritum": "sang",
+  "perfekt": "hat gesungen",
+  "ro": "a cânta",
+  "learn": 61.42,
+  "test": 79.42,
+  "answer": 83.21
+ },
+ {
+  "infinitive": "müssen",
+  "prateritum": "musste",
+  "perfekt": "hat gemusst",
+  "ro": "a trebui",
+  "learn": 68.14,
+  "test": 88.14,
+  "answer": 92.02
+ },
+ {
+  "infinitive": "essen",
+  "prateritum": "aß",
+  "perfekt": "hat gegessen",
+  "ro": "a mânca",
+  "learn": 74.73,
+  "test": 96.73,
+  "answer": 100.49
+ },
+ {
+  "infinitive": "lassen",
+  "prateritum": "ließ",
+  "perfekt": "hat gelassen",
+  "ro": "a lăsa",
+  "learn": 81.11,
+  "test": 105.11,
+  "answer": 108.87
+ },
+ {
+  "infinitive": "werden",
+  "prateritum": "wurde",
+  "perfekt": "ist geworden",
+  "ro": "a deveni",
+  "learn": 87.56,
+  "test": 113.56,
+  "answer": 117.4
+ },
+ {
+  "infinitive": "mögen",
+  "prateritum": "mochte",
+  "perfekt": "hat gemocht",
+  "ro": "a-i plăcea ceva",
+  "learn": 94.14,
+  "test": 122.14,
+  "answer": 126.37
+ },
+ {
+  "infinitive": "warten",
+  "prateritum": "wartete",
+  "perfekt": "hat gewartet",
+  "ro": "a aștepta",
+  "learn": 101.03,
+  "test": 131.03,
+  "answer": 135.09
+ },
+ {
+  "infinitive": "waschen",
+  "prateritum": "wusch",
+  "perfekt": "hat gewaschen",
+  "ro": "a spăla",
+  "learn": 108.37,
+  "test": 140.37,
+  "answer": 144.19
+ },
+ {
+  "infinitive": "sein",
+  "prateritum": "war",
+  "perfekt": "ist gewesen",
+  "ro": "a fi",
+  "learn": 115.06,
+  "test": 149.06,
+  "answer": 152.66
+ },
+ {
+  "infinitive": "entschuldigen",
+  "prateritum": "entschuldigte",
+  "perfekt": "hat entschuldigt",
+  "ro": "a scuza",
+  "learn": 121.2,
+  "test": 157.2,
+  "answer": 161.06
+ },
+ {
+  "infinitive": "bezahlen",
+  "prateritum": "bezahlte",
+  "perfekt": "hat bezahlt",
+  "ro": "a plăti",
+  "learn": 128.59,
+  "test": 166.59,
+  "answer": 170.35
+ },
+ {
+  "infinitive": "bringen",
+  "prateritum": "brachte",
+  "perfekt": "hat gebracht",
+  "ro": "a aduce",
+  "learn": 135.66,
+  "test": 175.66,
+  "answer": 179.57
+ },
+ {
+  "infinitive": "brennen",
+  "prateritum": "brannte",
+  "perfekt": "hat gebrannt",
+  "ro": "a arde",
+  "learn": 142.56,
+  "test": 184.56,
+  "answer": 188.46
+ },
+ {
+  "infinitive": "wohnen",
+  "prateritum": "wohnte",
+  "perfekt": "hat gewohnt",
+  "ro": "a locui",
+  "learn": 149.64,
+  "test": 193.64,
+  "answer": 197.5
+ },
+ {
+  "infinitive": "tanzen",
+  "prateritum": "tanzte",
+  "perfekt": "hat getanzt",
+  "ro": "a dansa",
+  "learn": 156.42,
+  "test": 202.42,
+  "answer": 206.26
+ },
+ {
+  "infinitive": "gehen",
+  "prateritum": "ging",
+  "perfekt": "ist gegangen",
+  "ro": "a merge",
+  "learn": 163.36,
+  "test": 211.36,
+  "answer": 215.17
+ },
+ {
+  "infinitive": "machen",
+  "prateritum": "machte",
+  "perfekt": "hat gemacht",
+  "ro": "a face",
+  "learn": 169.91,
+  "test": 219.91,
+  "answer": 223.67
+ },
+ {
+  "infinitive": "sehen",
+  "prateritum": "sah",
+  "perfekt": "hat gesehen",
+  "ro": "a vedea",
+  "learn": 176.35,
+  "test": 228.35,
+  "answer": 232.12
+ },
+ {
+  "infinitive": "backen",
+  "prateritum": "backte",
+  "perfekt": "hat gebacken",
+  "ro": "a coace",
+  "learn": 182.8,
+  "test": 236.8,
+  "answer": 240.71
+ },
+ {
+  "infinitive": "heißen",
+  "prateritum": "hieß",
+  "perfekt": "hat geheißen",
+  "ro": "a se numi",
+  "learn": 189.65,
+  "test": 245.65,
+  "answer": 249.51
+ },
+ {
+  "infinitive": "aufmachen",
+  "prateritum": "machte auf",
+  "perfekt": "hat aufgemacht",
+  "ro": "a deschide, separabil",
+  "learn": 196.36,
+  "test": 254.36,
+  "answer": 259.31
+ },
+ {
+  "infinitive": "kennen",
+  "prateritum": "kannte",
+  "perfekt": "hat gekannt",
+  "ro": "a cunoaște",
+  "learn": 204.63,
+  "test": 264.63,
+  "answer": 268.59
+ },
+ {
+  "infinitive": "beginnen",
+  "prateritum": "begann",
+  "perfekt": "hat begonnen",
+  "ro": "a începe",
+  "learn": 211.21,
+  "test": 273.21,
+  "answer": 277.13
+ },
+ {
+  "infinitive": "lesen",
+  "prateritum": "las",
+  "perfekt": "hat gelesen",
+  "ro": "a citi",
+  "learn": 218.05,
+  "test": 282.05,
+  "answer": 285.8
+ },
+ {
+  "infinitive": "lieben",
+  "prateritum": "liebte",
+  "perfekt": "hat geliebt",
+  "ro": "a iubi",
+  "learn": 224.44,
+  "test": 290.44,
+  "answer": 294.19
+ },
+ {
+  "infinitive": "verkaufen",
+  "prateritum": "verkaufte",
+  "perfekt": "hat verkauft",
+  "ro": "a vinde",
+  "learn": 231.08,
+  "test": 299.08,
+  "answer": 302.87
+ },
+ {
+  "infinitive": "putzen",
+  "prateritum": "putzte",
+  "perfekt": "hat geputzt",
+  "ro": "a curăța",
+  "learn": 238.03,
+  "test": 308.03,
+  "answer": 311.92
+ },
+ {
+  "infinitive": "zeigen",
+  "prateritum": "zeigte",
+  "perfekt": "hat gezeigt",
+  "ro": "a arăta",
+  "learn": 244.71,
+  "test": 316.71,
+  "answer": 320.65
+ },
+ {
+  "infinitive": "stehen",
+  "prateritum": "stand",
+  "perfekt": "hat gestanden",
+  "ro": "a sta în picioare",
+  "learn": 251.6,
+  "test": 325.6,
+  "answer": 329.85
+ },
+ {
+  "infinitive": "fernsehen",
+  "prateritum": "sah fern",
+  "perfekt": "hat ferngesehen",
+  "ro": "a se uita la televizor",
+  "learn": 258.69,
+  "test": 334.69,
+  "answer": 339.19
+ },
+ {
+  "infinitive": "sterben",
+  "prateritum": "starb",
+  "perfekt": "ist gestorben",
+  "ro": "a muri",
+  "learn": 266.6,
+  "test": 344.6,
+  "answer": 348.29
+ },
+ {
+  "infinitive": "können",
+  "prateritum": "konnte",
+  "perfekt": "hat gekonnt",
+  "ro": "a putea",
+  "learn": 273.4,
+  "test": 353.4,
+  "answer": 357.17
+ },
+ {
+  "infinitive": "besuchen",
+  "prateritum": "besuchte",
+  "perfekt": "hat besucht",
+  "ro": "a vizita",
+  "learn": 279.76,
+  "test": 361.76,
+  "answer": 365.66
+ },
+ {
+  "infinitive": "sitzen",
+  "prateritum": "saß",
+  "perfekt": "hat gesessen",
+  "ro": "a sta jos",
+  "learn": 286.72,
+  "test": 370.72,
+  "answer": 374.79
+ },
+ {
+  "infinitive": "nehmen",
+  "prateritum": "nahm",
+  "perfekt": "hat genommen",
+  "ro": "a lua",
+  "learn": 293.68,
+  "test": 379.68,
+  "answer": 383.36
+ },
+ {
+  "infinitive": "kommen",
+  "prateritum": "kam",
+  "perfekt": "ist gekommen",
+  "ro": "a veni",
+  "learn": 300.05,
+  "test": 388.05,
+  "answer": 391.74
+ },
+ {
+  "infinitive": "antworten",
+  "prateritum": "antwortete",
+  "perfekt": "hat geantwortet",
+  "ro": "a răspunde",
+  "learn": 306.22,
+  "test": 396.22,
+  "answer": 400.12
+ },
+ {
+  "infinitive": "verlieren",
+  "prateritum": "verlor",
+  "perfekt": "hat verloren",
+  "ro": "a pierde",
+  "learn": 313.6,
+  "test": 405.6,
+  "answer": 409.42
+ },
+ {
+  "infinitive": "einkaufen",
+  "prateritum": "kaufte ein",
+  "perfekt": "hat eingekauft",
+  "ro": "a face cumpărături",
+  "learn": 320.59,
+  "test": 414.59,
+  "answer": 418.94
+ },
+ {
+  "infinitive": "fallen",
+  "prateritum": "fiel",
+  "perfekt": "ist gefallen",
+  "ro": "a cădea",
+  "learn": 328.42,
+  "test": 424.42,
+  "answer": 428.21
+ },
+ {
+  "infinitive": "arbeiten",
+  "prateritum": "arbeitete",
+  "perfekt": "hat gearbeitet",
+  "ro": "a lucra",
+  "learn": 334.86,
+  "test": 432.86,
+  "answer": 436.63
+ },
+ {
+  "infinitive": "buchstabieren",
+  "prateritum": "buchstabierte",
+  "perfekt": "hat buchstabiert",
+  "ro": "a spune pe litere",
+  "learn": 342.02,
+  "test": 442.02,
+  "answer": 446.49
+ },
+ {
+  "infinitive": "vergessen",
+  "prateritum": "vergaß",
+  "perfekt": "hat vergessen",
+  "ro": "a uita",
+  "learn": 350.43,
+  "test": 452.43,
+  "answer": 456.23
+ },
+ {
+  "infinitive": "schwimmen",
+  "prateritum": "schwamm",
+  "perfekt": "ist geschwommen",
+  "ro": "a înota",
+  "learn": 357.31,
+  "test": 461.31,
+  "answer": 465.27
+ },
+ {
+  "infinitive": "wissen",
+  "prateritum": "wusste",
+  "perfekt": "hat gewusst",
+  "ro": "a ști",
+  "learn": 364.28,
+  "test": 470.28,
+  "answer": 473.97
+ },
+ {
+  "infinitive": "fragen",
+  "prateritum": "fragte",
+  "perfekt": "hat gefragt",
+  "ro": "a întreba",
+  "learn": 370.68,
+  "test": 478.68,
+  "answer": 482.52
+ },
+ {
+  "infinitive": "schließen",
+  "prateritum": "schloss",
+  "perfekt": "hat geschlossen",
+  "ro": "a închide",
+  "learn": 377.6,
+  "test": 487.6,
+  "answer": 491.53
+ },
+ {
+  "infinitive": "denken",
+  "prateritum": "dachte",
+  "perfekt": "hat gedacht",
+  "ro": "a gândi",
+  "learn": 384.4,
+  "test": 496.4,
+  "answer": 500.22
+ },
+ {
+  "infinitive": "bestellen",
+  "prateritum": "bestellte",
+  "perfekt": "hat bestellt",
+  "ro": "a comanda",
+  "learn": 391.27,
+  "test": 505.27,
+  "answer": 509.21
+ },
+ {
+  "infinitive": "Rad fahren",
+  "prateritum": "fuhr Rad",
+  "perfekt": "ist Rad gefahren",
+  "ro": "a merge cu bicicleta",
+  "learn": 398.44,
+  "test": 514.44,
+  "answer": 518.84
+ },
+ {
+  "infinitive": "wollen",
+  "prateritum": "wollte",
+  "perfekt": "hat gewollt",
+  "ro": "a vrea",
+  "learn": 406.4,
+  "test": 524.4,
+  "answer": 528.09
+ },
+ {
+  "infinitive": "kochen",
+  "prateritum": "kochte",
+  "perfekt": "hat gekocht",
+  "ro": "a găti",
+  "learn": 412.84,
+  "test": 532.84,
+  "answer": 536.57
+ },
+ {
+  "infinitive": "brauchen",
+  "prateritum": "brauchte",
+  "perfekt": "hat gebraucht",
+  "ro": "a avea nevoie",
+  "learn": 419.34,
+  "test": 541.34,
+  "answer": 545.58
+ },
+ {
+  "infinitive": "fliegen",
+  "prateritum": "flog",
+  "perfekt": "ist geflogen",
+  "ro": "a zbura",
+  "learn": 426.62,
+  "test": 550.62,
+  "answer": 554.47
+ },
+ {
+  "infinitive": "verstehen",
+  "prateritum": "verstand",
+  "perfekt": "hat verstanden",
+  "ro": "a înțelege",
+  "learn": 433.3,
+  "test": 559.3,
+  "answer": 563.44
+ },
+ {
+  "infinitive": "glauben",
+  "prateritum": "glaubte",
+  "perfekt": "hat geglaubt",
+  "ro": "a crede",
+  "learn": 440.71,
+  "test": 568.71,
+  "answer": 572.55
+ },
+ {
+  "infinitive": "holen",
+  "prateritum": "holte",
+  "perfekt": "hat geholt",
+  "ro": "a merge să aducă",
+  "learn": 447.61,
+  "test": 577.61,
+  "answer": 581.94
+ },
+ {
+  "infinitive": "schreiben",
+  "prateritum": "schrieb",
+  "perfekt": "hat geschrieben",
+  "ro": "a scrie",
+  "learn": 454.96,
+  "test": 586.96,
+  "answer": 590.8
+ },
+ {
+  "infinitive": "hoffen",
+  "prateritum": "hoffte",
+  "perfekt": "hat gehofft",
+  "ro": "a spera",
+  "learn": 461.83,
+  "test": 595.83,
+  "answer": 599.67
+ },
+ {
+  "infinitive": "kaufen",
+  "prateritum": "kaufte",
+  "perfekt": "hat gekauft",
+  "ro": "a cumpăra",
+  "learn": 468.5,
+  "test": 604.5,
+  "answer": 608.37
+ },
+ {
+  "infinitive": "zumachen",
+  "prateritum": "machte zu",
+  "perfekt": "hat zugemacht",
+  "ro": "a închide, separabil",
+  "learn": 475.37,
+  "test": 613.37,
+  "answer": 618.31
+ },
+ {
+  "infinitive": "halten",
+  "prateritum": "hielt",
+  "perfekt": "hat gehalten",
+  "ro": "a ține",
+  "learn": 483.69,
+  "test": 623.69,
+  "answer": 627.45
+ },
+ {
+  "infinitive": "finden",
+  "prateritum": "fand",
+  "perfekt": "hat gefunden",
+  "ro": "a găsi",
+  "learn": 490.14,
+  "test": 632.14,
+  "answer": 635.88
+ },
+ {
+  "infinitive": "helfen",
+  "prateritum": "half",
+  "perfekt": "hat geholfen",
+  "ro": "a ajuta",
+  "learn": 496.61,
+  "test": 640.61,
+  "answer": 644.53
+ },
+ {
+  "infinitive": "setzen",
+  "prateritum": "setzte",
+  "perfekt": "hat gesetzt",
+  "ro": "a așeza",
+  "learn": 503.39,
+  "test": 649.39,
+  "answer": 653.32
+ },
+ {
+  "infinitive": "leben",
+  "prateritum": "lebte",
+  "perfekt": "hat gelebt",
+  "ro": "a trăi",
+  "learn": 510.36,
+  "test": 658.36,
+  "answer": 662.15
+ },
+ {
+  "infinitive": "laufen",
+  "prateritum": "lief",
+  "perfekt": "ist gelaufen",
+  "ro": "a alerga",
+  "learn": 517.03,
+  "test": 667.03,
+  "answer": 670.98
+ },
+ {
+  "infinitive": "kosten",
+  "prateritum": "kostete",
+  "perfekt": "hat gekostet",
+  "ro": "a costa",
+  "learn": 523.71,
+  "test": 675.71,
+  "answer": 679.55
+ },
+ {
+  "infinitive": "rufen",
+  "prateritum": "rief",
+  "perfekt": "hat gerufen",
+  "ro": "a chema",
+  "learn": 530.75,
+  "test": 684.75,
+  "answer": 688.48
+ },
+ {
+  "infinitive": "studieren",
+  "prateritum": "studierte",
+  "perfekt": "hat studiert",
+  "ro": "a studia",
+  "learn": 537.39,
+  "test": 693.39,
+  "answer": 697.25
+ },
+ {
+  "infinitive": "fahren",
+  "prateritum": "fuhr",
+  "perfekt": "ist gefahren",
+  "ro": "a merge cu un vehicul",
+  "learn": 544.35,
+  "test": 702.35,
+  "answer": 706.93
+ },
+ {
+  "infinitive": "danken",
+  "prateritum": "dankte",
+  "perfekt": "hat gedankt",
+  "ro": "a mulțumi",
+  "learn": 551.65,
+  "test": 711.65,
+  "answer": 715.59
+ },
+ {
+  "infinitive": "tragen",
+  "prateritum": "trug",
+  "perfekt": "hat getragen",
+  "ro": "a purta",
+  "learn": 558.6,
+  "test": 720.6,
+  "answer": 724.38
+ },
+ {
+  "infinitive": "schlafen",
+  "prateritum": "schlief",
+  "perfekt": "hat geschlafen",
+  "ro": "a dormi",
+  "learn": 565.12,
+  "test": 729.12,
+  "answer": 732.89
+ },
+ {
+  "infinitive": "probieren",
+  "prateritum": "probierte",
+  "perfekt": "hat probiert",
+  "ro": "a proba",
+  "learn": 572.1,
+  "test": 738.1,
+  "answer": 741.9
+ },
+ {
+  "infinitive": "trinken",
+  "prateritum": "trank",
+  "perfekt": "hat getrunken",
+  "ro": "a bea",
+  "learn": 578.97,
+  "test": 746.97,
+  "answer": 750.66
+ },
+ {
+  "infinitive": "öffnen",
+  "prateritum": "öffnete",
+  "perfekt": "hat geöffnet",
+  "ro": "a deschide",
+  "learn": 585.69,
+  "test": 755.69,
+  "answer": 759.67
+ },
+ {
+  "infinitive": "wünschen",
+  "prateritum": "wünschte",
+  "perfekt": "hat gewünscht",
+  "ro": "a dori",
+  "learn": 592.75,
+  "test": 764.75,
+  "answer": 768.42
+ },
+ {
+  "infinitive": "dürfen",
+  "prateritum": "durfte",
+  "perfekt": "hat gedurft",
+  "ro": "a avea voie",
+  "learn": 599.57,
+  "test": 773.57,
+  "answer": 777.78
+ },
+ {
+  "infinitive": "frühstücken",
+  "prateritum": "frühstückte",
+  "perfekt": "hat gefrühstückt",
+  "ro": "a lua micul dejun",
+  "learn": 606.51,
+  "test": 782.51,
+  "answer": 786.91
+ },
+ {
+  "infinitive": "schmecken",
+  "prateritum": "schmeckte",
+  "perfekt": "hat geschmeckt",
+  "ro": "a avea gust bun",
+  "learn": 614.63,
+  "test": 792.63,
+  "answer": 797.01
+ },
+ {
+  "infinitive": "haben",
+  "prateritum": "hatte",
+  "perfekt": "hat gehabt",
+  "ro": "a avea",
+  "learn": 622.0,
+  "test": 802.0,
+  "answer": 805.76
+ },
+ {
+  "infinitive": "grüßen",
+  "prateritum": "grüßte",
+  "perfekt": "hat gegrüßt",
+  "ro": "a saluta",
+  "learn": 628.28,
+  "test": 810.28,
+  "answer": 814.14
+ },
+ {
+  "infinitive": "sagen",
+  "prateritum": "sagte",
+  "perfekt": "hat gesagt",
+  "ro": "a spune",
+  "learn": 635.43,
+  "test": 819.43,
+  "answer": 823.21
+ },
+ {
+  "infinitive": "einschlafen",
+  "prateritum": "schlief ein",
+  "perfekt": "ist eingeschlafen",
+  "ro": "a adormi",
+  "learn": 642.13,
+  "test": 828.13,
+  "answer": 832.05
+ },
+ {
+  "infinitive": "hassen",
+  "prateritum": "hasste",
+  "perfekt": "hat gehasst",
+  "ro": "a urî",
+  "learn": 649.73,
+  "test": 837.73,
+  "answer": 841.53
+ },
+ {
+  "infinitive": "liegen",
+  "prateritum": "lag",
+  "perfekt": "hat gelegen",
+  "ro": "a sta întins",
+  "learn": 656.37,
+  "test": 846.37,
+  "answer": 850.64
+ },
+ {
+  "infinitive": "aufstehen",
+  "prateritum": "stand auf",
+  "perfekt": "ist aufgestanden",
+  "ro": "a se scula",
+  "learn": 663.39,
+  "test": 855.39,
+  "answer": 859.35
+ },
+ {
+  "infinitive": "hören",
+  "prateritum": "hörte",
+  "perfekt": "hat gehört",
+  "ro": "a auzi",
+  "learn": 670.82,
+  "test": 864.82,
+  "answer": 868.75
+ },
+ {
+  "infinitive": "sollen",
+  "prateritum": "sollte",
+  "perfekt": "hat gesollt",
+  "ro": "a trebui, la cererea cuiva",
+  "learn": 677.49,
+  "test": 873.49,
+  "answer": 878.79
+ },
+ {
+  "infinitive": "suchen",
+  "prateritum": "suchte",
+  "perfekt": "hat gesucht",
+  "ro": "a căuta",
+  "learn": 685.67,
+  "test": 883.67,
+  "answer": 887.52
+ }
+]

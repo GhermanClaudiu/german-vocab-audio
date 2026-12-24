@@ -40,5 +40,13 @@
   "learn": 641.0,
   "test": 841.0,
   "version": "441dd376"
+ },
+ {
+  "kind": "verbs",
+  "lot": 1,
+  "words": 100,
+  "learn": 692.5,
+  "test": 892.5,
+  "version": "b176d3eb"
  }
 ]
