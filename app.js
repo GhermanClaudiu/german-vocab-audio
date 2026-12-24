@@ -7,14 +7,19 @@ const store = {
 };
 const RATES = [1, 0.8];
 const kindOf = l => l.kind ?? 'nouns';
-const keyOf = l => (kindOf(l) === 'verbs' ? 'v' : '') + l.lot;   // in localStorage; nouns keep the plain number
-const name = l => (kindOf(l) === 'verbs' ? 'verb-' : 'lot-') + String(l.lot).padStart(2, '0');
+const KINDS = {   // localStorage key, file name, label on the lock screen
+  nouns: ['', 'lot', 'Lot'], verbs: ['v', 'verb', 'Verbe, lot'], adjectives: ['a', 'adj', 'Adjective, lot'],
+};
+const keyOf = l => KINDS[kindOf(l)][0] + l.lot;   // in localStorage; nouns keep the plain number
+const name = l => KINDS[kindOf(l)][1] + '-' + String(l.lot).padStart(2, '0');
 const clock = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 const file = (l, t) => `audio/${name(l)}-${t}.mp3?v=${l.version}`;
 const list = l => `lots/${name(l)}.json?v=${l.version}`;
-const headline = w => w.infinitive ?? `${w.article} ${w.singular}`;
-const forms = w => w.infinitive ? `${w.prateritum}, ${w.perfekt}` : `die ${w.plural}`;
-const german = w => `${headline(w)}, ${forms(w)}`;
+const headline = w => w.infinitive ?? w.positiv ?? `${w.article} ${w.singular}`;
+const forms = w => w.infinitive ? `${w.prateritum}, ${w.perfekt}`
+  : w.positiv ? [w.komparativ, w.superlativ].filter(Boolean).join(', ')   // some adjectives have only the basic form
+  : `die ${w.plural}`;
+const german = w => [headline(w), forms(w)].filter(Boolean).join(', ');
 
 let lots = [], visible = [], words = [], lot = null, track = 'learn', shown = '', wanted = 0, savedAt = 0, loadId = 0, blobUrl = '';
 
@@ -48,7 +53,7 @@ function show() {
   if ('mediaSession' in navigator) {
     navigator.mediaSession.metadata = new MediaMetadata({
       title: answered ? `${german(w)} – ${w.ro}` : w.ro,
-      artist: `${kindOf(lot) === 'verbs' ? 'Verbe, lot' : 'Lot'} ${lot.lot} · ${track === 'learn' ? 'Învățare' : 'Test'}`,
+      artist: `${KINDS[kindOf(lot)][2]} ${lot.lot} · ${track === 'learn' ? 'Învățare' : 'Test'}`,
       album: 'Vocabular german',
       artwork: [{ src: new URL('icon.png', location.href).href, sizes: '180x180', type: 'image/png' }],
     });

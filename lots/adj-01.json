@@ -1,0 +1,902 @@
+[
+ {
+  "positiv": "super",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "extraordinar",
+  "learn": 0.0,
+  "test": 0.0,
+  "answer": 4.27
+ },
+ {
+  "positiv": "freundlich",
+  "komparativ": "freundlicher",
+  "superlativ": "am freundlichsten",
+  "ro": "prietenos",
+  "learn": 4.81,
+  "test": 6.81,
+  "answer": 10.81
+ },
+ {
+  "positiv": "kalt",
+  "komparativ": "kälter",
+  "superlativ": "am kältesten",
+  "ro": "rece",
+  "learn": 12.21,
+  "test": 16.21,
+  "answer": 19.87
+ },
+ {
+  "positiv": "früh",
+  "komparativ": "früher",
+  "superlativ": "am frühesten",
+  "ro": "devreme",
+  "learn": 18.86,
+  "test": 24.86,
+  "answer": 28.62
+ },
+ {
+  "positiv": "grau",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "gri",
+  "learn": 25.57,
+  "test": 33.57,
+  "answer": 37.17
+ },
+ {
+  "positiv": "frei",
+  "komparativ": "freier",
+  "superlativ": "am freisten",
+  "ro": "liber",
+  "learn": 29.67,
+  "test": 39.67,
+  "answer": 43.32
+ },
+ {
+  "positiv": "müde",
+  "komparativ": "müder",
+  "superlativ": "am müdesten",
+  "ro": "obosit",
+  "learn": 36.24,
+  "test": 48.24,
+  "answer": 52.25
+ },
+ {
+  "positiv": "nass",
+  "komparativ": "nasser",
+  "superlativ": "am nassesten",
+  "ro": "ud",
+  "learn": 43.33,
+  "test": 57.33,
+  "answer": 60.87
+ },
+ {
+  "positiv": "durstig",
+  "komparativ": "durstiger",
+  "superlativ": "am durstigsten",
+  "ro": "însetat",
+  "learn": 49.65,
+  "test": 65.65,
+  "answer": 69.67
+ },
+ {
+  "positiv": "weit",
+  "komparativ": "weiter",
+  "superlativ": "am weitesten",
+  "ro": "îndepărtat",
+  "learn": 57.07,
+  "test": 75.07,
+  "answer": 79.16
+ },
+ {
+  "positiv": "heiß",
+  "komparativ": "heißer",
+  "superlativ": "am heißesten",
+  "ro": "fierbinte",
+  "learn": 64.03,
+  "test": 84.03,
+  "answer": 88.07
+ },
+ {
+  "positiv": "schwarz",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "negru",
+  "learn": 70.93,
+  "test": 92.93,
+  "answer": 96.66
+ },
+ {
+  "positiv": "anders",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "altfel",
+  "learn": 75.38,
+  "test": 99.38,
+  "answer": 103.05
+ },
+ {
+  "positiv": "neu",
+  "komparativ": "neuer",
+  "superlativ": "am neuesten",
+  "ro": "nou",
+  "learn": 79.65,
+  "test": 105.65,
+  "answer": 109.25
+ },
+ {
+  "positiv": "hell",
+  "komparativ": "heller",
+  "superlativ": "am hellsten",
+  "ro": "luminos",
+  "learn": 86.14,
+  "test": 114.14,
+  "answer": 118.16
+ },
+ {
+  "positiv": "scharf",
+  "komparativ": "schärfer",
+  "superlativ": "am schärfsten",
+  "ro": "picant",
+  "learn": 92.72,
+  "test": 122.72,
+  "answer": 126.61
+ },
+ {
+  "positiv": "glatt",
+  "komparativ": "glatter",
+  "superlativ": "am glattesten",
+  "ro": "neted",
+  "learn": 99.63,
+  "test": 131.63,
+  "answer": 135.43
+ },
+ {
+  "positiv": "alt",
+  "komparativ": "älter",
+  "superlativ": "am ältesten",
+  "ro": "vechi",
+  "learn": 106.29,
+  "test": 140.29,
+  "answer": 144.02
+ },
+ {
+  "positiv": "dumm",
+  "komparativ": "dümmer",
+  "superlativ": "am dümmsten",
+  "ro": "prost",
+  "learn": 112.8,
+  "test": 148.8,
+  "answer": 152.55
+ },
+ {
+  "positiv": "rund",
+  "komparativ": "runder",
+  "superlativ": "am rundesten",
+  "ro": "rotund",
+  "learn": 119.39,
+  "test": 157.39,
+  "answer": 161.27
+ },
+ {
+  "positiv": "glücklich",
+  "komparativ": "glücklicher",
+  "superlativ": "am glücklichsten",
+  "ro": "fericit",
+  "learn": 126.15,
+  "test": 166.15,
+  "answer": 170.03
+ },
+ {
+  "positiv": "aktiv",
+  "komparativ": "aktiver",
+  "superlativ": "am aktivsten",
+  "ro": "activ",
+  "learn": 133.26,
+  "test": 175.26,
+  "answer": 178.96
+ },
+ {
+  "positiv": "orange",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "portocaliu",
+  "learn": 140.01,
+  "test": 184.01,
+  "answer": 187.96
+ },
+ {
+  "positiv": "dunkel",
+  "komparativ": "dunkler",
+  "superlativ": "am dunkelsten",
+  "ro": "întunecat",
+  "learn": 144.51,
+  "test": 190.51,
+  "answer": 194.61
+ },
+ {
+  "positiv": "jung",
+  "komparativ": "jünger",
+  "superlativ": "am jüngsten",
+  "ro": "tânăr",
+  "learn": 151.66,
+  "test": 199.66,
+  "answer": 203.21
+ },
+ {
+  "positiv": "gut",
+  "komparativ": "besser",
+  "superlativ": "am besten",
+  "ro": "bun",
+  "learn": 157.82,
+  "test": 207.82,
+  "answer": 211.43
+ },
+ {
+  "positiv": "warm",
+  "komparativ": "wärmer",
+  "superlativ": "am wärmsten",
+  "ro": "cald",
+  "learn": 163.88,
+  "test": 215.88,
+  "answer": 219.52
+ },
+ {
+  "positiv": "klein",
+  "komparativ": "kleiner",
+  "superlativ": "am kleinsten",
+  "ro": "mic",
+  "learn": 170.44,
+  "test": 224.44,
+  "answer": 228.07
+ },
+ {
+  "positiv": "krank",
+  "komparativ": "kränker",
+  "superlativ": "am kränksten",
+  "ro": "bolnav",
+  "learn": 177.02,
+  "test": 233.02,
+  "answer": 236.9
+ },
+ {
+  "positiv": "halb",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "pe jumătate",
+  "learn": 183.91,
+  "test": 241.91,
+  "answer": 245.85
+ },
+ {
+  "positiv": "richtig",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "corect",
+  "learn": 188.31,
+  "test": 248.31,
+  "answer": 251.99
+ },
+ {
+  "positiv": "schön",
+  "komparativ": "schöner",
+  "superlativ": "am schönsten",
+  "ro": "frumos",
+  "learn": 192.61,
+  "test": 254.61,
+  "answer": 258.48
+ },
+ {
+  "positiv": "satt",
+  "komparativ": "satter",
+  "superlativ": "am sattesten",
+  "ro": "sătul",
+  "learn": 199.35,
+  "test": 263.35,
+  "answer": 267.11
+ },
+ {
+  "positiv": "traurig",
+  "komparativ": "trauriger",
+  "superlativ": "am traurigsten",
+  "ro": "trist",
+  "learn": 205.96,
+  "test": 271.96,
+  "answer": 275.78
+ },
+ {
+  "positiv": "breit",
+  "komparativ": "breiter",
+  "superlativ": "am breitesten",
+  "ro": "lat",
+  "learn": 213.18,
+  "test": 281.18,
+  "answer": 284.95
+ },
+ {
+  "positiv": "bewölkt",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "înnorat",
+  "learn": 220.15,
+  "test": 290.15,
+  "answer": 294.09
+ },
+ {
+  "positiv": "tief",
+  "komparativ": "tiefer",
+  "superlativ": "am tiefsten",
+  "ro": "adânc",
+  "learn": 224.84,
+  "test": 296.84,
+  "answer": 300.71
+ },
+ {
+  "positiv": "laut",
+  "komparativ": "lauter",
+  "superlativ": "am lautesten",
+  "ro": "zgomotos",
+  "learn": 231.66,
+  "test": 305.66,
+  "answer": 309.77
+ },
+ {
+  "positiv": "leicht",
+  "komparativ": "leichter",
+  "superlativ": "am leichtesten",
+  "ro": "ușor",
+  "learn": 238.73,
+  "test": 314.73,
+  "answer": 318.5
+ },
+ {
+  "positiv": "offen",
+  "komparativ": "offener",
+  "superlativ": "am offensten",
+  "ro": "deschis",
+  "learn": 245.61,
+  "test": 323.61,
+  "answer": 327.49
+ },
+ {
+  "positiv": "hoch",
+  "komparativ": "höher",
+  "superlativ": "am höchsten",
+  "ro": "înalt",
+  "learn": 252.41,
+  "test": 332.41,
+  "answer": 336.27
+ },
+ {
+  "positiv": "hungrig",
+  "komparativ": "hungriger",
+  "superlativ": "am hungrigsten",
+  "ro": "flămând",
+  "learn": 258.99,
+  "test": 340.99,
+  "answer": 344.9
+ },
+ {
+  "positiv": "teuer",
+  "komparativ": "teurer",
+  "superlativ": "am teuersten",
+  "ro": "scump",
+  "learn": 266.0,
+  "test": 350.0,
+  "answer": 353.85
+ },
+ {
+  "positiv": "eckig",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "colțuros",
+  "learn": 272.73,
+  "test": 358.73,
+  "answer": 362.65
+ },
+ {
+  "positiv": "kühl",
+  "komparativ": "kühler",
+  "superlativ": "am kühlsten",
+  "ro": "răcoros",
+  "learn": 277.22,
+  "test": 365.22,
+  "answer": 369.24
+ },
+ {
+  "positiv": "lecker",
+  "komparativ": "leckerer",
+  "superlativ": "am leckersten",
+  "ro": "delicios",
+  "learn": 284.15,
+  "test": 374.15,
+  "answer": 378.27
+ },
+ {
+  "positiv": "lang",
+  "komparativ": "länger",
+  "superlativ": "am längsten",
+  "ro": "lung",
+  "learn": 291.37,
+  "test": 383.37,
+  "answer": 387.06
+ },
+ {
+  "positiv": "hässlich",
+  "komparativ": "hässlicher",
+  "superlativ": "am hässlichsten",
+  "ro": "urât",
+  "learn": 297.72,
+  "test": 391.72,
+  "answer": 395.49
+ },
+ {
+  "positiv": "gesund",
+  "komparativ": "gesünder",
+  "superlativ": "am gesündesten",
+  "ro": "sănătos",
+  "learn": 304.74,
+  "test": 400.74,
+  "answer": 404.69
+ },
+ {
+  "positiv": "gleich",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "la fel",
+  "learn": 311.77,
+  "test": 409.77,
+  "answer": 413.45
+ },
+ {
+  "positiv": "braun",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "maro",
+  "learn": 316.02,
+  "test": 416.02,
+  "answer": 419.67
+ },
+ {
+  "positiv": "der nächste",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "următorul",
+  "learn": 320.27,
+  "test": 422.27,
+  "answer": 426.12
+ },
+ {
+  "positiv": "reich",
+  "komparativ": "reicher",
+  "superlativ": "am reichsten",
+  "ro": "bogat",
+  "learn": 324.94,
+  "test": 428.94,
+  "answer": 432.74
+ },
+ {
+  "positiv": "toll",
+  "komparativ": "toller",
+  "superlativ": "am tollsten",
+  "ro": "grozav",
+  "learn": 331.65,
+  "test": 437.65,
+  "answer": 441.65
+ },
+ {
+  "positiv": "rosa",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "roz",
+  "learn": 338.44,
+  "test": 446.44,
+  "answer": 450.15
+ },
+ {
+  "positiv": "schmutzig",
+  "komparativ": "schmutziger",
+  "superlativ": "am schmutzigsten",
+  "ro": "murdar",
+  "learn": 342.76,
+  "test": 452.76,
+  "answer": 456.6
+ },
+ {
+  "positiv": "normal",
+  "komparativ": "normaler",
+  "superlativ": "am normalsten",
+  "ro": "normal",
+  "learn": 349.87,
+  "test": 461.87,
+  "answer": 465.62
+ },
+ {
+  "positiv": "hart",
+  "komparativ": "härter",
+  "superlativ": "am härtesten",
+  "ro": "dur",
+  "learn": 356.66,
+  "test": 470.66,
+  "answer": 474.25
+ },
+ {
+  "positiv": "der letzte",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "ultimul",
+  "learn": 363.02,
+  "test": 479.02,
+  "answer": 482.78
+ },
+ {
+  "positiv": "billig",
+  "komparativ": "billiger",
+  "superlativ": "am billigsten",
+  "ro": "ieftin",
+  "learn": 367.57,
+  "test": 485.57,
+  "answer": 489.29
+ },
+ {
+  "positiv": "dünn",
+  "komparativ": "dünner",
+  "superlativ": "am dünnsten",
+  "ro": "subțire",
+  "learn": 374.21,
+  "test": 494.21,
+  "answer": 498.11
+ },
+ {
+  "positiv": "stark",
+  "komparativ": "stärker",
+  "superlativ": "am stärksten",
+  "ro": "puternic",
+  "learn": 381.03,
+  "test": 503.03,
+  "answer": 507.09
+ },
+ {
+  "positiv": "geöffnet",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "deschis, despre un magazin",
+  "learn": 388.12,
+  "test": 512.12,
+  "answer": 517.38
+ },
+ {
+  "positiv": "sonnig",
+  "komparativ": "sonniger",
+  "superlativ": "am sonnigsten",
+  "ro": "însorit",
+  "learn": 394.19,
+  "test": 520.19,
+  "answer": 524.06
+ },
+ {
+  "positiv": "sauer",
+  "komparativ": "saurer",
+  "superlativ": "am sauersten",
+  "ro": "acru",
+  "learn": 401.16,
+  "test": 529.16,
+  "answer": 532.82
+ },
+ {
+  "positiv": "weiß",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "alb",
+  "learn": 407.64,
+  "test": 537.64,
+  "answer": 541.28
+ },
+ {
+  "positiv": "leise",
+  "komparativ": "leiser",
+  "superlativ": "am leisesten",
+  "ro": "silențios",
+  "learn": 411.94,
+  "test": 543.94,
+  "answer": 548.05
+ },
+ {
+  "positiv": "süß",
+  "komparativ": "süßer",
+  "superlativ": "am süßesten",
+  "ro": "dulce",
+  "learn": 419.19,
+  "test": 553.19,
+  "answer": 556.99
+ },
+ {
+  "positiv": "leer",
+  "komparativ": "leerer",
+  "superlativ": "am leersten",
+  "ro": "gol",
+  "learn": 426.01,
+  "test": 562.01,
+  "answer": 565.63
+ },
+ {
+  "positiv": "spät",
+  "komparativ": "später",
+  "superlativ": "am spätesten",
+  "ro": "târziu",
+  "learn": 432.41,
+  "test": 570.41,
+  "answer": 574.13
+ },
+ {
+  "positiv": "böse",
+  "komparativ": "böser",
+  "superlativ": "am bösesten",
+  "ro": "răutăcios",
+  "learn": 439.17,
+  "test": 579.17,
+  "answer": 583.3
+ },
+ {
+  "positiv": "kurz",
+  "komparativ": "kürzer",
+  "superlativ": "am kürzesten",
+  "ro": "scurt",
+  "learn": 446.38,
+  "test": 588.38,
+  "answer": 592.13
+ },
+ {
+  "positiv": "voll",
+  "komparativ": "voller",
+  "superlativ": "am vollsten",
+  "ro": "plin",
+  "learn": 453.12,
+  "test": 597.12,
+  "answer": 600.8
+ },
+ {
+  "positiv": "trocken",
+  "komparativ": "trockener",
+  "superlativ": "am trockensten",
+  "ro": "uscat",
+  "learn": 459.59,
+  "test": 605.59,
+  "answer": 609.34
+ },
+ {
+  "positiv": "kaputt",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "stricat",
+  "learn": 466.35,
+  "test": 614.35,
+  "answer": 618.32
+ },
+ {
+  "positiv": "windig",
+  "komparativ": "windiger",
+  "superlativ": "am windigsten",
+  "ro": "vântos",
+  "learn": 470.96,
+  "test": 620.96,
+  "answer": 624.95
+ },
+ {
+  "positiv": "schlimm",
+  "komparativ": "schlimmer",
+  "superlativ": "am schlimmsten",
+  "ro": "grav",
+  "learn": 478.18,
+  "test": 630.18,
+  "answer": 633.89
+ },
+ {
+  "positiv": "eng",
+  "komparativ": "enger",
+  "superlativ": "am engsten",
+  "ro": "strâmt",
+  "learn": 484.93,
+  "test": 638.93,
+  "answer": 642.81
+ },
+ {
+  "positiv": "blau",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "albastru",
+  "learn": 491.33,
+  "test": 647.33,
+  "answer": 651.24
+ },
+ {
+  "positiv": "geschlossen",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "închis",
+  "learn": 495.71,
+  "test": 653.71,
+  "answer": 657.54
+ },
+ {
+  "positiv": "neblig",
+  "komparativ": "nebliger",
+  "superlativ": "am nebligsten",
+  "ro": "cețos",
+  "learn": 500.25,
+  "test": 660.25,
+  "answer": 664.13
+ },
+ {
+  "positiv": "gelb",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "galben",
+  "learn": 507.48,
+  "test": 669.48,
+  "answer": 673.22
+ },
+ {
+  "positiv": "schwer",
+  "komparativ": "schwerer",
+  "superlativ": "am schwersten",
+  "ro": "greu",
+  "learn": 511.74,
+  "test": 675.74,
+  "answer": 679.54
+ },
+ {
+  "positiv": "nah",
+  "komparativ": "näher",
+  "superlativ": "am nächsten",
+  "ro": "apropiat",
+  "learn": 518.69,
+  "test": 684.69,
+  "answer": 688.6
+ },
+ {
+  "positiv": "lustig",
+  "komparativ": "lustiger",
+  "superlativ": "am lustigsten",
+  "ro": "amuzant",
+  "learn": 525.2,
+  "test": 693.2,
+  "answer": 697.12
+ },
+ {
+  "positiv": "langsam",
+  "komparativ": "langsamer",
+  "superlativ": "am langsamsten",
+  "ro": "lent",
+  "learn": 532.12,
+  "test": 702.12,
+  "answer": 705.92
+ },
+ {
+  "positiv": "einfach",
+  "komparativ": "einfacher",
+  "superlativ": "am einfachsten",
+  "ro": "simplu",
+  "learn": 539.45,
+  "test": 711.45,
+  "answer": 715.16
+ },
+ {
+  "positiv": "schwach",
+  "komparativ": "schwächer",
+  "superlativ": "am schwächsten",
+  "ro": "slab",
+  "learn": 546.16,
+  "test": 720.16,
+  "answer": 723.89
+ },
+ {
+  "positiv": "groß",
+  "komparativ": "größer",
+  "superlativ": "am größten",
+  "ro": "mare",
+  "learn": 553.08,
+  "test": 729.08,
+  "answer": 732.73
+ },
+ {
+  "positiv": "weich",
+  "komparativ": "weicher",
+  "superlativ": "am weichsten",
+  "ro": "moale",
+  "learn": 559.63,
+  "test": 737.63,
+  "answer": 741.38
+ },
+ {
+  "positiv": "schlecht",
+  "komparativ": "schlechter",
+  "superlativ": "am schlechtesten",
+  "ro": "rău",
+  "learn": 566.42,
+  "test": 746.42,
+  "answer": 750.13
+ },
+ {
+  "positiv": "nett",
+  "komparativ": "netter",
+  "superlativ": "am nettesten",
+  "ro": "drăguț",
+  "learn": 573.48,
+  "test": 755.48,
+  "answer": 759.27
+ },
+ {
+  "positiv": "frisch",
+  "komparativ": "frischer",
+  "superlativ": "am frischesten",
+  "ro": "proaspăt",
+  "learn": 580.09,
+  "test": 764.09,
+  "answer": 767.93
+ },
+ {
+  "positiv": "sauber",
+  "komparativ": "sauberer",
+  "superlativ": "am saubersten",
+  "ro": "curat",
+  "learn": 587.06,
+  "test": 773.06,
+  "answer": 776.76
+ },
+ {
+  "positiv": "lila",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "mov",
+  "learn": 593.85,
+  "test": 781.85,
+  "answer": 785.49
+ },
+ {
+  "positiv": "schnell",
+  "komparativ": "schneller",
+  "superlativ": "am schnellsten",
+  "ro": "rapid",
+  "learn": 598.03,
+  "test": 788.03,
+  "answer": 791.69
+ },
+ {
+  "positiv": "fett",
+  "komparativ": "fetter",
+  "superlativ": "am fettesten",
+  "ro": "gras",
+  "learn": 604.55,
+  "test": 796.55,
+  "answer": 800.39
+ },
+ {
+  "positiv": "grün",
+  "komparativ": "",
+  "superlativ": "",
+  "ro": "verde",
+  "learn": 611.19,
+  "test": 805.19,
+  "answer": 808.88
+ },
+ {
+  "positiv": "schmal",
+  "komparativ": "schmaler",
+  "superlativ": "am schmalsten",
+  "ro": "îngust",
+  "learn": 615.37,
+  "test": 811.37,
+  "answer": 815.3
+ },
+ {
+  "positiv": "dick",
+  "komparativ": "dicker",
+  "superlativ": "am dicksten",
+  "ro": "gros",
+  "learn": 622.38,
+  "test": 820.38,
+  "answer": 824.17
+ }
+]

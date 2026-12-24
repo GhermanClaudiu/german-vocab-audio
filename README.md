@@ -1,7 +1,7 @@
 # Vocabular german audio
 
-Pagină pentru ascultat cuvinte germane pe telefon, cu traducerea în română: substantive (articol, singular, plural)
-și verbe (infinitiv, Präteritum, Perfekt).
+Pagină pentru ascultat cuvinte germane pe telefon, cu traducerea în română: substantive (articol, singular, plural),
+verbe (infinitiv, Präteritum, Perfekt) și adjective (Positiv, Komparativ, Superlativ).
 
 - **Învățare:** germană, apoi română. **Test:** română, 3 secunde de gândire, apoi germană.
 - Fiecare lot are 100 de cuvinte. Pagina ține minte, doar pe telefon, unde ai rămas.

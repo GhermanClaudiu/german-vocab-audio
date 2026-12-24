@@ -64,5 +64,13 @@
   "learn": 743.1,
   "test": 943.1,
   "version": "fff23c47"
+ },
+ {
+  "kind": "adjectives",
+  "lot": 1,
+  "words": 100,
+  "learn": 628.9,
+  "test": 828.9,
+  "version": "b6884c52"
  }
 ]
