@@ -1,0 +1,902 @@
+[
+ {
+  "article": "die",
+  "singular": "Enttäuschung",
+  "plural": "Enttäuschungen",
+  "ro": "dezamăgire",
+  "learn": 0.0,
+  "test": 0.0,
+  "answer": 4.04
+ },
+ {
+  "article": "der",
+  "singular": "Kredit",
+  "plural": "Kredite",
+  "ro": "credit",
+  "learn": 6.73,
+  "test": 8.73,
+  "answer": 12.45
+ },
+ {
+  "article": "die",
+  "singular": "Allergie",
+  "plural": "Allergien",
+  "ro": "alergie",
+  "learn": 12.57,
+  "test": 16.57,
+  "answer": 20.49
+ },
+ {
+  "article": "der",
+  "singular": "Mieter",
+  "plural": "Mieter",
+  "ro": "chiriaș",
+  "learn": 18.84,
+  "test": 24.84,
+  "answer": 28.71
+ },
+ {
+  "article": "die",
+  "singular": "Kreditkarte",
+  "plural": "Kreditkarten",
+  "ro": "card de credit",
+  "learn": 24.67,
+  "test": 32.67,
+  "answer": 36.87
+ },
+ {
+  "article": "das",
+  "singular": "Bürgerbüro",
+  "plural": "Bürgerbüros",
+  "ro": "birou pentru cetățeni",
+  "learn": 31.63,
+  "test": 41.63,
+  "answer": 46.07
+ },
+ {
+  "article": "die",
+  "singular": "Tastatur",
+  "plural": "Tastaturen",
+  "ro": "tastatură",
+  "learn": 38.75,
+  "test": 50.75,
+  "answer": 54.63
+ },
+ {
+  "article": "die",
+  "singular": "Sammlung",
+  "plural": "Sammlungen",
+  "ro": "colecție",
+  "learn": 45.11,
+  "test": 59.11,
+  "answer": 62.94
+ },
+ {
+  "article": "der",
+  "singular": "Arbeitgeber",
+  "plural": "Arbeitgeber",
+  "ro": "angajator",
+  "learn": 51.14,
+  "test": 67.14,
+  "answer": 71.04
+ },
+ {
+  "article": "die",
+  "singular": "Sehenswürdigkeit",
+  "plural": "Sehenswürdigkeiten",
+  "ro": "obiectiv turistic",
+  "learn": 57.79,
+  "test": 75.79,
+  "answer": 80.22
+ },
+ {
+  "article": "das",
+  "singular": "Gleis",
+  "plural": "Gleise",
+  "ro": "linie de tren",
+  "learn": 65.52,
+  "test": 85.52,
+  "answer": 89.64
+ },
+ {
+  "article": "die",
+  "singular": "Praxis",
+  "plural": "Praxen",
+  "ro": "cabinet medical",
+  "learn": 71.78,
+  "test": 93.78,
+  "answer": 98.0
+ },
+ {
+  "article": "der",
+  "singular": "Eindruck",
+  "plural": "Eindrücke",
+  "ro": "impresie",
+  "learn": 78.06,
+  "test": 102.06,
+  "answer": 105.98
+ },
+ {
+  "article": "die",
+  "singular": "Halbzeit",
+  "plural": "Halbzeiten",
+  "ro": "repriză",
+  "learn": 84.25,
+  "test": 110.25,
+  "answer": 114.05
+ },
+ {
+  "article": "die",
+  "singular": "Abteilung",
+  "plural": "Abteilungen",
+  "ro": "departament",
+  "learn": 90.48,
+  "test": 118.48,
+  "answer": 122.57
+ },
+ {
+  "article": "der",
+  "singular": "Vorschlag",
+  "plural": "Vorschläge",
+  "ro": "propunere",
+  "learn": 97.0,
+  "test": 127.0,
+  "answer": 130.86
+ },
+ {
+  "article": "die",
+  "singular": "Unterschrift",
+  "plural": "Unterschriften",
+  "ro": "semnătură",
+  "learn": 103.26,
+  "test": 135.26,
+  "answer": 139.2
+ },
+ {
+  "article": "die",
+  "singular": "Abholung",
+  "plural": "Abholungen",
+  "ro": "preluare",
+  "learn": 109.74,
+  "test": 143.74,
+  "answer": 147.52
+ },
+ {
+  "article": "der",
+  "singular": "Notfall",
+  "plural": "Notfälle",
+  "ro": "urgență",
+  "learn": 115.97,
+  "test": 151.97,
+  "answer": 155.86
+ },
+ {
+  "article": "die",
+  "singular": "Wahrheit",
+  "plural": "Wahrheiten",
+  "ro": "adevăr",
+  "learn": 121.98,
+  "test": 159.98,
+  "answer": 163.73
+ },
+ {
+  "article": "die",
+  "singular": "Hoffnung",
+  "plural": "Hoffnungen",
+  "ro": "speranță",
+  "learn": 127.93,
+  "test": 167.93,
+  "answer": 171.95
+ },
+ {
+  "article": "das",
+  "singular": "Ergebnis",
+  "plural": "Ergebnisse",
+  "ro": "rezultat",
+  "learn": 134.23,
+  "test": 176.23,
+  "answer": 180.19
+ },
+ {
+  "article": "die",
+  "singular": "Genehmigung",
+  "plural": "Genehmigungen",
+  "ro": "aprobare",
+  "learn": 140.71,
+  "test": 184.71,
+  "answer": 188.62
+ },
+ {
+  "article": "die",
+  "singular": "Notaufnahme",
+  "plural": "Notaufnahmen",
+  "ro": "cameră de gardă",
+  "learn": 147.06,
+  "test": 193.06,
+  "answer": 197.19
+ },
+ {
+  "article": "der",
+  "singular": "Vermieter",
+  "plural": "Vermieter",
+  "ro": "proprietar",
+  "learn": 153.93,
+  "test": 201.93,
+  "answer": 205.87
+ },
+ {
+  "article": "die",
+  "singular": "Gewohnheit",
+  "plural": "Gewohnheiten",
+  "ro": "obicei",
+  "learn": 160.25,
+  "test": 210.25,
+  "answer": 214.03
+ },
+ {
+  "article": "die",
+  "singular": "Versicherung",
+  "plural": "Versicherungen",
+  "ro": "asigurare",
+  "learn": 166.55,
+  "test": 218.55,
+  "answer": 222.51
+ },
+ {
+  "article": "der",
+  "singular": "Aufstieg",
+  "plural": "Aufstiege",
+  "ro": "ascensiune",
+  "learn": 172.96,
+  "test": 226.96,
+  "answer": 231.05
+ },
+ {
+  "article": "die",
+  "singular": "Behörde",
+  "plural": "Behörden",
+  "ro": "autoritate",
+  "learn": 179.34,
+  "test": 235.34,
+  "answer": 239.41
+ },
+ {
+  "article": "die",
+  "singular": "Sitzung",
+  "plural": "Sitzungen",
+  "ro": "sesiune",
+  "learn": 185.71,
+  "test": 243.71,
+  "answer": 247.58
+ },
+ {
+  "article": "das",
+  "singular": "Attest",
+  "plural": "Atteste",
+  "ro": "adeverință medicală",
+  "learn": 191.61,
+  "test": 251.61,
+  "answer": 256.07
+ },
+ {
+  "article": "die",
+  "singular": "Begleitung",
+  "plural": "Begleitungen",
+  "ro": "însoțire",
+  "learn": 198.29,
+  "test": 260.29,
+  "answer": 264.25
+ },
+ {
+  "article": "die",
+  "singular": "Regel",
+  "plural": "Regeln",
+  "ro": "regulă",
+  "learn": 204.66,
+  "test": 268.66,
+  "answer": 272.38
+ },
+ {
+  "article": "das",
+  "singular": "Instrument",
+  "plural": "Instrumente",
+  "ro": "instrument",
+  "learn": 210.58,
+  "test": 276.58,
+  "answer": 280.51
+ },
+ {
+  "article": "der",
+  "singular": "Arbeitnehmer",
+  "plural": "Arbeitnehmer",
+  "ro": "angajat",
+  "learn": 217.07,
+  "test": 285.07,
+  "answer": 288.89
+ },
+ {
+  "article": "die",
+  "singular": "Unterkunft",
+  "plural": "Unterkünfte",
+  "ro": "cazare",
+  "learn": 223.65,
+  "test": 293.65,
+  "answer": 297.38
+ },
+ {
+  "article": "die",
+  "singular": "Einnahme",
+  "plural": "Einnahmen",
+  "ro": "încasare",
+  "learn": 229.97,
+  "test": 301.97,
+  "answer": 305.8
+ },
+ {
+  "article": "das",
+  "singular": "Amt",
+  "plural": "Ämter",
+  "ro": "oficiu",
+  "learn": 236.17,
+  "test": 310.17,
+  "answer": 313.95
+ },
+ {
+  "article": "die",
+  "singular": "Sprechstunde",
+  "plural": "Sprechstunden",
+  "ro": "oră de consultație",
+  "learn": 241.92,
+  "test": 317.92,
+  "answer": 322.33
+ },
+ {
+  "article": "die",
+  "singular": "Beschwerde",
+  "plural": "Beschwerden",
+  "ro": "reclamație",
+  "learn": 249.02,
+  "test": 327.02,
+  "answer": 331.1
+ },
+ {
+  "article": "der",
+  "singular": "Roboter",
+  "plural": "Roboter",
+  "ro": "robot",
+  "learn": 255.45,
+  "test": 335.45,
+  "answer": 339.17
+ },
+ {
+  "article": "die",
+  "singular": "Präsentation",
+  "plural": "Präsentationen",
+  "ro": "prezentare",
+  "learn": 261.44,
+  "test": 343.44,
+  "answer": 347.32
+ },
+ {
+  "article": "die",
+  "singular": "Sendung",
+  "plural": "Sendungen",
+  "ro": "emisiune",
+  "learn": 268.24,
+  "test": 352.24,
+  "answer": 356.16
+ },
+ {
+  "article": "der",
+  "singular": "Gewinn",
+  "plural": "Gewinne",
+  "ro": "câștig",
+  "learn": 274.33,
+  "test": 360.33,
+  "answer": 364.07
+ },
+ {
+  "article": "die",
+  "singular": "Krankenversicherung",
+  "plural": "Krankenversicherungen",
+  "ro": "asigurare de sănătate",
+  "learn": 279.9,
+  "test": 367.9,
+  "answer": 372.44
+ },
+ {
+  "article": "die",
+  "singular": "Schönheit",
+  "plural": "Schönheiten",
+  "ro": "frumusețe",
+  "learn": 287.68,
+  "test": 377.68,
+  "answer": 381.72
+ },
+ {
+  "article": "der",
+  "singular": "Krankenschein",
+  "plural": "Krankenscheine",
+  "ro": "concediu medical",
+  "learn": 294.11,
+  "test": 386.11,
+  "answer": 390.35
+ },
+ {
+  "article": "die",
+  "singular": "Werkstatt",
+  "plural": "Werkstätten",
+  "ro": "atelier",
+  "learn": 300.85,
+  "test": 394.85,
+  "answer": 398.66
+ },
+ {
+  "article": "die",
+  "singular": "Stelle",
+  "plural": "Stellen",
+  "ro": "post",
+  "learn": 306.93,
+  "test": 402.93,
+  "answer": 406.53
+ },
+ {
+  "article": "das",
+  "singular": "Gespräch",
+  "plural": "Gespräche",
+  "ro": "discuție",
+  "learn": 312.51,
+  "test": 410.51,
+  "answer": 414.4
+ },
+ {
+  "article": "der",
+  "singular": "Hinweis",
+  "plural": "Hinweise",
+  "ro": "indiciu",
+  "learn": 318.72,
+  "test": 418.72,
+  "answer": 422.57
+ },
+ {
+  "article": "das",
+  "singular": "Gefühl",
+  "plural": "Gefühle",
+  "ro": "sentiment",
+  "learn": 324.95,
+  "test": 426.95,
+  "answer": 430.97
+ },
+ {
+  "article": "die",
+  "singular": "Registrierung",
+  "plural": "Registrierungen",
+  "ro": "înregistrare",
+  "learn": 331.33,
+  "test": 435.33,
+  "answer": 439.36
+ },
+ {
+  "article": "der",
+  "singular": "Bildschirm",
+  "plural": "Bildschirme",
+  "ro": "ecran",
+  "learn": 338.14,
+  "test": 444.14,
+  "answer": 447.9
+ },
+ {
+  "article": "die",
+  "singular": "Aussicht",
+  "plural": "Aussichten",
+  "ro": "priveliște",
+  "learn": 344.18,
+  "test": 452.18,
+  "answer": 456.12
+ },
+ {
+  "article": "die",
+  "singular": "Unterhaltung",
+  "plural": "Unterhaltungen",
+  "ro": "conversație",
+  "learn": 350.48,
+  "test": 460.48,
+  "answer": 464.5
+ },
+ {
+  "article": "das",
+  "singular": "Unternehmen",
+  "plural": "Unternehmen",
+  "ro": "întreprindere",
+  "learn": 357.07,
+  "test": 469.07,
+  "answer": 473.14
+ },
+ {
+  "article": "die",
+  "singular": "Frist",
+  "plural": "Fristen",
+  "ro": "termen limită",
+  "learn": 363.69,
+  "test": 477.69,
+  "answer": 481.91
+ },
+ {
+  "article": "die",
+  "singular": "Ansicht",
+  "plural": "Ansichten",
+  "ro": "punct de vedere",
+  "learn": 369.94,
+  "test": 485.94,
+  "answer": 490.09
+ },
+ {
+  "article": "das",
+  "singular": "Vorstellungsgespräch",
+  "plural": "Vorstellungsgespräche",
+  "ro": "interviu de angajare",
+  "learn": 376.48,
+  "test": 494.48,
+  "answer": 498.9
+ },
+ {
+  "article": "die",
+  "singular": "Gebühr",
+  "plural": "Gebühren",
+  "ro": "taxă",
+  "learn": 384.56,
+  "test": 504.56,
+  "answer": 508.22
+ },
+ {
+  "article": "die",
+  "singular": "Bedeutung",
+  "plural": "Bedeutungen",
+  "ro": "semnificație",
+  "learn": 390.27,
+  "test": 512.27,
+  "answer": 516.44
+ },
+ {
+  "article": "der",
+  "singular": "Lebenslauf",
+  "plural": "Lebensläufe",
+  "ro": "curriculum vitae",
+  "learn": 396.76,
+  "test": 520.76,
+  "answer": 525.05
+ },
+ {
+  "article": "die",
+  "singular": "Ankündigung",
+  "plural": "Ankündigungen",
+  "ro": "anunț",
+  "learn": 403.53,
+  "test": 529.53,
+  "answer": 533.3
+ },
+ {
+  "article": "die",
+  "singular": "Überstunde",
+  "plural": "Überstunden",
+  "ro": "oră suplimentară",
+  "learn": 410.03,
+  "test": 538.03,
+  "answer": 542.31
+ },
+ {
+  "article": "das",
+  "singular": "WLAN",
+  "plural": "WLANs",
+  "ro": "WiFi",
+  "learn": 417.11,
+  "test": 547.11,
+  "answer": 550.87
+ },
+ {
+  "article": "die",
+  "singular": "Impfung",
+  "plural": "Impfungen",
+  "ro": "vaccinare",
+  "learn": 423.08,
+  "test": 555.08,
+  "answer": 559.0
+ },
+ {
+  "article": "die",
+  "singular": "Entscheidung",
+  "plural": "Entscheidungen",
+  "ro": "decizie",
+  "learn": 429.17,
+  "test": 563.17,
+  "answer": 567.08
+ },
+ {
+  "article": "der",
+  "singular": "Arzttermin",
+  "plural": "Arzttermine",
+  "ro": "programare la medic",
+  "learn": 435.49,
+  "test": 571.49,
+  "answer": 575.87
+ },
+ {
+  "article": "die",
+  "singular": "Ausgabe",
+  "plural": "Ausgaben",
+  "ro": "cheltuială",
+  "learn": 442.4,
+  "test": 580.4,
+  "answer": 584.34
+ },
+ {
+  "article": "die",
+  "singular": "Ehe",
+  "plural": "Ehen",
+  "ro": "căsătorie",
+  "learn": 448.76,
+  "test": 588.76,
+  "answer": 592.7
+ },
+ {
+  "article": "das",
+  "singular": "Girokonto",
+  "plural": "Girokonten",
+  "ro": "cont curent",
+  "learn": 454.51,
+  "test": 596.51,
+  "answer": 600.51
+ },
+ {
+  "article": "die",
+  "singular": "Abmeldung",
+  "plural": "Abmeldungen",
+  "ro": "radiere din evidență",
+  "learn": 461.33,
+  "test": 605.33,
+  "answer": 609.9
+ },
+ {
+  "article": "die",
+  "singular": "Krankenkasse",
+  "plural": "Krankenkassen",
+  "ro": "casă de asigurări de sănătate",
+  "learn": 468.35,
+  "test": 614.35,
+  "answer": 619.25
+ },
+ {
+  "article": "der",
+  "singular": "Feierabend",
+  "plural": "Feierabende",
+  "ro": "sfârșit de program",
+  "learn": 475.82,
+  "test": 623.82,
+  "answer": 628.2
+ },
+ {
+  "article": "der",
+  "singular": "Antrag",
+  "plural": "Anträge",
+  "ro": "cerere",
+  "learn": 482.76,
+  "test": 632.76,
+  "answer": 636.5
+ },
+ {
+  "article": "das",
+  "singular": "Recht",
+  "plural": "Rechte",
+  "ro": "drept",
+  "learn": 488.78,
+  "test": 640.78,
+  "answer": 644.5
+ },
+ {
+  "article": "die",
+  "singular": "Veranstaltung",
+  "plural": "Veranstaltungen",
+  "ro": "eveniment",
+  "learn": 494.41,
+  "test": 648.41,
+  "answer": 652.34
+ },
+ {
+  "article": "die",
+  "singular": "Lösung",
+  "plural": "Lösungen",
+  "ro": "soluție",
+  "learn": 501.07,
+  "test": 657.07,
+  "answer": 660.89
+ },
+ {
+  "article": "das",
+  "singular": "Sparkonto",
+  "plural": "Sparkonten",
+  "ro": "cont de economii",
+  "learn": 507.07,
+  "test": 665.07,
+  "answer": 669.43
+ },
+ {
+  "article": "die",
+  "singular": "Niederlage",
+  "plural": "Niederlagen",
+  "ro": "înfrângere",
+  "learn": 513.99,
+  "test": 673.99,
+  "answer": 678.01
+ },
+ {
+  "article": "die",
+  "singular": "Besprechung",
+  "plural": "Besprechungen",
+  "ro": "ședință",
+  "learn": 520.51,
+  "test": 682.51,
+  "answer": 686.38
+ },
+ {
+  "article": "das",
+  "singular": "Gehalt",
+  "plural": "Gehälter",
+  "ro": "salariu",
+  "learn": 526.79,
+  "test": 690.79,
+  "answer": 694.67
+ },
+ {
+  "article": "die",
+  "singular": "Behandlung",
+  "plural": "Behandlungen",
+  "ro": "tratament",
+  "learn": 532.7,
+  "test": 698.7,
+  "answer": 702.61
+ },
+ {
+  "article": "der",
+  "singular": "Träumer",
+  "plural": "Träumer",
+  "ro": "visător",
+  "learn": 538.98,
+  "test": 706.98,
+  "answer": 710.94
+ },
+ {
+  "article": "die",
+  "singular": "Operation",
+  "plural": "Operationen",
+  "ro": "operație",
+  "learn": 545.22,
+  "test": 715.22,
+  "answer": 719.16
+ },
+ {
+  "article": "die",
+  "singular": "Überweisung",
+  "plural": "Überweisungen",
+  "ro": "transfer bancar",
+  "learn": 551.77,
+  "test": 723.77,
+  "answer": 728.0
+ },
+ {
+  "article": "der",
+  "singular": "Betrag",
+  "plural": "Beträge",
+  "ro": "sumă de bani",
+  "learn": 558.58,
+  "test": 732.58,
+  "answer": 736.62
+ },
+ {
+  "article": "die",
+  "singular": "Bewerbung",
+  "plural": "Bewerbungen",
+  "ro": "candidatură",
+  "learn": 564.85,
+  "test": 740.85,
+  "answer": 744.87
+ },
+ {
+  "article": "die",
+  "singular": "Untersuchung",
+  "plural": "Untersuchungen",
+  "ro": "investigație",
+  "learn": 571.13,
+  "test": 749.13,
+  "answer": 753.27
+ },
+ {
+  "article": "das",
+  "singular": "Projekt",
+  "plural": "Projekte",
+  "ro": "proiect",
+  "learn": 577.87,
+  "test": 757.87,
+  "answer": 761.72
+ },
+ {
+  "article": "der",
+  "singular": "Schiedsrichter",
+  "plural": "Schiedsrichter",
+  "ro": "arbitru",
+  "learn": 583.97,
+  "test": 765.97,
+  "answer": 769.77
+ },
+ {
+  "article": "das",
+  "singular": "Zeugnis",
+  "plural": "Zeugnisse",
+  "ro": "certificat",
+  "learn": 590.45,
+  "test": 774.45,
+  "answer": 778.47
+ },
+ {
+  "article": "die",
+  "singular": "Öffnung",
+  "plural": "Öffnungen",
+  "ro": "deschidere",
+  "learn": 596.93,
+  "test": 782.93,
+  "answer": 786.88
+ },
+ {
+  "article": "die",
+  "singular": "Angst",
+  "plural": "Ängste",
+  "ro": "frică",
+  "learn": 603.0,
+  "test": 791.0,
+  "answer": 794.77
+ },
+ {
+  "article": "der",
+  "singular": "Vertrag",
+  "plural": "Verträge",
+  "ro": "contract",
+  "learn": 608.88,
+  "test": 798.88,
+  "answer": 802.67
+ },
+ {
+  "article": "der",
+  "singular": "Ausschlag",
+  "plural": "Ausschläge",
+  "ro": "erupție cutanată",
+  "learn": 614.86,
+  "test": 806.86,
+  "answer": 811.29
+ },
+ {
+  "article": "die",
+  "singular": "Lektüre",
+  "plural": "Lektüren",
+  "ro": "lectură",
+  "learn": 621.81,
+  "test": 815.81,
+  "answer": 819.6
+ },
+ {
+  "article": "das",
+  "singular": "Protokoll",
+  "plural": "Protokolle",
+  "ro": "proces-verbal",
+  "learn": 627.88,
+  "test": 823.88,
+  "answer": 828.03
+ },
+ {
+  "article": "die",
+  "singular": "Reiseroute",
+  "plural": "Reiserouten",
+  "ro": "itinerar",
+  "learn": 634.39,
+  "test": 832.39,
+  "answer": 836.3
+ }
+]
